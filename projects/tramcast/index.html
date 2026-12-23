@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TramCast — Andrii Torianyk</title>
+  <meta name="description" content="TramCast — aplikacja RAG z integracją pgvector do pracy z dokumentami PDF i zadawania pytań na ich podstawie." />
+  <meta property="og:title" content="TramCast — Portfolio Project" />
+  <meta property="og:description" content="Aplikacja Next.js do pracy z dokumentami PDF w modelu RAG z indeksacją wektorową i odpowiedziami z cytatami." />
+  <meta name="theme-color" content="#f8f6f1" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../case.css" />
+</head>
+<body class="case-page">
+
+  <!-- NAVBAR -->
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Przejdź do treści</a>
+  <nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../../index.html">
+      <span class="nav-mark" aria-hidden="true">AT</span><span>Andrii Torianyk</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../../index.html" class="nav-link">Home</a></li>
+      <li><a href="../index.html" class="nav-link active">Projekty</a></li>
+      <li><a href="../../contact/index.html" class="nav-link">Kontakt</a></li>
+    </ul>
+    <a href="../../assets/CV.pdf" class="nav-cta" download>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Pobierz CV
+    </a>
+    <button type="button" class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="drawer" inert>
+    <a href="../../index.html" class="mob-link">Home</a>
+    <a href="../index.html" class="mob-link">Projekty</a>
+    <a href="../../contact/index.html" class="mob-link">Kontakt</a>
+    <a href="../../assets/CV.pdf" class="mob-link" download>Pobierz CV</a>
+  </div>
+</nav>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ── BACK BUTTON ── -->
+    <div class="back-wrap">
+      <a href="../index.html" class="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wróć do projektów
+      </a>
+    </div>
+
+    <!-- ── HERO ── -->
+    <section class="proj-hero" aria-labelledby="case-title">
+      <div class="proj-hero-inner">
+        <div class="proj-meta">
+          <span class="proj-category" data-i18n="tramcast.category">Dane na żywo · Python</span>
+          <div class="proj-badges">
+            <span class="badge-year">2026</span>
+            <span class="badge-status"><span class="status-dot"></span><span data-i18n="tramcast.status">W realizacji</span></span>
+          </div>
+        </div>
+
+        <div class="case-title-frame">
+          <h1 class="proj-title" id="case-title">Tram<span>Cast</span></h1>
+        </div>
+
+        <p class="proj-tagline" data-i18n="tramcast.tagline">Mapa krakowskich tramwajów i autobusów na żywo. Łączy położenie pojazdów z rozkładem jazdy, pokazuje rzeczywiste opóźnienia i zapisuje ich historię, na której powstanie model przewidujący opóźnienia.</p>
+
+        <div class="proj-actions">
+          <a href="https://tramcast.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span data-i18n="proj.live">Zobacz na żywo</span>
+          </a>
+          <a href="https://github.com/Andrii418/tramcast" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#gallery" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Screenshots
+          </a>
+        </div>
+
+        <!-- QUICK STATS -->
+        <div class="proj-stats">
+          <div class="ps">
+            <div class="ps-n">Python</div>
+            <div class="ps-l" data-i18n="tramcast.stats.1.label">Język</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">FastAPI</div>
+            <div class="ps-l" data-i18n="tramcast.stats.2.label">Backend</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">GTFS-Realtime</div>
+            <div class="ps-l" data-i18n="tramcast.stats.3.label">Dane na żywo</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">Docker</div>
+            <div class="ps-l" data-i18n="tramcast.stats.4.label">Wdrożenie</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── GALLERY ── -->
+    <section class="gallery-section" id="gallery">
+      <div class="section-wrap">
+        <div class="section-label reveal">Screenshoty</div>
+        <h2 class="section-h2 reveal delay-1" data-i18n="tramcast.gallery">Aplikacja w akcji</h2>
+      </div>
+
+      <div class="gallery-grid reveal delay-2">
+        <button type="button" class="gallery-item gallery-main" data-gallery-index="0" data-caption-key="tramcast.overlay.1" aria-labelledby="case-caption-1" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tramcast/screen1.png" alt="TramCast — mapa Krakowa z pojazdami na żywo" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-1" data-i18n="tramcast.overlay.1">Cały Kraków na żywo</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="1" data-caption-key="tramcast.overlay.2" aria-labelledby="case-caption-2" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tramcast/screen2.png" alt="TramCast — trasa i następne przystanki tramwaju" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-2" data-i18n="tramcast.overlay.2">Trasa i następne przystanki tramwaju</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="2" data-caption-key="tramcast.overlay.3" aria-labelledby="case-caption-3" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tramcast/screen3.png" alt="TramCast — wyszukiwanie jednej linii" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-3" data-i18n="tramcast.overlay.3">Wyszukiwanie jednej linii</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="3" data-caption-key="tramcast.overlay.4" aria-labelledby="case-caption-4" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tramcast/screen4.png" alt="TramCast — centrum miasta, tylko tramwaje" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-4" data-i18n="tramcast.overlay.4">Centrum miasta, tylko tramwaje</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="4" data-caption-key="tramcast.overlay.5" aria-labelledby="case-caption-5" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tramcast/screen5.png" alt="TramCast — wersja na telefon" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-5" data-i18n="tramcast.overlay.5">Wersja na telefon</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ── LIGHTBOX ── -->
+    <dialog class="lightbox" id="lightbox" aria-label="Podgląd screenshotu" data-gallery-label="proj.viewer">
+      <button type="button" class="lb-close" aria-label="Zamknij podgląd" data-gallery-label="proj.viewer.close" autofocus>×</button>
+      <button type="button" class="lb-prev" aria-label="Poprzedni screenshot" data-gallery-label="proj.viewer.prev">‹</button>
+      <button type="button" class="lb-next" aria-label="Następny screenshot" data-gallery-label="proj.viewer.next">›</button>
+      <img id="lbImg" alt="" />
+      <div class="lb-caption" id="lbCaption" aria-live="polite"></div>
+    </dialog>
+
+    <!-- ── OVERVIEW ── -->
+    <section class="section-wrap content-section">
+      <div class="two-col">
+        <div class="reveal">
+          <div class="section-label">Cel projektu</div>
+          <h2 class="section-h2" data-i18n="tramcast.goal.h2" data-i18n-html>Gdzie jest tramwaj<br><span class="grad">i ile ma opóźnienia</span></h2>
+          <p class="body-text" data-i18n="tramcast.goal.p1">TramCast korzysta z otwartych danych ZTP w Krakowie i pokazuje na jednej mapie, gdzie są pojazdy, dokąd jadą i jakie mają opóźnienie. Surowe dane zawierają fałszywe opóźnienia, na przykład pojazdów stojących na pętli, dlatego aplikacja filtruje je przed wyświetleniem.</p>
+          <p class="body-text" data-i18n="tramcast.goal.p2">Projekt jest w realizacji. Mapa działa już publicznie, a kolejnym krokiem jest model w Pythonie, który na podstawie zebranej historii przewidzi, jak opóźnienie zmieni się na następnych przystankach.</p>
+        </div>
+        <div class="feature-list reveal delay-1">
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🗺️</div>
+            <div>
+              <div class="feat-title" data-i18n="tramcast.feat.1.title">Mapa na żywo</div>
+              <div class="feat-desc" data-i18n="tramcast.feat.1.desc">Około 600 pojazdów w dzień roboczy, dane odświeżane co 10 sekund</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">⏱️</div>
+            <div>
+              <div class="feat-title" data-i18n="tramcast.feat.2.title">Rzeczywiste opóźnienia</div>
+              <div class="feat-desc" data-i18n="tramcast.feat.2.desc">Położenie i godziny przyjazdu porównywane z rozkładem jazdy</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🚋</div>
+            <div>
+              <div class="feat-title" data-i18n="tramcast.feat.3.title">Szczegóły pojazdu</div>
+              <div class="feat-desc" data-i18n="tramcast.feat.3.desc">Trasa na mapie, następne przystanki oraz godziny planowe i przewidywane</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🔎</div>
+            <div>
+              <div class="feat-title" data-i18n="tramcast.feat.4.title">Wyszukiwanie i filtry</div>
+              <div class="feat-desc" data-i18n="tramcast.feat.4.desc">Wybór linii, tramwajów lub autobusów i lista najbardziej spóźnionych</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">📈</div>
+            <div>
+              <div class="feat-title" data-i18n="tramcast.feat.5.title">Historia opóźnień</div>
+              <div class="feat-desc" data-i18n="tramcast.feat.5.desc">Jeden wiersz na kurs i przystanek w SQLite, przygotowany do uczenia modelu</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">📱</div>
+            <div>
+              <div class="feat-title" data-i18n="tramcast.feat.6.title">Telefon i komputer</div>
+              <div class="feat-desc" data-i18n="tramcast.feat.6.desc">Układ dopasowany do małych i dużych ekranów</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TECH STACK ── -->
+    <section class="tech-section">
+      <div class="section-wrap">
+        <div class="section-label reveal">Technologie</div>
+        <h2 class="section-h2 reveal delay-1">Stack technologiczny</h2>
+
+        <div class="tech-grid">
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🐍</div>
+            <div class="tech-card-name">Python 3.13</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.1.desc">Cała logika aplikacji: pobieranie danych, rozkład jazdy i obliczanie opóźnień.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">⚡</div>
+            <div class="tech-card-name">FastAPI</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.2.desc">API dla mapy i zadanie w tle, które asynchronicznie pobiera dane.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🚏</div>
+            <div class="tech-card-name">GTFS-Realtime</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.3.desc">Standard danych transportu publicznego w formacie Protocol Buffers.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🗄️</div>
+            <div class="tech-card-name">SQLite</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.4.desc">Rozkład jazdy z ponad 800 tys. wierszy i historia opóźnień.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🗺️</div>
+            <div class="tech-card-name">MapLibre GL + Canvas</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.5.desc">Mapa i płynny ruch setek pojazdów w czystym JavaScripcie.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🐳</div>
+            <div class="tech-card-name">Docker</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.6.desc">Ta sama aplikacja uruchamia się tak samo na komputerze i na serwerze.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🔁</div>
+            <div class="tech-card-name">GitHub Actions</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.7.desc">Testy po każdej zmianie i automatyczne przygotowanie rozkładu jazdy.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">✅</div>
+            <div class="tech-card-name">pytest + Ruff</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.8.desc">Testy obliczeń, danych i API oraz kontrola stylu kodu.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🚀</div>
+            <div class="tech-card-name">Render</div>
+            <div class="tech-card-desc" data-i18n="tramcast.tech.9.desc">Publiczna wersja aplikacji uruchomiona z obrazu Dockera.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ARCHITECTURE ── -->
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Architektura</div>
+      <h2 class="section-h2 reveal delay-1">Jak to działa</h2>
+
+      <div class="arch-grid">
+
+        <div class="arch-card reveal">
+          <div class="arch-num">01</div>
+          <div class="arch-title" data-i18n="tramcast.arch.1.title">Pobranie danych na żywo</div>
+          <p class="arch-desc" data-i18n="tramcast.arch.1.desc">Zadanie w tle co 10 sekund pobiera pliki z położeniem pojazdów i godzinami przyjazdów, a potem dekoduje Protocol Buffers.</p>
+          <div class="code-block">
+<pre tabindex="0">message = FeedMessage()
+message.ParseFromString(content)</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">02</div>
+          <div class="arch-title" data-i18n="tramcast.arch.2.title">Dopasowanie do rozkładu</div>
+          <p class="arch-desc" data-i18n="tramcast.arch.2.desc">Każdy pojazd jest łączony ze swoim kursem. Przystanki są dopasowywane w kolejności jazdy, bo trasa może dwa razy mijać ten sam przystanek.</p>
+          <div class="code-block">
+<pre tabindex="0">day, upcoming = match_stops(
+    trip.stops, live)</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">03</div>
+          <div class="arch-title" data-i18n="tramcast.arch.3.title">Filtr fałszywych opóźnień</div>
+          <p class="arch-desc" data-i18n="tramcast.arch.3.desc">Pojazd czekający na odjazd lub kończący trasę nie dostaje opóźnienia, tylko szary kolor na mapie.</p>
+          <div class="code-block">
+<pre tabindex="0">if len(upcoming) == 1:
+    return "finishing"</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal">
+          <div class="arch-num">04</div>
+          <div class="arch-title" data-i18n="tramcast.arch.4.title">Historia bez duplikatów</div>
+          <p class="arch-desc" data-i18n="tramcast.arch.4.desc">Kolejne pomiary tego samego przystanku aktualizują jeden wiersz, więc baza rośnie powoli.</p>
+          <div class="code-block">
+<pre tabindex="0">ON CONFLICT (service_date,
+  trip_id, sequence)
+DO UPDATE SET ...</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">05</div>
+          <div class="arch-title" data-i18n="tramcast.arch.5.title">Gotowy rozkład jazdy</div>
+          <p class="arch-desc" data-i18n="tramcast.arch.5.desc">GitHub Actions co godzinę sprawdza rozkład i publikuje gotową bazę. W teście skróciło to pracę procesora przy starcie z 9,3 do 2,2 sekundy.</p>
+          <div class="code-block">
+<pre tabindex="0">on:
+  schedule:
+    - cron: "17 * * * *"</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">06</div>
+          <div class="arch-title" data-i18n="tramcast.arch.6.title">API i mapa</div>
+          <p class="arch-desc" data-i18n="tramcast.arch.6.desc">Przeglądarka dostaje gotowy wynik z API, a pojazdy płynnie przesuwają się między kolejnymi odczytami.</p>
+          <div class="code-block">
+<pre tabindex="0">GET /api/vehicles
+GET /api/vehicles/{id}</pre>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── NOTES / LIMITATIONS ── -->
+    <section class="section-wrap content-section">
+      <div class="section-label reveal" data-i18n="tramcast.notes.label">Uwagi techniczne</div>
+      <h2 class="section-h2 reveal delay-1" data-i18n="tramcast.notes.title">Co warto wiedzieć</h2>
+      <div class="controls-grid reveal delay-2">
+        <div class="ctrl"><kbd>live</kbd><span data-i18n="tramcast.note.1">Darmowy serwer zasypia bez ruchu, więc pierwsze wejście może potrwać około minuty</span></div>
+        <div class="ctrl"><kbd>25:10</kbd><span data-i18n="tramcast.note.2">Kursy nocne należą do poprzedniego dnia, a obliczenia uwzględniają też zmianę czasu</span></div>
+        <div class="ctrl"><kbd>pb</kbd><span data-i18n="tramcast.note.3">Gdy pobrany plik jest pusty lub ucięty, aplikacja ponawia próbę i zachowuje ostatnie dobre dane</span></div>
+        <div class="ctrl"><kbd>CI</kbd><span data-i18n="tramcast.note.4">Każda zmiana w kodzie uruchamia testy i sprawdza, czy kontener Dockera działa</span></div>
+        <div class="ctrl"><kbd>CC</kbd><span data-i18n="tramcast.note.5">Dane: ZTP w Krakowie, CC BY 4.0. Projekt jest niezależny od ZTP i MPK</span></div>
+        <div class="ctrl"><kbd>WIP</kbd><span data-i18n="tramcast.note.6">W przygotowaniu: model przewidujący opóźnienia na kolejnych przystankach</span></div>
+      </div>
+    </section>
+
+    <!-- ── BUILD INSTRUCTIONS ── -->
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Instalacja</div>
+      <h2 class="section-h2 reveal delay-1">Jak uruchomić</h2>
+      <div class="build-steps reveal delay-2">
+        <div class="build-req">
+          <div class="req-title">Wymagania</div>
+          <div class="req-pills">
+            <span class="req-pill" data-i18n="tramcast.req.1">Docker lub Python 3.13</span>
+            <span class="req-pill" data-i18n="tramcast.req.2">Bez kluczy API i kont</span>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tramcast.step.1.title">Sklonuj repozytorium</div>
+              <div class="code-block">
+<pre tabindex="0">git clone https://github.com/Andrii418/tramcast
+cd tramcast</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tramcast.step.2.title">Uruchom w Dockerze</div>
+              <div class="code-block">
+<pre tabindex="0">docker compose up --build</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tramcast.step.3.title">Albo uruchom bez Dockera (Windows)</div>
+              <div class="code-block">
+<pre tabindex="0">.\start.bat</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tramcast.step.4.title">Otwórz mapę w przeglądarce</div>
+              <div class="code-block">
+<pre tabindex="0">http://localhost:8000</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TEAM ── -->
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Autor</div>
+      <h2 class="section-h2 reveal delay-1">Projekt indywidualny</h2>
+      <div class="team-grid reveal delay-2">
+        <div class="team-card me">
+          <div class="team-avatar">AT</div>
+          <div class="team-name">Andrii Torianyk</div>
+          <div class="team-role" data-i18n="tramcast.team.role">Backend · Dane · Frontend · Wdrożenie</div>
+          <a href="https://github.com/Andrii418" class="team-gh">github.com/Andrii418</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── NEXT / PREV ── -->
+    <div class="section-wrap proj-nav-row">
+      <a href="../index.html" class="proj-nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wszystkie projekty
+      </a>
+      <a href="../vaultify/index.html" class="case-next">
+        <span class="case-next-label" data-i18n="proj.next">Następny projekt</span>
+        <span class="case-next-name">Vaultify</span>
+        <span class="case-next-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo" aria-hidden="true">AT</span>
+      <span class="footer-copy">© 2026 Andrii Torianyk</span>
+      <div class="footer-socials">
+        <a href="https://github.com/Andrii418" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+        <a href="https://linkedin.com/in/andrii-torianyk-858233412" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../i18n.js"></script>
+  <script src="../../main.js"></script>
+  <script src="../case-gallery.js"></script>
+</body>
+</html>

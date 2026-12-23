@@ -115,6 +115,7 @@ window.I18N = (function () {
                               en: 'Android mobile app for learning Ukrainian — timed quizzes, Word Search game, educational memes and Firebase auth. 18 screens, 10 topics, 120 questions.',
                               ua: 'Android-застосунок для вивчення української мови — тести з таймером, гра Word Search, навчальні меми та авторизація Firebase. 18 екранів, 10 тем, 120 запитань.' },
     'projects.ualingo.link':{ pl: 'Zobacz projekt', en: 'View project', ua: 'Переглянути проєкт' },
+    'projects.tramcast.desc': { pl: 'Mapa krakowskich tramwajów i autobusów na żywo z rzeczywistymi opóźnieniami. Backend w Pythonie łączy otwarte dane miasta z rozkładem jazdy, a zebrana historia posłuży do przewidywania opóźnień.', en: 'A live map of Kraków\'s trams and buses with real delays. A Python backend combines the city\'s open data with the timetable, and the recorded history will be used to predict delays.', ua: 'Мапа краківських трамваїв та автобусів наживо з реальними запізненнями. Backend на Python поєднує відкриті дані міста з розкладом руху, а зібрана історія слугуватиме для прогнозування запізнень.' },
     'projects.vaultify.desc': { pl: 'Zero-knowledge aplikacja do jednorazowego udostępniania sekretów — hasła i klucze API szyfrowane lokalnie w przeglądarce (AES-256-GCM), zanim cokolwiek trafi na serwer. Read-once, podział klucza Shamira i tryb wabika.',
                             en: 'Zero-knowledge app for one-time secret sharing — passwords and API keys encrypted locally in the browser (AES-256-GCM) before anything reaches the server. Read-once, Shamir key splitting and a decoy mode.',
                             ua: 'Zero-knowledge застосунок для одноразового обміну секретами — паролі та API-ключі шифруються локально в браузері (AES-256-GCM), перш ніж щось потрапить на сервер. Read-once, розділення ключа за Шаміром і режим приманки.' },
@@ -1632,6 +1633,72 @@ window.I18N = (function () {
     'vaultify.step.3.title': { pl: 'Uruchom w trybie deweloperskim', en: 'Run in development mode', ua: 'Запусти в режимі розробки' },
     'vaultify.step.4.title': { pl: 'Build produkcyjny', en: 'Production build', ua: 'Продакшн-збірка' },
 
+    /* ════ TRAMCAST ════ */
+    'tramcast.category': { pl: 'Dane na żywo · Python', en: 'Live data · Python', ua: 'Дані наживо · Python' },
+    'tramcast.status': { pl: 'W realizacji', en: 'In progress', ua: 'У розробці' },
+    'tramcast.tagline': { pl: 'Mapa krakowskich tramwajów i autobusów na żywo. Łączy położenie pojazdów z rozkładem jazdy, pokazuje rzeczywiste opóźnienia i zapisuje ich historię, na której powstanie model przewidujący opóźnienia.', en: 'A live map of trams and buses in Kraków. It combines vehicle positions with the timetable, shows real delays and records their history, which will be used to build a delay prediction model.', ua: 'Мапа краківських трамваїв та автобусів наживо. Поєднує розташування транспорту з розкладом руху, показує реальні запізнення та зберігає їхню історію, на основі якої буде створено модель прогнозування запізнень.' },
+    'tramcast.stats.1.label': { pl: 'Język', en: 'Language', ua: 'Мова' },
+    'tramcast.stats.2.label': { pl: 'Backend', en: 'Backend', ua: 'Backend' },
+    'tramcast.stats.3.label': { pl: 'Dane na żywo', en: 'Live data', ua: 'Дані наживо' },
+    'tramcast.stats.4.label': { pl: 'Wdrożenie', en: 'Deployment', ua: 'Розгортання' },
+    'tramcast.gallery': { pl: 'Aplikacja w akcji', en: 'App in action', ua: 'Застосунок у дії' },
+    'tramcast.overlay.1': { pl: 'Cały Kraków na żywo', en: 'All of Kraków, live', ua: 'Увесь Краків наживо' },
+    'tramcast.overlay.2': { pl: 'Trasa i następne przystanki tramwaju', en: 'A tram\'s route and next stops', ua: 'Маршрут і наступні зупинки трамвая' },
+    'tramcast.overlay.3': { pl: 'Wyszukiwanie jednej linii', en: 'Searching for one line', ua: 'Пошук однієї лінії' },
+    'tramcast.overlay.4': { pl: 'Centrum miasta, tylko tramwaje', en: 'City centre, trams only', ua: 'Центр міста, лише трамваї' },
+    'tramcast.overlay.5': { pl: 'Wersja na telefon', en: 'Mobile version', ua: 'Мобільна версія' },
+    'tramcast.goal.h2': { pl: 'Gdzie jest tramwaj<br><span class="grad">i ile ma opóźnienia</span>', en: 'Where the tram is<br><span class="grad">and how late it is</span>', ua: 'Де трамвай<br><span class="grad">і на скільки запізнюється</span>' },
+    'tramcast.goal.p1': { pl: 'TramCast korzysta z otwartych danych ZTP w Krakowie i pokazuje na jednej mapie, gdzie są pojazdy, dokąd jadą i jakie mają opóźnienie. Surowe dane zawierają fałszywe opóźnienia, na przykład pojazdów stojących na pętli, dlatego aplikacja filtruje je przed wyświetleniem.', en: 'TramCast uses open data from ZTP, Kraków\'s transport authority, and shows on one map where vehicles are, where they are heading and how late they are. The raw data contains false delays, for example for vehicles parked at a terminus, so the app filters them before showing anything.', ua: 'TramCast використовує відкриті дані ZTP у Кракові та показує на одній мапі, де перебуває транспорт, куди він прямує та на скільки запізнюється. Сирі дані містять хибні запізнення, наприклад для транспорту, що стоїть на кінцевій, тому застосунок відфільтровує їх перед показом.' },
+    'tramcast.goal.p2': { pl: 'Projekt jest w realizacji. Mapa działa już publicznie, a kolejnym krokiem jest model w Pythonie, który na podstawie zebranej historii przewidzi, jak opóźnienie zmieni się na następnych przystankach.', en: 'The project is in progress. The map is already public, and the next step is a Python model that will use the recorded history to predict how a delay changes over the next stops.', ua: 'Проєкт у розробці. Мапа вже доступна публічно, а наступним кроком є модель на Python, яка на основі зібраної історії прогнозуватиме, як запізнення зміниться на наступних зупинках.' },
+    'tramcast.feat.1.title': { pl: 'Mapa na żywo', en: 'Live map', ua: 'Мапа наживо' },
+    'tramcast.feat.1.desc': { pl: 'Około 600 pojazdów w dzień roboczy, dane odświeżane co 10 sekund', en: 'Around 600 vehicles on a weekday, refreshed every 10 seconds', ua: 'Близько 600 одиниць транспорту в будній день, оновлення кожні 10 секунд' },
+    'tramcast.feat.2.title': { pl: 'Rzeczywiste opóźnienia', en: 'Real delays', ua: 'Реальні запізнення' },
+    'tramcast.feat.2.desc': { pl: 'Położenie i godziny przyjazdu porównywane z rozkładem jazdy', en: 'Positions and arrival times compared with the timetable', ua: 'Розташування та час прибуття порівнюються з розкладом руху' },
+    'tramcast.feat.3.title': { pl: 'Szczegóły pojazdu', en: 'Vehicle details', ua: 'Деталі рейсу' },
+    'tramcast.feat.3.desc': { pl: 'Trasa na mapie, następne przystanki oraz godziny planowe i przewidywane', en: 'Route on the map, next stops, and planned and expected times', ua: 'Маршрут на мапі, наступні зупинки, запланований та очікуваний час' },
+    'tramcast.feat.4.title': { pl: 'Wyszukiwanie i filtry', en: 'Search and filters', ua: 'Пошук і фільтри' },
+    'tramcast.feat.4.desc': { pl: 'Wybór linii, tramwajów lub autobusów i lista najbardziej spóźnionych', en: 'Pick a line, trams or buses, and see the most delayed vehicles', ua: 'Вибір лінії, трамваїв чи автобусів і список найбільших запізнень' },
+    'tramcast.feat.5.title': { pl: 'Historia opóźnień', en: 'Delay history', ua: 'Історія запізнень' },
+    'tramcast.feat.5.desc': { pl: 'Jeden wiersz na kurs i przystanek w SQLite, przygotowany do uczenia modelu', en: 'One SQLite row per trip and stop, ready for training a model', ua: 'Один рядок на рейс і зупинку в SQLite, підготовлений для навчання моделі' },
+    'tramcast.feat.6.title': { pl: 'Telefon i komputer', en: 'Mobile and desktop', ua: 'Телефон і комп\'ютер' },
+    'tramcast.feat.6.desc': { pl: 'Układ dopasowany do małych i dużych ekranów', en: 'Layout adapted to small and large screens', ua: 'Інтерфейс адаптований до малих і великих екранів' },
+    'tramcast.tech.1.desc': { pl: 'Cała logika aplikacji: pobieranie danych, rozkład jazdy i obliczanie opóźnień.', en: 'All application logic: fetching data, the timetable and delay calculation.', ua: 'Уся логіка застосунку: отримання даних, розклад руху та обчислення запізнень.' },
+    'tramcast.tech.2.desc': { pl: 'API dla mapy i zadanie w tle, które asynchronicznie pobiera dane.', en: 'API for the map and a background task that fetches data asynchronously.', ua: 'API для мапи та фонове завдання, яке асинхронно отримує дані.' },
+    'tramcast.tech.3.desc': { pl: 'Standard danych transportu publicznego w formacie Protocol Buffers.', en: 'The public transport data standard, encoded with Protocol Buffers.', ua: 'Стандарт даних громадського транспорту у форматі Protocol Buffers.' },
+    'tramcast.tech.4.desc': { pl: 'Rozkład jazdy z ponad 800 tys. wierszy i historia opóźnień.', en: 'A timetable with over 800,000 rows and the delay history.', ua: 'Розклад руху з понад 800 тис. рядків та історія запізнень.' },
+    'tramcast.tech.5.desc': { pl: 'Mapa i płynny ruch setek pojazdów w czystym JavaScripcie.', en: 'The map and smooth movement of hundreds of vehicles in plain JavaScript.', ua: 'Мапа та плавний рух сотень транспортних засобів на чистому JavaScript.' },
+    'tramcast.tech.6.desc': { pl: 'Ta sama aplikacja uruchamia się tak samo na komputerze i na serwerze.', en: 'The app runs the same way on a computer and on the server.', ua: 'Застосунок однаково запускається на комп\'ютері та на сервері.' },
+    'tramcast.tech.7.desc': { pl: 'Testy po każdej zmianie i automatyczne przygotowanie rozkładu jazdy.', en: 'Tests after every change and automatic timetable builds.', ua: 'Тести після кожної зміни та автоматична підготовка розкладу руху.' },
+    'tramcast.tech.8.desc': { pl: 'Testy obliczeń, danych i API oraz kontrola stylu kodu.', en: 'Tests for calculations, data and the API, plus code style checks.', ua: 'Тести обчислень, даних та API, а також перевірка стилю коду.' },
+    'tramcast.tech.9.desc': { pl: 'Publiczna wersja aplikacji uruchomiona z obrazu Dockera.', en: 'The public version of the app, running from a Docker image.', ua: 'Публічна версія застосунку, запущена з образу Docker.' },
+    'tramcast.arch.1.title': { pl: 'Pobranie danych na żywo', en: 'Fetching live data', ua: 'Отримання даних наживо' },
+    'tramcast.arch.1.desc': { pl: 'Zadanie w tle co 10 sekund pobiera pliki z położeniem pojazdów i godzinami przyjazdów, a potem dekoduje Protocol Buffers.', en: 'Every 10 seconds a background task downloads vehicle positions and arrival times and decodes the Protocol Buffers.', ua: 'Кожні 10 секунд фонове завдання завантажує розташування транспорту й час прибуття та декодує Protocol Buffers.' },
+    'tramcast.arch.2.title': { pl: 'Dopasowanie do rozkładu', en: 'Matching the timetable', ua: 'Зіставлення з розкладом' },
+    'tramcast.arch.2.desc': { pl: 'Każdy pojazd jest łączony ze swoim kursem. Przystanki są dopasowywane w kolejności jazdy, bo trasa może dwa razy mijać ten sam przystanek.', en: 'Each vehicle is linked to its trip. Stops are matched in travel order, because a route can pass the same stop twice.', ua: 'Кожен транспортний засіб пов\'язується зі своїм рейсом. Зупинки зіставляються в порядку руху, бо маршрут може двічі проходити ту саму зупинку.' },
+    'tramcast.arch.3.title': { pl: 'Filtr fałszywych opóźnień', en: 'Filtering false delays', ua: 'Фільтр хибних запізнень' },
+    'tramcast.arch.3.desc': { pl: 'Pojazd czekający na odjazd lub kończący trasę nie dostaje opóźnienia, tylko szary kolor na mapie.', en: 'A vehicle waiting to depart or finishing its trip gets no delay, just a grey marker on the map.', ua: 'Транспорт, що чекає на відправлення або завершує маршрут, не отримує запізнення, лише сірий колір на мапі.' },
+    'tramcast.arch.4.title': { pl: 'Historia bez duplikatów', en: 'History without duplicates', ua: 'Історія без дублікатів' },
+    'tramcast.arch.4.desc': { pl: 'Kolejne pomiary tego samego przystanku aktualizują jeden wiersz, więc baza rośnie powoli.', en: 'New measurements for the same stop update a single row, so the database grows slowly.', ua: 'Нові вимірювання для тієї самої зупинки оновлюють один рядок, тому база зростає повільно.' },
+    'tramcast.arch.5.title': { pl: 'Gotowy rozkład jazdy', en: 'Prebuilt timetable', ua: 'Готовий розклад руху' },
+    'tramcast.arch.5.desc': { pl: 'GitHub Actions co godzinę sprawdza rozkład i publikuje gotową bazę. W teście skróciło to pracę procesora przy starcie z 9,3 do 2,2 sekundy.', en: 'GitHub Actions checks the timetable every hour and publishes a ready database. In a test this cut the CPU time of a start from 9.3 to 2.2 seconds.', ua: 'GitHub Actions щогодини перевіряє розклад і публікує готову базу. У тесті це скоротило процесорний час запуску з 9,3 до 2,2 секунди.' },
+    'tramcast.arch.6.title': { pl: 'API i mapa', en: 'API and map', ua: 'API та мапа' },
+    'tramcast.arch.6.desc': { pl: 'Przeglądarka dostaje gotowy wynik z API, a pojazdy płynnie przesuwają się między kolejnymi odczytami.', en: 'The browser gets the prepared result from the API, and vehicles move smoothly between readings.', ua: 'Браузер отримує готовий результат з API, а транспорт плавно рухається між оновленнями.' },
+    'tramcast.notes.label': { pl: 'Uwagi techniczne', en: 'Technical notes', ua: 'Технічні примітки' },
+    'tramcast.notes.title': { pl: 'Co warto wiedzieć', en: 'Good to know', ua: 'Що варто знати' },
+    'tramcast.note.1': { pl: 'Darmowy serwer zasypia bez ruchu, więc pierwsze wejście może potrwać około minuty', en: 'The free server sleeps when idle, so the first visit can take about a minute', ua: 'Безкоштовний сервер засинає без відвідувачів, тому перше відкриття може тривати близько хвилини' },
+    'tramcast.note.2': { pl: 'Kursy nocne należą do poprzedniego dnia, a obliczenia uwzględniają też zmianę czasu', en: 'Night trips belong to the previous day, and the calculation also handles clock changes', ua: 'Нічні рейси належать до попереднього дня, а обчислення враховують і переведення годинника' },
+    'tramcast.note.3': { pl: 'Gdy pobrany plik jest pusty lub ucięty, aplikacja ponawia próbę i zachowuje ostatnie dobre dane', en: 'If a downloaded file is empty or cut off, the app retries and keeps the last good data', ua: 'Якщо завантажений файл порожній або обрізаний, застосунок повторює спробу та зберігає останні коректні дані' },
+    'tramcast.note.4': { pl: 'Każda zmiana w kodzie uruchamia testy i sprawdza, czy kontener Dockera działa', en: 'Every code change runs the tests and checks that the Docker container works', ua: 'Кожна зміна в коді запускає тести та перевіряє роботу контейнера Docker' },
+    'tramcast.note.5': { pl: 'Dane: ZTP w Krakowie, CC BY 4.0. Projekt jest niezależny od ZTP i MPK', en: 'Data: ZTP w Krakowie, CC BY 4.0. The project is independent of ZTP and MPK', ua: 'Дані: ZTP w Krakowie, CC BY 4.0. Проєкт не пов\'язаний із ZTP та MPK' },
+    'tramcast.note.6': { pl: 'W przygotowaniu: model przewidujący opóźnienia na kolejnych przystankach', en: 'In preparation: a model predicting delays at the next stops', ua: 'У підготовці: модель, що прогнозує запізнення на наступних зупинках' },
+    'tramcast.req.1': { pl: 'Docker lub Python 3.13', en: 'Docker or Python 3.13', ua: 'Docker або Python 3.13' },
+    'tramcast.req.2': { pl: 'Bez kluczy API i kont', en: 'No API keys or accounts', ua: 'Без ключів API та облікових записів' },
+    'tramcast.step.1.title': { pl: 'Sklonuj repozytorium', en: 'Clone the repository', ua: 'Клонуй репозиторій' },
+    'tramcast.step.2.title': { pl: 'Uruchom w Dockerze', en: 'Run with Docker', ua: 'Запусти в Docker' },
+    'tramcast.step.3.title': { pl: 'Albo uruchom bez Dockera (Windows)', en: 'Or run without Docker (Windows)', ua: 'Або запусти без Docker (Windows)' },
+    'tramcast.step.4.title': { pl: 'Otwórz mapę w przeglądarce', en: 'Open the map in a browser', ua: 'Відкрий мапу в браузері' },
+    'tramcast.team.role': { pl: 'Backend · Dane · Frontend · Wdrożenie', en: 'Backend · Data · Frontend · Deployment', ua: 'Backend · Дані · Frontend · Розгортання' },
+
     /* ════ VAELOQ ════ */
     'vaeloq.category': { pl: 'Web Development · RAG / AI', en: 'Web Development · RAG / AI', ua: 'Веброзробка · RAG / AI' },
     'vaeloq.status':   { pl: 'W realizacji', en: 'In progress', ua: 'У розробці' },
@@ -1831,6 +1898,7 @@ window.I18N = (function () {
     if (/\/projects\/iot/.test(p))         return 'iot';
     if (/\/projects\/ml/.test(p))          return 'ml';
     if (/\/projects\/aiplanner/.test(p))   return 'aiplanner';
+    if (/\/projects\/tramcast/.test(p))    return 'tramcast';
     if (/\/projects\/vaultify/.test(p))    return 'vaultify';
     if (/\/projects\/vaeloq/.test(p))      return 'vaeloq';
     if (/\/projects\/omniscale/.test(p))   return 'omniscale';
@@ -1935,6 +2003,7 @@ window.I18N = (function () {
     if (page === 'vaultify') applyVaultify(lang);
     if (page === 'vaeloq') applyVaeloq(lang);
     if (page === 'omniscale') applySharedDetail(lang);
+    if (page === 'tramcast') applySharedDetail(lang);
 
     /* ── DATA ATTR TRANSLATIONS ── */
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -2040,6 +2109,7 @@ window.I18N = (function () {
   const cards = document.querySelectorAll('.project-card');
   const descKeys = {
     'osk-expert/index.html': 'projects.osk.desc',
+    'tramcast/index.html': 'projects.tramcast.desc',
     'vaultify/index.html': 'projects.vaultify.desc',
     'vaeloq/index.html': 'projects.vaeloq.desc',
     'omniscale/index.html': 'projects.omniscale.desc',

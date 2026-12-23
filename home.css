@@ -100,7 +100,7 @@
 
 .work-gallery {
   display: grid;
-  grid-template-columns: minmax(0, 1.22fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(14px, 2.3vw, 32px);
   align-items: start;
 }
@@ -110,13 +110,12 @@
 .work-image {
   display: grid;
   place-items: center;
-  aspect-ratio: 1.27;
+  aspect-ratio: 1.6;
   overflow: hidden;
   padding: clamp(12px, 2.1vw, 28px);
   border-radius: var(--radius);
   background: var(--media, var(--bg2));
 }
-.work-item:first-child .work-image { aspect-ratio: 1.42; }
 .work-image img {
   width: 100%;
   max-height: 100%;
@@ -259,14 +258,11 @@
 }
 @media (max-width: 740px) {
   .about-inner { grid-template-columns: minmax(0, 1fr); }
-  .work-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .work-item:first-child { grid-column: 1 / -1; }
-  .work-item:first-child .work-image { aspect-ratio: 1.65; }
   .about-timeline { max-width: 36rem; }
 }
 @media (max-width: 510px) {
   .work-gallery { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }
-  .work-image, .work-item:first-child .work-image { aspect-ratio: 1.58; }
+  .work-image { aspect-ratio: 1.58; }
   .profile-summary { align-items: flex-start; flex-direction: column; }
   .card-stats { width: 100%; }
 }
