@@ -10,7 +10,6 @@
 </head>
 <body>
 
-  <!-- LOGOWANIE -->
   <div id="loginView" class="admin-login">
     <div class="admin-login-card">
       <h1>Command Center</h1>
@@ -23,7 +22,6 @@
     </div>
   </div>
 
-  <!-- DASHBOARD -->
   <div id="dashboardView" style="display:none;">
     <div class="admin-shell">
       <header class="admin-header">
@@ -39,7 +37,6 @@
       </header>
 
       <div class="admin-grid">
-        <!-- KPI -->
         <div class="admin-card col-3">
           <h2>Page Views (lokalne)</h2>
           <div class="stat-value" id="statPageviews">—</div>
@@ -61,7 +58,6 @@
           <div class="stat-sub">Jedyny jawny sygnał kontaktu</div>
         </div>
 
-        <!-- CountAPI legacy -->
         <div class="admin-card col-3">
           <h2>Dziś (CountAPI)</h2>
           <div class="stat-value" id="statDay">—</div>
@@ -79,7 +75,6 @@
           <div class="stat-value" id="statTotal">—</div>
         </div>
 
-        <!-- Live feed -->
         <div class="admin-card col-8">
           <h2>Live Activity Log</h2>
           <div class="live-feed" id="liveFeed">
@@ -87,25 +82,21 @@
           </div>
         </div>
 
-        <!-- Explicit contact actions -->
         <div class="admin-card col-4">
           <h2>Akcje kontaktowe</h2>
           <div class="leads-list" id="leadsList"></div>
         </div>
 
-        <!-- Projects -->
         <div class="admin-card col-4">
           <h2>Popularne projekty</h2>
           <div id="projectBars"></div>
         </div>
 
-        <!-- Page time -->
         <div class="admin-card col-4">
           <h2>Czas na podstronach</h2>
           <div id="pageDurations"></div>
         </div>
 
-        <!-- Visit log -->
         <div class="admin-card col-12">
           <h2>Dziennik wizyt</h2>
           <div class="admin-table-wrap">
@@ -129,7 +120,6 @@
           <div id="sessionJourneys"></div>
         </div>
 
-        <!-- Quick toggles -->
         <div class="admin-card col-6">
           <h2>Quick Theme / Content Toggle</h2>
           <div class="control-group">

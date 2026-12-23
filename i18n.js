@@ -1,28 +1,17 @@
-/* ═══════════════════════════════════════════════
-   i18n.js — Globalny system tłumaczeń
-   Importowany przez main.js na każdej podstronie.
-   Język przechowywany w localStorage('lang').
-   Obsługiwane języki: pl, en, ua
-═══════════════════════════════════════════════ */
-
 window.I18N = (function () {
 
   const SUPPORTED_LANGS = ['pl', 'en', 'ua'];
 
-  /* ── SŁOWNIK ────────────────────────────────── */
   const T = {
 
-    /* ════ NAVBAR (wszystkie strony) ════ */
     'nav.projects': { pl: 'Projekty',    en: 'Projects',    ua: 'Проєкти' },
     'nav.contact':  { pl: 'Kontakt',     en: 'Contact',     ua: 'Контакти' },
     'nav.cv':       { pl: 'Pobierz CV',  en: 'Download CV', ua: 'Завантажити CV' },
     'nav.home':     { pl: 'Home',        en: 'Home',        ua: 'Головна' },
     'nav.skip':     { pl: 'Przejdź do treści', en: 'Skip to content', ua: 'Перейти до вмісту' },
 
-    /* ════ FOOTER (wszystkie strony) ════ */
     'footer.copy': { pl: '© 2026 Andrii Torianyk', en: '© 2026 Andrii Torianyk', ua: '© 2026 Andrii Torianyk' },
 
-    /* ════ HOME — index.html ════ */
     'home.badge':       { pl: 'Poszukuję pracy\u00a0·\u00a0Kraków, Rzeszów, Tarnów / Remote',
                           en: 'Open to work\u00a0·\u00a0Kraków, Rzeszów, Tarnów / Remote',
                           ua: 'Шукаю роботу\u00a0·\u00a0Краків, Жешув, Тарнув / Віддалено' },
@@ -60,7 +49,6 @@ window.I18N = (function () {
     'home.tl.4.title': { pl: 'Poszukuję pracy',       en: 'Looking for a job', ua: 'Шукаю роботу' },
     'home.tl.4.sub':   { pl: 'Junior Software Engineer', en: 'Junior Software Engineer', ua: 'Junior Software Engineer' },
 
-    /* ════ CONTACT — contact/index.html ════ */
     'contact.eyebrow':   { pl: 'Kontakt',     en: 'Contact', ua: 'Контакти' },
     'contact.title':     { pl: 'Porozmawiajmy', en: "Let's talk", ua: 'Поговорімо' },
     'contact.desc':      { pl: 'Szukam pracy jako Junior Developer. Chętnie porozmawiam o projekcie, współpracy.',
@@ -89,7 +77,6 @@ window.I18N = (function () {
                               en: 'The form requires an HTTP server. Use a local server or deploy the site online.',
                               ua: 'Для роботи форми потрібен HTTP-сервер. Використайте локальний сервер або опублікуйте сайт.' },
 
-    /* ════ PROJECTS LIST — projects/index.html ════ */
     'projects.eyebrow':  { pl: 'Moje prace', en: 'My work',  ua: 'Мої роботи' },
     'projects.title':    { pl: 'Projekty',   en: 'Projects', ua: 'Проєкти' },
     'projects.desc':     { pl: 'Aplikacje webowe, mobilne, gry i narzędzia backendowe — tu trafia wszystko co zbudowałem.',
@@ -116,6 +103,7 @@ window.I18N = (function () {
                               ua: 'Android-застосунок для вивчення української мови — тести з таймером, гра Word Search, навчальні меми та авторизація Firebase. 18 екранів, 10 тем, 120 запитань.' },
     'projects.ualingo.link':{ pl: 'Zobacz projekt', en: 'View project', ua: 'Переглянути проєкт' },
     'projects.tramcast.desc': { pl: 'Mapa krakowskich tramwajów i autobusów na żywo z rzeczywistymi opóźnieniami. Backend w Pythonie łączy otwarte dane miasta z rozkładem jazdy, a zebrana historia posłuży do przewidywania opóźnień.', en: 'A live map of Kraków\'s trams and buses with real delays. A Python backend combines the city\'s open data with the timetable, and the recorded history will be used to predict delays.', ua: 'Мапа краківських трамваїв та автобусів наживо з реальними запізненнями. Backend на Python поєднує відкриті дані міста з розкладом руху, а зібрана історія слугуватиме для прогнозування запізнень.' },
+    'projects.tenderlytics.desc': { pl: 'Prognoza konkurencji w przetargach publicznych. Model nauczony na ponad 100 tysiącach zakończonych przetargów wskazuje otwarte, w których wystartuje mało firm, i pokazuje ceny z przeszłości. Projekt live.', en: 'Competition forecasts for public tenders. A model trained on more than 100,000 finished tenders points to open ones that few companies will enter and shows past prices. Live project.', ua: 'Прогноз конкуренції в публічних тендерах. Модель, навчена на понад 100 тисячах завершених тендерів, вказує на відкриті, у яких візьме участь мало компаній, і показує ціни з минулого. Проєкт онлайн.' },
     'projects.vaultify.desc': { pl: 'Zero-knowledge aplikacja do jednorazowego udostępniania sekretów — hasła i klucze API szyfrowane lokalnie w przeglądarce (AES-256-GCM), zanim cokolwiek trafi na serwer. Read-once, podział klucza Shamira i tryb wabika.',
                             en: 'Zero-knowledge app for one-time secret sharing — passwords and API keys encrypted locally in the browser (AES-256-GCM) before anything reaches the server. Read-once, Shamir key splitting and a decoy mode.',
                             ua: 'Zero-knowledge застосунок для одноразового обміну секретами — паролі та API-ключі шифруються локально в браузері (AES-256-GCM), перш ніж щось потрапить на сервер. Read-once, розділення ключа за Шаміром і режим приманки.' },
@@ -164,7 +152,6 @@ window.I18N = (function () {
 
 'projects.card.link': { pl: 'Zobacz projekt', en: 'View project', ua: 'Переглянути проєкт' },
 
-  /* ════ GLOW BEAUTY SALON — project detail ════ */
   'glow.category': { pl: 'Web Development · Frontend', en: 'Web Development · Frontend', ua: 'Веброзробка · Frontend' },
   'glow.badge.uni': { pl: 'Projekt fikcyjny', en: 'Fictional project', ua: 'Вигаданий проєкт' },
   'glow.tagline': { pl: 'Zmysłowy landing page fikcyjnego salonu urody i zabiegów kosmetycznych — zbudowany w czystym HTML5, CSS3 i JavaScript, z wielojęzycznym interfejsem (PL/EN/UA) i estetyką glassmorphism.', en: 'A sensual landing page for a fictional beauty and cosmetics salon — built in pure HTML5, CSS3 and JavaScript, with a multilingual interface (PL/EN/UA) and a glassmorphism aesthetic.', ua: 'Чуттєва лендинг-сторінка вигаданого салону краси та косметологічних процедур — створена на чистих HTML5, CSS3 і JavaScript із багатомовним інтерфейсом (PL/EN/UA) та естетикою glassmorphism.' },
@@ -266,7 +253,6 @@ window.I18N = (function () {
   'glow.meta.fictional': { pl: 'Projekt fikcyjny', en: 'Fictional project', ua: 'Вигаданий проєкт' },
   'glow.note': { pl: '<em>Uwaga:</em> GLOW Beauty Salon to w całości fikcyjny projekt stworzony wyłącznie w celach portfolio i edukacyjnych. Nazwa salonu, zabiegi, zdjęcia, opinie i dane kontaktowe są wymyślone i nie reprezentują żadnej rzeczywistej firmy ani klienta.', en: '<em>Note:</em> GLOW Beauty Salon is an entirely fictional project created solely for portfolio and educational purposes. The salon name, treatments, photos, testimonials and contact details are invented and do not represent any real business or client.', ua: '<em>Примітка:</em> GLOW Beauty Salon — повністю вигаданий проєкт, створений виключно для портфоліо та навчання. Назва салону, процедури, фотографії, відгуки та контактні дані вигадані й не представляють жодну реальну компанію чи клієнта.' },
 
-  /* ════ APEX BUILD — project detail ════ */
   'apex.category': { pl: 'Web Development · Frontend', en: 'Web Development · Frontend', ua: 'Веброзробка · Frontend' },
   'apex.badge.uni': { pl: 'Studium przypadku', en: 'Case study', ua: 'Кейс-стаді' },
   'apex.tagline': { pl: 'Nowoczesna strona promocyjna (landing page) zbudowana w oparciu o semantyczny HTML5, CSS3 i JavaScript — kompletne studium przypadku pokazujące pełen cykl budowy strony sprzedażowej, bez frameworków, jako projekt portfolio.', en: 'A modern promotional landing page built with semantic HTML5, CSS3 and JavaScript — a complete case study showing the full lifecycle of building a sales page without frameworks, as a portfolio project.', ua: 'Сучасна промоційна лендинг-сторінка на семантичному HTML5, CSS3 і JavaScript — повний кейс, що показує весь цикл створення сторінки продажів без фреймворків як портфоліо-проєкт.' },
@@ -369,7 +355,6 @@ window.I18N = (function () {
   'apex.meta.type': { pl: 'Portfolio / studium przypadku', en: 'Portfolio / case study', ua: 'Портфоліо / кейс-стаді' },
   'apex.note': { pl: '<em>Uwaga:</em> Apex Build Landing Page to projekt portfolio/studium przypadku stworzony wyłącznie w celach edukacyjnych i demonstracyjnych. Nie został stworzony dla rzeczywistego klienta — treści, dane i opinie mają charakter wymyślony, a kod jest czysty, dobrze zorganizowany i gotowy do pokazania potencjalnym pracodawcom.', en: '<em>Note:</em> Apex Build Landing Page is a portfolio case study created solely for educational and demonstration purposes. It was not created for a real client — the content, data and testimonials are fictional, while the code is clean, well organized and ready to show potential employers.', ua: '<em>Примітка:</em> Apex Build Landing Page — портфоліо-кейс, створений виключно для навчання та демонстрації. Проєкт не створювався для реального клієнта: контент, дані й відгуки вигадані, а код чистий, добре організований і готовий для презентації потенційним роботодавцям.' },
 
-  /* ════ LUMINA DENTAL — project detail ════ */
   'lumina.category': { pl: 'Web Development · Frontend', en: 'Web Development · Frontend', ua: 'Веброзробка · Frontend' },
   'lumina.badge.uni': { pl: 'Projekt fikcyjny', en: 'Fictional project', ua: 'Вигаданий проєкт' },
   'lumina.tagline': { pl: 'Nowoczesna, responsywna strona docelowa dla fikcyjnej kliniki stomatologicznej — zbudowana w czystym HTML5, CSS3 i JavaScript, prezentująca profesjonalny, budzący zaufanie wizerunek marki medycznej.', en: 'A modern, responsive landing page for a fictional dental clinic — built in pure HTML5, CSS3 and JavaScript, presenting a professional and trustworthy medical brand.', ua: 'Сучасна адаптивна лендинг-сторінка для вигаданої стоматологічної клініки — створена на чистих HTML5, CSS3 і JavaScript, що представляє професійний і надійний медичний бренд.' },
@@ -470,7 +455,6 @@ window.I18N = (function () {
   'lumina.meta.fictional': { pl: 'Projekt fikcyjny', en: 'Fictional project', ua: 'Вигаданий проєкт' },
   'lumina.note': { pl: '<em>Uwaga:</em> Lumina Dental to w całości fikcyjny projekt demonstracyjny stworzony wyłącznie w celach portfolio i edukacyjnych. Klient, teksty, grafiki, personel oraz dane kontaktowe są wymyślone i nie reprezentują żadnej rzeczywistej kliniki stomatologicznej ani pacjenta.', en: '<em>Note:</em> Lumina Dental is an entirely fictional demonstration project created solely for portfolio and educational purposes. The client, text, graphics, staff and contact details are invented and do not represent any real dental clinic or patient.', ua: '<em>Примітка:</em> Lumina Dental — повністю вигаданий демонстраційний проєкт, створений виключно для портфоліо та навчання. Клієнт, тексти, графіка, персонал і контактні дані вигадані та не представляють жодну реальну стоматологічну клініку чи пацієнта.' },
 
-  /* ════ BARBER CRAFT — project detail ════ */
   'barber.category': { pl: 'Web Development · Frontend', en: 'Web Development · Frontend', ua: 'Веброзробка · Frontend' },
   'barber.badge.uni': { pl: 'Projekt fikcyjny', en: 'Fictional project', ua: 'Вигаданий проєкт' },
   'barber.tagline': { pl: 'Premium, ciemna strona typu landing page dla fikcyjnego salonu fryzjerskiego — zbudowana w czystym HTML5, CSS3 i JavaScript, bez frameworków, jako demonstracja nowoczesnego, responsywnego frontendu i dbałości o detal wizualny.', en: 'A premium dark landing page for a fictional barbershop — built in pure HTML5, CSS3 and JavaScript without frameworks, demonstrating modern responsive frontend development and attention to visual detail.', ua: 'Преміальна темна лендинг-сторінка для вигаданого барбершопу — створена на чистих HTML5, CSS3 і JavaScript без фреймворків як демонстрація сучасного адаптивного frontend та уваги до візуальних деталей.' },
@@ -570,7 +554,6 @@ window.I18N = (function () {
   'barber.meta.fictional': { pl: 'Projekt fikcyjny', en: 'Fictional project', ua: 'Вигаданий проєкт' },
   'barber.note': { pl: '<em>Uwaga:</em> Barber Craft Landing to w całości fikcyjny projekt stworzony wyłącznie w celach edukacyjnych i portfolio. Wszystkie dane, nazwy, zdjęcia, recenzje i informacje kontaktowe są wymyślone i nie reprezentują żadnego rzeczywistego salonu fryzjerskiego ani klienta.', en: '<em>Note:</em> Barber Craft Landing is an entirely fictional project created solely for educational and portfolio purposes. All data, names, photos, reviews and contact information are invented and do not represent any real barbershop or client.', ua: '<em>Примітка:</em> Barber Craft Landing — повністю вигаданий проєкт, створений виключно для навчання та портфоліо. Усі дані, назви, фотографії, відгуки й контактна інформація вигадані та не представляють жоден реальний барбершоп чи клієнта.' },
 
-    /* ════ SHARED — project detail pages ════ */
     'proj.back':          { pl: 'Wróć do projektów',   en: 'Back to projects',   ua: 'Повернутися до проєктів' },
     'proj.screenshots':   { pl: 'Screenshots',          en: 'Screenshots',        ua: 'Скриншоти' },
     'proj.gallery.title': { pl: 'w akcji',              en: 'in action',          ua: 'у дії' },
@@ -613,7 +596,6 @@ window.I18N = (function () {
     'proj.controls.kbdmouse': { pl: 'Klawiatura i mysz', en: 'Keyboard & mouse',  ua: 'Клавіатура та миша' },
     'proj.screens.label': { pl: 'Ekrany',               en: 'Screens',            ua: 'Екрани' },
 
-    /* ════ QUIZ APP ════ */
     'quiz.category':        { pl: 'Mobile Development · React Native · Education', en: 'Mobile Development · React Native · Education', ua: 'Мобільна розробка · React Native · Освіта' },
     'quiz.badge.uni':       { pl: 'Projekt własny', en: 'Personal project', ua: 'Власний проєкт' },
     'quiz.tagline':         { pl: 'Mobilna aplikacja edukacyjna do rozwiązywania testów wielokrotnego wyboru — timer na każde pytanie, ranking wyników, tryb offline z SQLite i synchronizacja z REST API. React Native 0.82, TypeScript 91%.',
@@ -729,7 +711,6 @@ window.I18N = (function () {
     'quiz.step.3.title':    { pl: 'Uruchom Metro i aplikację', en: 'Run Metro and the app', ua: 'Запусти Metro та застосунок' },
     'quiz.btn.api':         { pl: 'API', en: 'API', ua: 'API' },
 
-    /* ════ RACING 3D ════ */
     'racing.category':  { pl: 'Game Development · Grafika 3D', en: 'Game Development · 3D Graphics', ua: 'Розробка ігор · 3D-графіка' },
     'racing.tagline':   { pl: 'Autorski silnik wyścigowy napisany w C++ i OpenGL 3.3 — od renderowania shaderów po symulację fizyki Bullet Physics.',
                           en: 'Custom racing engine written in C++ and OpenGL 3.3 — from shader rendering to Bullet Physics simulation.',
@@ -789,7 +770,6 @@ window.I18N = (function () {
     'racing.arch.6.title': { pl: 'AI — Waypoints + P-Controller', en: 'AI — Waypoints + P-Controller', ua: 'AI — Waypoints + P-Controller' },
     'racing.arch.6.desc': { pl: 'Przeciwnik podąża za punktami nawigacyjnymi toru. Kąt skrętu obliczany przez atan2 i ograniczany przez glm::clamp.', en: 'The opponent follows track waypoints. Steering angle is calculated by atan2 and clamped using glm::clamp.', ua: 'Суперник рухається за навігаційними точками траси. Кут повороту обчислюється через atan2 і обмежується через glm::clamp.' },
 
-    /* ════ WYSPA MYSTERY ════ */
     'wyspa.category': { pl: 'Game Development · Unity 3D', en: 'Game Development · Unity 3D', ua: 'Розробка ігор · Unity 3D' },
     'wyspa.tagline':  { pl: 'Survivalowa gra FPS z systemem zagadek logicznych. Eksploruj niebezpieczną wyspę, unikaj drapieżnika i znajdź sposób na wezwanie pomocy przed zapadnięciem zmroku.',
                         en: 'Survival FPS game with a logic puzzle system. Explore the dangerous island, avoid the predator and find a way to call for help before nightfall.',
@@ -847,7 +827,6 @@ window.I18N = (function () {
     'wyspa.arch.6.title': { pl: 'Warunki wygranej / porażki', en: 'Win / lose conditions', ua: 'Умови перемоги / поразки' },
     'wyspa.arch.6.desc': { pl: 'Gracz wygrywa zapalając ognisko z zebranymi zapałkami. Przegrywa gdy wilk dotknie go lub gdy minie limit czasu.', en: 'The player wins by lighting the campfire with matches. They lose if the wolf touches them or time runs out.', ua: 'Гравець перемагає, розпаливши вогнище зібраними сірниками. Програє, якщо вовк торкнеться його або скінчиться час.' },
 
-    /* ════ BLOG APP ════ */
     'blog.category':  { pl: 'Web Development · Fullstack', en: 'Web Development · Fullstack', ua: 'Веброзробка · Fullstack' },
     'blog.tagline':   { pl: 'Fullstackowa aplikacja blogowa zbudowana w Angular + Node.js — system postów, komentarzy, ocen i ulubionych. Panel admina, autoryzacja JWT i Server-Side Rendering.',
                         en: 'Fullstack blog application built with Angular + Node.js — posts, comments, ratings and favourites. Admin panel, JWT auth and Server-Side Rendering.',
@@ -905,7 +884,6 @@ window.I18N = (function () {
     'blog.arch.6.title': { pl: 'Dark / Light Mode', en: 'Dark / Light Mode', ua: 'Темний / світлий режим' },
     'blog.arch.6.desc': { pl: 'ThemeService przełącza klasę na body i zapisuje preferencje w localStorage. Zmiany CSS przez custom properties — brak przeładowania strony.', en: 'ThemeService toggles a class on body and saves preferences to localStorage. CSS changes via custom properties — no page reload.', ua: 'ThemeService перемикає клас на body та зберігає налаштування в localStorage. Зміни CSS через custom properties — без перезавантаження сторінки.' },
 
-    /* ════ OSK EXPERT ════ */
     'osk.category':  { pl: 'Web Development · Freelance', en: 'Web Development · Freelance', ua: 'Веброзробка · Фриланс' },
     'osk.tagline':   { pl: 'Kompletna strona internetowa dla ośrodka szkolenia kierowców — od projektu UI po wdrożenie. Panel administracyjny, system aktualności, terminy kursów i statystyki odwiedzin dla właściciela.',
                        en: 'Complete website for a driving school — from UI design to deployment. Admin panel, news system, course dates and visit statistics for the owner.',
@@ -968,7 +946,6 @@ window.I18N = (function () {
     'osk.arch.6.title': { pl: 'Timeline "Jak zacząć"', en: 'Timeline "How to start"', ua: 'Таймлайн «Як почати»' },
     'osk.arch.6.desc': { pl: 'Krok po kroku: Zapisz się → PKK → Kurs → Egzamin', en: 'Step by step: Sign up → PKK → Course → Exam', ua: 'Крок за кроком: Запишись → PKK → Курс → Іспит' },
 
-    /* ════ UALINGO ════ */
     'ualingo.category': { pl: 'Mobile Development · Android', en: 'Mobile Development · Android', ua: 'Мобільна розробка · Android' },
     'ualingo.tagline':  { pl: 'Aplikacja mobilna Android do nauki języka ukraińskiego — interaktywne quizy, gry słowne, memy edukacyjne i system autoryzacji Firebase. Duolingo-like experience w natywnym Javie.',
                           en: 'Android mobile app for learning Ukrainian — interactive quizzes, word games, educational memes and Firebase auth. Duolingo-like experience in native Java.',
@@ -1019,7 +996,7 @@ window.I18N = (function () {
     'ualingo.arch.5.desc': { pl: 'Interaktywna plansza z literami cyrylicy. Użytkownik zaznacza litery po kolei — po znalezieniu słowa licznik się zwiększa i słowo zostaje podświetlone.', en: 'Interactive Cyrillic board. The user selects letters in order — when a word is found the counter increases and the word is highlighted.', ua: 'Інтерактивна дошка з кириличними літерами. Користувач обирає літери по черзі — при знаходженні слова лічильник збільшується, а слово підсвічується.' },
     'ualingo.arch.6.title': { pl: '18 Activities — nawigacja', en: '18 Activities — navigation', ua: '18 Activities — навігація' },
     'ualingo.arch.6.desc': { pl: 'Dolny pasek nawigacyjny z 3 ikonami (Dom, Gry, Profil) dostępny na każdym ekranie. Intent-based routing między wszystkimi 18 Activities.', en: 'Bottom navigation bar with 3 icons (Home, Games, Profile) available on every screen. Intent-based routing between all 18 Activities.', ua: 'Нижня навігаційна панель із 3 іконками (Дім, Ігри, Профіль) доступна на кожному екрані. Intent-маршрутизація між усіма 18 Activities.' },
-    /* ════ IOT APP ════ */
+
     'iot.category': { pl: 'Mobile Development · React Native · IoT', en: 'Mobile Development · React Native · IoT', ua: 'Мобільна розробка · React Native · IoT' },
     'iot.tagline':  { pl: 'Cross-platform aplikacja mobilna do sterowania urządzeniami smart home — dodawaj lampy, rolety i inne urządzenia, przypisuj im miejsce, kolor i komendy sterujące.',
               en: 'Cross-platform mobile app for smart home control — add lights, blinds and other devices, assign room, color and control commands.',
@@ -1068,7 +1045,7 @@ window.I18N = (function () {
     'iot.arch.5.desc':  { pl: 'CocoaPods zarządza zależnościami Swift/ObjC, Xcode kompiluje natywny kod iOS. Metro dostarcza JavaScript bundle dla symulatora i urządzenia.', en: 'CocoaPods manages Swift/ObjC dependencies, Xcode compiles native iOS code. Metro delivers the JavaScript bundle for simulator and device.', ua: 'CocoaPods керує залежностями Swift/ObjC, Xcode компілює нативний код iOS. Metro постачає JavaScript-бандл для симулятора та пристрою.' },
     'iot.arch.6.title': { pl: 'TypeScript — konfiguracja', en: 'TypeScript — configuration', ua: 'TypeScript — конфігурація' },
     'iot.arch.6.desc':  { pl: 'Strict mode TypeScript z konfiguracją @react-native/typescript-config i ESLint do statycznej analizy kodu.', en: 'TypeScript strict mode with @react-native/typescript-config and ESLint for static code analysis.', ua: 'Strict mode TypeScript із конфігурацією @react-native/typescript-config та ESLint для статичного аналізу коду.' },
-    /* ════ IOT — LANGUAGES / IMAGE CAPTIONS ════ */
+
     'iot.langs.label': { pl: 'Skład projektu', en: 'Project composition', ua: 'Склад проєкту' },
     'iot.stats.framework': { pl: 'Framework', en: 'Framework', ua: 'Фреймворк' },
     'iot.stats.language': { pl: 'Język', en: 'Language', ua: 'Мова' },
@@ -1117,11 +1094,11 @@ window.I18N = (function () {
     'iot.lang.2.desc':  { pl: 'Zarządzanie zależnościami iOS przez Gemfile i CocoaPods', en: 'iOS dependency management via Gemfile and CocoaPods', ua: 'Керування залежностями iOS через Gemfile та CocoaPods' },
     'iot.lang.3.title': { pl: 'Swift — natywny iOS', en: 'Swift — native iOS', ua: 'Swift — нативний iOS' },
     'iot.lang.3.desc':  { pl: 'Natywna funkcjonalność iOS, moduły wymagające dostępu do systemu', en: 'Native iOS functionality, modules requiring system access', ua: 'Нативна функціональність iOS, модулі, що потребують доступу до системи' },
-    /* image captions */
+ 
     'iot.img.1.cap': { pl: 'Devices — pusta lista z przyciskiem dodawania (+)', en: 'Devices — empty list with add (+) button', ua: 'Devices — порожній список із кнопкою додавання (+)' },
     'iot.img.2.cap': { pl: 'New device — formularz z nazwą, miejscem, komendą i wyborem koloru', en: 'New device — form with name, location, command and colour picker', ua: 'New device — форма з назвою, місцем, командою та вибором кольору' },
     'iot.img.3.cap': { pl: 'Devices — widok z urządzeniami: Lampa, Roleta 1/2/3 w różnych kolorach', en: 'Devices — list view: Lamp, Blind 1/2/3 in different colours', ua: 'Devices — список пристроїв: Лампа, Ролета 1/2/3 різних кольорів' },
-    /* ════ EVENTHUB API ════ */
+
     'eventhub.category': { pl: 'Backend Development · REST API', en: 'Backend Development · REST API', ua: 'Backend-розробка · REST API' },
     'eventhub.tagline':  { pl: 'Kompleksowy backend REST API do zarządzania eventami — Spring Boot 3.3, JWT, PostgreSQL, Swagger. System ról, zaproszeń, powiadomień i multimediów w jednym serwisie.',
                           en: 'Comprehensive REST API backend for event management — Spring Boot 3.3, JWT, PostgreSQL, Swagger. Roles, invitations, notifications and media in one service.',
@@ -1225,7 +1202,6 @@ window.I18N = (function () {
     'eventhub.build.title': { pl: 'Jak uruchomić', en: 'How to run', ua: 'Як запустити' },
     'eventhub.team.title': { pl: 'Autorzy projektu', en: 'Project authors', ua: 'Автори проєкту' },
 
-    /* ════ ML — EMOTION RECOGNITION ════ */
     'ml.category': { pl: 'Machine Learning · Deep Learning', en: 'Machine Learning · Deep Learning', ua: 'Machine Learning · Deep Learning' },
     'ml.badge.uni': { pl: 'Akademia Tarnowska · ML II', en: 'Tarnów Academy · ML II', ua: 'Тарновська академія · ML II' },
     'ml.tagline': { pl: 'Deep learning na zbiorze FER-2013 — klasyfikacja 7 emocji z wyrazu twarzy przy użyciu CNN, automatyczne strojenie hiperparametrów Hyperband i wizualizacja Grad-CAM w aplikacji Gradio.',
@@ -1392,7 +1368,6 @@ window.I18N = (function () {
                         en: 'Auto-detect model\'s last Conv2D layer — robust to architecture changes without manual updates.',
                         ua: 'Автоматичне визначення останнього шару Conv2D моделі — стійке до змін архітектури без ручного оновлення.' },
     
-    /* ════ AIPLANNER — SMART PLANNER APP ════ */
     'aiplanner.category': { pl: 'Mobile · React Native · AI', en: 'Mobile · React Native · AI', ua: 'Мобільна розробка · React Native · AI' },
     'aiplanner.badge.uni': { pl: 'Projekt indywidualny', en: 'Solo project', ua: 'Індивідуальний проєкт' },
     'aiplanner.tagline': { pl: 'Cross-platform aplikacja mobilna do planowania nauki, zadań i podróży z wbudowanym asystentem AI (LLaMA 3.1 via GROQ API). Real-time sync przez Firebase, animowane wykresy statystyk i pełny dark mode.',
@@ -1543,7 +1518,6 @@ window.I18N = (function () {
     'aiplanner.team.name': { pl: 'Andrii Torianyk', en: 'Andrii Torianyk', ua: 'Андрій Торяник' },
     'aiplanner.team.role': { pl: 'UI · React Native · Firebase · GROQ AI · Wykresy · Nawigacja', en: 'UI · React Native · Firebase · GROQ AI · Charts · Navigation', ua: 'UI · React Native · Firebase · GROQ AI · Графіки · Навігація' },
 
-    /* ════ VAULTIFY ════ */
     'vaultify.category':  { pl: 'Web Development · Bezpieczeństwo', en: 'Web Development · Security', ua: 'Веброзробка · Безпека' },
     'vaultify.badge.uni': { pl: 'Projekt własny', en: 'Personal project', ua: 'Власний проєкт' },
     'vaultify.tagline':   { pl: 'Zero-knowledge aplikacja webowa do jednorazowego udostępniania sekretów — hasła, klucze API i pliki szyfrowane lokalnie w przeglądarce, zanim cokolwiek trafi na serwer.',
@@ -1633,7 +1607,6 @@ window.I18N = (function () {
     'vaultify.step.3.title': { pl: 'Uruchom w trybie deweloperskim', en: 'Run in development mode', ua: 'Запусти в режимі розробки' },
     'vaultify.step.4.title': { pl: 'Build produkcyjny', en: 'Production build', ua: 'Продакшн-збірка' },
 
-    /* ════ TRAMCAST ════ */
     'tramcast.category': { pl: 'Dane na żywo · Python', en: 'Live data · Python', ua: 'Дані наживо · Python' },
     'tramcast.status': { pl: 'W realizacji', en: 'In progress', ua: 'У розробці' },
     'tramcast.tagline': { pl: 'Mapa krakowskich tramwajów i autobusów na żywo. Łączy położenie pojazdów z rozkładem jazdy, pokazuje rzeczywiste opóźnienia i zapisuje ich historię, na której powstanie model przewidujący opóźnienia.', en: 'A live map of trams and buses in Kraków. It combines vehicle positions with the timetable, shows real delays and records their history, which will be used to build a delay prediction model.', ua: 'Мапа краківських трамваїв та автобусів наживо. Поєднує розташування транспорту з розкладом руху, показує реальні запізнення та зберігає їхню історію, на основі якої буде створено модель прогнозування запізнень.' },
@@ -1699,7 +1672,70 @@ window.I18N = (function () {
     'tramcast.step.4.title': { pl: 'Otwórz mapę w przeglądarce', en: 'Open the map in a browser', ua: 'Відкрий мапу в браузері' },
     'tramcast.team.role': { pl: 'Backend · Dane · Frontend · Wdrożenie', en: 'Backend · Data · Frontend · Deployment', ua: 'Backend · Дані · Frontend · Розгортання' },
 
-    /* ════ VAELOQ ════ */
+    'tenderlytics.category': { pl: 'Machine learning · Python', en: 'Machine learning · Python', ua: 'Machine learning · Python' },
+    'tenderlytics.tagline': { pl: 'Prognozuje, ile firm wystartuje w przetargu publicznym. Model nauczony na ponad 100 tysiącach zakończonych przetargów wskazuje te otwarte, w których konkurencja będzie mała, i pokazuje, za ile wygrywano wcześniej.', en: 'Forecasts how many companies will bid in a public tender. A model trained on more than 100,000 finished tenders points to open ones with little competition and shows what the winning prices were before.', ua: 'Прогнозує, скільки компаній візьме участь у публічному тендері. Модель, навчена на понад 100 тисячах завершених тендерів, вказує на відкриті тендери з малою конкуренцією та показує, за які суми вигравали раніше.' },
+    'tenderlytics.stats.1.label': { pl: 'Backend i model', en: 'Backend and model', ua: 'Backend і модель' },
+    'tenderlytics.stats.2.label': { pl: 'Uczenie maszynowe', en: 'Machine learning', ua: 'Машинне навчання' },
+    'tenderlytics.stats.3.label': { pl: 'Baza danych', en: 'Database', ua: 'База даних' },
+    'tenderlytics.stats.4.label': { pl: 'Frontend', en: 'Frontend', ua: 'Frontend' },
+    'tenderlytics.gallery': { pl: 'Aplikacja w akcji', en: 'App in action', ua: 'Застосунок у дії' },
+    'tenderlytics.overlay.1': { pl: 'Otwarte przetargi z prognozą', en: 'Open tenders with a forecast', ua: 'Відкриті тендери з прогнозом' },
+    'tenderlytics.overlay.2': { pl: 'Skąd bierze się wynik', en: 'Where the result comes from', ua: 'Звідки береться результат' },
+    'tenderlytics.overlay.3': { pl: 'Małopolska, szansa od 80%', en: 'Lesser Poland, chance of 80% or more', ua: 'Малопольське воєводство, шанс від 80%' },
+    'tenderlytics.overlay.4': { pl: 'Jawna skuteczność modelu', en: 'Published accuracy of the model', ua: 'Відкрита точність моделі' },
+    'tenderlytics.overlay.5': { pl: 'Wersja na telefon', en: 'Mobile version', ua: 'Мобільна версія' },
+    'tenderlytics.goal.h2': { pl: 'Przetargi, w których<br><span class="grad">masz mniej rywali</span>', en: 'Tenders where you have<br><span class="grad">fewer rivals</span>', ua: 'Тендери, де у вас<br><span class="grad">менше конкурентів</span>' },
+    'tenderlytics.goal.p1': { pl: 'Przygotowanie oferty w przetargu to kilka dni pracy, a o liczbie rywali firma dowiaduje się dopiero po terminie. Tenderlytics uczy się na wynikach z Biuletynu Zamówień Publicznych i dla każdego otwartego przetargu podaje szansę, że wpłyną najwyżej dwie oferty.', en: 'Preparing a tender offer takes days of work, and a company learns how many rivals it had only after the deadline. Tenderlytics learns from the results in the Polish Public Procurement Bulletin and gives every open tender the chance that at most two offers will arrive.', ua: 'Підготовка тендерної пропозиції займає кілька днів, а про кількість конкурентів компанія дізнається лише після завершення терміну. Tenderlytics навчається на результатах із польського Бюлетеня публічних закупівель і для кожного відкритого тендера показує шанс, що надійде не більше двох пропозицій.' },
+    'tenderlytics.goal.p2': { pl: 'Model sprawdziłem na 14 tysiącach późniejszych przetargów, których wcześniej nie widział. Gdy daje co najmniej 80% szans na małą konkurencję, ma rację w 87% przypadków i znajduje takich przetargów ponad dwa razy więcej niż średnia branży.', en: 'I tested the model on 14,000 later tenders it had not seen before. When it gives at least an 80% chance of low competition, it is right in 87% of cases, and it finds more than twice as many such tenders as the industry average.', ua: 'Я перевірив модель на 14 тисячах пізніших тендерів, яких вона раніше не бачила. Коли вона дає щонайменше 80% шансів на малу конкуренцію, прогноз справджується у 87% випадків, а таких тендерів вона знаходить понад удвічі більше, ніж середній показник галузі.' },
+    'tenderlytics.feat.1.title': { pl: 'Prognoza konkurencji', en: 'Competition forecast', ua: 'Прогноз конкуренції' },
+    'tenderlytics.feat.1.desc': { pl: 'Jedna czytelna liczba dla każdego z około 3000 otwartych przetargów', en: 'One clear number for each of around 3,000 open tenders', ua: 'Одне зрозуміле число для кожного з близько 3000 відкритих тендерів' },
+    'tenderlytics.feat.2.title': { pl: 'Uzasadnienie wyniku', en: 'The reasoning behind it', ua: 'Обґрунтування результату' },
+    'tenderlytics.feat.2.desc': { pl: 'Wykres liczby ofert w podobnych przetargach i historia zamawiającego', en: 'A chart of offers in similar tenders and the buyer\'s history', ua: 'Графік кількості пропозицій у схожих тендерах та історія замовника' },
+    'tenderlytics.feat.3.title': { pl: 'Ceny z przeszłości', en: 'Past prices', ua: 'Ціни з минулого' },
+    'tenderlytics.feat.3.desc': { pl: 'Za ile wygrywano i jak bardzo różniły się oferty', en: 'What the winning prices were and how much the offers differed', ua: 'За які суми вигравали та наскільки відрізнялися пропозиції' },
+    'tenderlytics.feat.4.title': { pl: 'Wyszukiwanie i filtry', en: 'Search and filters', ua: 'Пошук і фільтри' },
+    'tenderlytics.feat.4.desc': { pl: 'Branża, województwo, rodzaj i szansa. Szukanie rozumie odmianę słów', en: 'Industry, province, type and chance. Search understands Polish word endings', ua: 'Галузь, воєводство, вид і шанс. Пошук розуміє відмінювання польських слів' },
+    'tenderlytics.feat.5.title': { pl: 'Prognoza dla części', en: 'A forecast for each part', ua: 'Прогноз для кожної частини' },
+    'tenderlytics.feat.5.desc': { pl: 'Duże zamówienia są dzielone, a każda część ma własną szansę', en: 'Large tenders are split, and every part has its own chance', ua: 'Великі замовлення поділені, і кожна частина має власний шанс' },
+    'tenderlytics.feat.6.title': { pl: 'Codziennie nowe dane', en: 'New data every day', ua: 'Нові дані щодня' },
+    'tenderlytics.feat.6.desc': { pl: 'Ogłoszenia i prognozy odświeżają się automatycznie dwa razy dziennie', en: 'Notices and forecasts are refreshed automatically twice a day', ua: 'Оголошення та прогнози автоматично оновлюються двічі на день' },
+    'tenderlytics.tech.1.desc': { pl: 'Pobieranie ogłoszeń, przygotowanie danych, model i serwer.', en: 'Downloading notices, preparing data, the model and the server.', ua: 'Завантаження оголошень, підготовка даних, модель і сервер.' },
+    'tenderlytics.tech.2.desc': { pl: 'Regresja logistyczna czyta tekst, a gradient boosting łączy go z historią i warunkami przetargu.', en: 'Logistic regression reads the text, and gradient boosting combines it with the history and terms of the tender.', ua: 'Логістична регресія читає текст, а градієнтний бустинг поєднує його з історією та умовами тендера.' },
+    'tenderlytics.tech.3.desc': { pl: 'Cechy liczone wyłącznie z wyników opublikowanych przed danym przetargiem.', en: 'Features calculated only from results published before each tender.', ua: 'Ознаки обчислюються лише з результатів, опублікованих до відповідного тендера.' },
+    'tenderlytics.tech.4.desc': { pl: 'Ponad 136 tys. ogłoszeń, wyniki i gotowe prognozy.', en: 'More than 136,000 notices, results and ready forecasts.', ua: 'Понад 136 тис. оголошень, результати та готові прогнози.' },
+    'tenderlytics.tech.5.desc': { pl: 'Lekkie API z filtrami i stronicowaniem. Zajmuje około 60 MB pamięci.', en: 'A light API with filters and paging that uses about 60 MB of memory.', ua: 'Легке API з фільтрами та посторінковим виведенням. Займає близько 60 МБ пам\'яті.' },
+    'tenderlytics.tech.6.desc': { pl: 'Interfejs z filtrami w adresie strony, więc każdy widok można wysłać jako link.', en: 'An interface that keeps filters in the address, so every view can be shared as a link.', ua: 'Інтерфейс зберігає фільтри в адресі сторінки, тож кожен вигляд можна надіслати посиланням.' },
+    'tenderlytics.tech.7.desc': { pl: 'Osobne obrazy dla serwera i dla zadania, które pobiera dane.', en: 'Separate images for the server and for the task that downloads data.', ua: 'Окремі образи для сервера та для завдання, яке завантажує дані.' },
+    'tenderlytics.tech.8.desc': { pl: 'Testy po każdej zmianie i odświeżanie danych dwa razy dziennie.', en: 'Tests after every change and a data refresh twice a day.', ua: 'Тести після кожної зміни та оновлення даних двічі на день.' },
+    'tenderlytics.tech.9.desc': { pl: 'Publiczna wersja aplikacji i baza danych w chmurze.', en: 'The public version of the app and a cloud database.', ua: 'Публічна версія застосунку та хмарна база даних.' },
+    'tenderlytics.arch.1.title': { pl: 'Pobranie ogłoszeń', en: 'Downloading notices', ua: 'Завантаження оголошень' },
+    'tenderlytics.arch.1.desc': { pl: 'Program pobiera ogłoszenia i wyniki dzień po dniu. Serwer ogranicza tempo, więc robi przerwy i wznawia pracę od ostatniego skończonego dnia.', en: 'The program downloads notices and results day by day. The server limits the speed, so it pauses and resumes from the last finished day.', ua: 'Програма завантажує оголошення та результати день за днем. Сервер обмежує швидкість, тому вона робить паузи й продовжує з останнього завершеного дня.' },
+    'tenderlytics.arch.2.title': { pl: 'Tylko przeszłość', en: 'Only the past', ua: 'Лише минуле' },
+    'tenderlytics.arch.2.desc': { pl: 'Historia branży, regionu i zamawiającego liczy się wyłącznie z wyników znanych przed danym przetargiem. Dzięki temu model nie podgląda przyszłości.', en: 'The history of the industry, region and buyer uses only results known before the tender, so the model never sees the future.', ua: 'Історія галузі, регіону та замовника враховує лише результати, відомі до тендера, тому модель не бачить майбутнього.' },
+    'tenderlytics.arch.3.title': { pl: 'Tekst i liczby razem', en: 'Text and numbers together', ua: 'Текст і числа разом' },
+    'tenderlytics.arch.3.desc': { pl: 'Pierwszy model ocenia tytuł i opis. Drugi łączy tę opinię z historią i warunkami, takimi jak wadium czy termin.', en: 'The first model assesses the title and description. The second combines that opinion with the history and terms such as the deposit or deadline.', ua: 'Перша модель оцінює назву та опис. Друга поєднує цю оцінку з історією та умовами, як-от застава чи термін.' },
+    'tenderlytics.arch.4.title': { pl: 'Uczciwy sprawdzian', en: 'An honest test', ua: 'Чесна перевірка' },
+    'tenderlytics.arch.4.desc': { pl: 'Model jest oceniany na przetargach późniejszych niż wszystkie dane do nauki i porównywany ze zwykłą średnią branży.', en: 'The model is judged on tenders later than all its training data and compared with a plain industry average.', ua: 'Модель оцінюється на тендерах, пізніших за всі навчальні дані, і порівнюється зі звичайним середнім показником галузі.' },
+    'tenderlytics.arch.5.title': { pl: 'Prognozy liczone z góry', en: 'Forecasts calculated in advance', ua: 'Прогнози обчислюються заздалегідь' },
+    'tenderlytics.arch.5.desc': { pl: 'Osobne zadanie zapisuje prognozy w bazie, więc serwer nie potrzebuje bibliotek do uczenia maszynowego.', en: 'A separate task stores the forecasts in the database, so the server does not need machine learning libraries.', ua: 'Окреме завдання зберігає прогнози в базі, тому серверу не потрібні бібліотеки машинного навчання.' },
+    'tenderlytics.arch.6.title': { pl: 'API i strona', en: 'API and website', ua: 'API та сайт' },
+    'tenderlytics.arch.6.desc': { pl: 'React pobiera gotowe wyniki z API i pokazuje listę, wykres oraz szczegóły każdej części.', en: 'React gets ready results from the API and shows the list, the chart and the details of every part.', ua: 'React отримує готові результати з API та показує список, графік і деталі кожної частини.' },
+    'tenderlytics.notes.label': { pl: 'Uwagi techniczne', en: 'Technical notes', ua: 'Технічні примітки' },
+    'tenderlytics.notes.title': { pl: 'Co warto wiedzieć', en: 'Good to know', ua: 'Що варто знати' },
+    'tenderlytics.note.1': { pl: 'Darmowy serwer zasypia bez ruchu, więc pierwsze wejście może potrwać około minuty', en: 'The free server sleeps when idle, so the first visit can take about a minute', ua: 'Безкоштовний сервер засинає без відвідувачів, тому перше відкриття може тривати близько хвилини' },
+    'tenderlytics.note.2': { pl: 'Model trafia w jeden z trzech poziomów konkurencji w 58% przypadków, a średnia branży w 53%', en: 'The model picks the right one of three competition levels in 58% of cases, the industry average in 53%', ua: 'Модель вгадує один із трьох рівнів конкуренції у 58% випадків, а середній показник галузі у 53%' },
+    'tenderlytics.note.3': { pl: 'Słabo rozpoznaje przetargi, w których będzie bardzo dużo ofert', en: 'It is weak at recognising tenders that will attract many offers', ua: 'Вона слабо розпізнає тендери, де буде дуже багато пропозицій' },
+    'tenderlytics.note.4': { pl: 'Każda zmiana w kodzie uruchamia testy i sprawdza, czy kontenery Dockera działają', en: 'Every code change runs the tests and checks that the Docker containers work', ua: 'Кожна зміна в коді запускає тести та перевіряє роботу контейнерів Docker' },
+    'tenderlytics.note.5': { pl: 'Dane: Biuletyn Zamówień Publicznych. Projekt jest niezależny od Urzędu Zamówień Publicznych', en: 'Data: Polish Public Procurement Bulletin. The project is independent of the Public Procurement Office', ua: 'Дані: польський Бюлетень публічних закупівель. Проєкт не пов\'язаний з Управлінням публічних закупівель' },
+    'tenderlytics.note.6': { pl: 'Zmiany terminów nie są śledzone, więc każdy przetarg ma link do oryginalnego ogłoszenia', en: 'Deadline changes are not tracked, so every tender links to the original notice', ua: 'Зміни термінів не відстежуються, тому кожен тендер має посилання на оригінальне оголошення' },
+    'tenderlytics.req.1': { pl: 'Docker', en: 'Docker', ua: 'Docker' },
+    'tenderlytics.req.2': { pl: 'Bez kluczy API i kont', en: 'No API keys or accounts', ua: 'Без ключів API та облікових записів' },
+    'tenderlytics.step.1.title': { pl: 'Sklonuj repozytorium', en: 'Clone the repository', ua: 'Клонуй репозиторій' },
+    'tenderlytics.step.2.title': { pl: 'Uruchom w Dockerze', en: 'Run with Docker', ua: 'Запусти в Docker' },
+    'tenderlytics.step.3.title': { pl: 'Sprawdź postęp pobierania (około 5 minut)', en: 'Watch the download (about 5 minutes)', ua: 'Стеж за завантаженням (близько 5 хвилин)' },
+    'tenderlytics.step.4.title': { pl: 'Otwórz stronę w przeglądarce', en: 'Open the page in a browser', ua: 'Відкрий сторінку в браузері' },
+    'tenderlytics.team.role': { pl: 'Dane · Model · Backend · Frontend · Wdrożenie', en: 'Data · Model · Backend · Frontend · Deployment', ua: 'Дані · Модель · Backend · Frontend · Розгортання' },
+
     'vaeloq.category': { pl: 'Web Development · RAG / AI', en: 'Web Development · RAG / AI', ua: 'Веброзробка · RAG / AI' },
     'vaeloq.status':   { pl: 'W realizacji', en: 'In progress', ua: 'У розробці' },
     'vaeloq.tagline':  { pl: 'Aplikacja Next.js realizująca pełny pipeline RAG — wgrywasz PDF, system tnie go na fragmenty, indeksuje jako wektory w pgvector i odpowiada na pytania, osadzając odpowiedź w konkretnych cytatach ze źródła.',
@@ -1786,7 +1822,6 @@ window.I18N = (function () {
     'vaeloq.step.3.title': { pl: 'Przygotuj bazę danych Supabase', en: 'Set up the Supabase database', ua: 'Підготуй базу даних Supabase' },
     'vaeloq.step.4.title': { pl: 'Uruchom dewelopersko', en: 'Run in development mode', ua: 'Запусти в режимі розробки' },
 
-    /* ════ OMNISCALE ════ */
     'omniscale.category': { pl: 'Web Development · Cloud & DevOps', en: 'Web Development · Cloud & DevOps', ua: 'Веброзробка · Cloud & DevOps' },
     'omniscale.tagline':  { pl: 'AI-powered platforma do orkiestracji infrastruktury chmurowej z wbudowanym agentem SRE — deklaratywne zarządzanie zasobami inspirowane Terraform, spięte z dashboardem monitorowania w czasie rzeczywistym inspirowanym Datadog.',
                             en: 'An AI-powered cloud infrastructure orchestration platform with a built-in SRE agent — Terraform-inspired declarative resource management, paired with a Datadog-inspired real-time monitoring dashboard.',
@@ -1886,7 +1921,6 @@ window.I18N = (function () {
     'omniscale.meta.5.k': { pl: 'Rozmiar repo', en: 'Repo size', ua: 'Розмір репозиторію' },
   };
 
-  /* ── DETECT CURRENT PAGE ─────────────────────── */
   function getPage() {
     const p = window.location.pathname;
     if (/\/projects\/blog/.test(p))        return 'blog';
@@ -1899,6 +1933,7 @@ window.I18N = (function () {
     if (/\/projects\/ml/.test(p))          return 'ml';
     if (/\/projects\/aiplanner/.test(p))   return 'aiplanner';
     if (/\/projects\/tramcast/.test(p))    return 'tramcast';
+    if (/\/projects\/tenderlytics/.test(p)) return 'tenderlytics';
     if (/\/projects\/vaultify/.test(p))    return 'vaultify';
     if (/\/projects\/vaeloq/.test(p))      return 'vaeloq';
     if (/\/projects\/omniscale/.test(p))   return 'omniscale';
@@ -1912,8 +1947,6 @@ window.I18N = (function () {
     return 'home';
   }
 
-  /* ── TRANSLATE helper ────────────────────────── */
-  // Fallback chain: żądany język → 'pl' (baza). Chroni przed brakującymi kluczami 'ua'/'en'.
   function t(key, lang) {
     const entry = T[key];
     if (!entry) return null;
@@ -1922,7 +1955,6 @@ window.I18N = (function () {
     return null;
   }
 
-  /* ── SET TEXT safely ─────────────────────────── */
   function setText(el, key, lang) {
     if (!el) return;
     const val = t(key, lang);
@@ -1939,12 +1971,10 @@ window.I18N = (function () {
     if (val !== null) el.placeholder = val;
   }
 
-  /* ── APPLY TRANSLATIONS ──────────────────────── */
   function apply(lang) {
     if (SUPPORTED_LANGS.indexOf(lang) === -1) lang = 'pl';
     const page = getPage();
 
-    /* CV links retain their page-relative asset path on every route. */
     const cvFile = { pl: 'CV.pdf', en: 'CV-EN.pdf', ua: 'CV-UA.pdf' }[lang];
     document.querySelectorAll('a[download]').forEach(a => {
       const href = a.getAttribute('href') || '';
@@ -1954,7 +1984,6 @@ window.I18N = (function () {
       }
     });
 
-    /* ── NAVBAR (every page) ── */
     const navLinks = document.querySelectorAll('.nav-link');
     navLinks.forEach(a => {
       const href = a.getAttribute('href') || '';
@@ -1979,10 +2008,8 @@ window.I18N = (function () {
       if (svg) navCta.prepend(svg);
     }
 
-    /* ── FOOTER (every page) ── */
     setText(document.querySelector('.footer-copy'), 'footer.copy', lang);
 
-    /* ── PAGE-SPECIFIC ── */
     if (page === 'home')     applyHome(lang);
     if (page === 'contact')  applyContact(lang);
     if (page === 'projects') applyProjects(lang);
@@ -2004,8 +2031,8 @@ window.I18N = (function () {
     if (page === 'vaeloq') applyVaeloq(lang);
     if (page === 'omniscale') applySharedDetail(lang);
     if (page === 'tramcast') applySharedDetail(lang);
+    if (page === 'tenderlytics') applySharedDetail(lang);
 
-    /* ── DATA ATTR TRANSLATIONS ── */
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
       if (!key) return;
@@ -2014,15 +2041,12 @@ window.I18N = (function () {
       else setText(el, key, lang);
     });
 
-    /* ── Update html lang attr ── */
     document.documentElement.lang = lang === 'ua' ? 'uk' : lang;
 
-    /* ── Persist + notify listeners (for the animated switcher) ── */
     try { localStorage.setItem('lang', lang); } catch (e) {}
     document.dispatchEvent(new CustomEvent('i18n:changed', { detail: { lang } }));
   }
 
-  /* ── CYCLE LANGUAGE (pl → en → ua → pl) ───────── */
   function cycleLang() {
     const current = getLang();
     const idx = SUPPORTED_LANGS.indexOf(current);
@@ -2031,9 +2055,7 @@ window.I18N = (function () {
     return next;
   }
 
-  /* ── HOME ────────────────────────────────────── */
   function applyHome(lang) {
-    /* badge */
     const badge = document.querySelector('.hero-badge');
     if (badge) {
       const dot = badge.querySelector('.badge-dot');
@@ -2046,19 +2068,16 @@ window.I18N = (function () {
 
     setText(document.querySelector('.hero-desc'), 'home.desc', lang);
 
-    /* buttons */
     const btns = document.querySelectorAll('.hero-actions .btn');
     if (btns[0]) { const svg = btns[0].querySelector('svg'); btns[0].textContent = t('home.btn.projects', lang); if (svg) btns[0].appendChild(svg); }
     if (btns[1]) setText(btns[1], 'home.btn.contact', lang);
 
-    /* card */
     setText(document.querySelector('.card-role'), 'home.card.role', lang);
     const csLabels = document.querySelectorAll('.cs-l');
     setText(csLabels[0], 'home.card.years', lang);
     setText(csLabels[1], 'home.card.repos', lang);
     setText(csLabels[2], 'home.card.tech',  lang);
 
-    /* about */
     setText(document.querySelector('.about-text .section-eyebrow'), 'home.about.eyebrow', lang);
     setHTML(document.querySelector('.section-title'),   'home.about.title',   lang);
     const aboutPs = document.querySelectorAll('.about-body');
@@ -2066,7 +2085,6 @@ window.I18N = (function () {
     setText(aboutPs[1], 'home.about.p2', lang);
     setText(document.querySelector('.about-link'), 'home.about.link', lang);
 
-    /* timeline */
     const tlTitles = document.querySelectorAll('.tl-title');
     const tlSubs   = document.querySelectorAll('.tl-sub');
     for (let i = 0; i < 4; i++) {
@@ -2075,7 +2093,6 @@ window.I18N = (function () {
     }
   }
 
-  /* ── CONTACT ─────────────────────────────────── */
   function applyContact(lang) {
     document.title = `${t('contact.eyebrow', lang)} — Andrii Torianyk`;
     setText(document.querySelector('.section-eyebrow'), 'contact.eyebrow', lang);
@@ -2100,7 +2117,6 @@ window.I18N = (function () {
     setText(document.querySelector('.form-submit-label'), busy ? 'contact.form.sending' : 'contact.form.send', lang);
   }
 
-  /* ── PROJECTS LIST ───────────────────────────── */
   function applyProjects(lang) {
   setText(document.querySelector('.section-eyebrow'), 'projects.eyebrow', lang);
   setText(document.querySelector('.projects-title'),  'projects.title',   lang);
@@ -2110,6 +2126,7 @@ window.I18N = (function () {
   const descKeys = {
     'osk-expert/index.html': 'projects.osk.desc',
     'tramcast/index.html': 'projects.tramcast.desc',
+    'tenderlytics/index.html': 'projects.tenderlytics.desc',
     'vaultify/index.html': 'projects.vaultify.desc',
     'vaeloq/index.html': 'projects.vaeloq.desc',
     'omniscale/index.html': 'projects.omniscale.desc',
@@ -2150,7 +2167,6 @@ window.I18N = (function () {
   });
 }
 
-  /* ── BARBER CRAFT ───────────────────────────── */
   function applyBarber(lang) {
     applySharedDetail(lang);
     const backBtn = document.querySelector('.back-btn');
@@ -2226,7 +2242,6 @@ window.I18N = (function () {
     setHTML(metaSection?.querySelector('.body-text'), 'barber.note', lang);
   }
 
-  /* ── LUMINA DENTAL ──────────────────────────── */
   function applyLumina(lang) {
     applySharedDetail(lang);
     const backBtn = document.querySelector('.back-btn');
@@ -2300,7 +2315,6 @@ window.I18N = (function () {
     setHTML(metaSection?.querySelector('.body-text'), 'lumina.note', lang);
   }
 
-  /* ── APEX BUILD ─────────────────────────────── */
   function applyApex(lang) {
     applySharedDetail(lang);
     const backBtn = document.querySelector('.back-btn');
@@ -2375,7 +2389,6 @@ window.I18N = (function () {
     setHTML(metaSection?.querySelector('.body-text'), 'apex.note', lang);
   }
 
-  /* ── GLOW BEAUTY SALON ──────────────────────── */
   function applyGlow(lang) {
     applySharedDetail(lang);
     const backBtn = document.querySelector('.back-btn');
@@ -2451,7 +2464,6 @@ window.I18N = (function () {
     setHTML(metaSection?.querySelector('.body-text'), 'glow.note', lang);
   }
 
-  /* ── SHARED PROJECT DETAIL helpers ──────────── */
   function applySharedDetail(lang) {
     const backBtn = document.querySelector('.back-btn');
     if (backBtn) { const svg = backBtn.querySelector('svg'); backBtn.textContent = t('proj.back', lang); if (svg) backBtn.prepend(svg); }
@@ -2466,7 +2478,6 @@ window.I18N = (function () {
 
     setText(document.querySelector('.footer-copy'), 'footer.copy', lang);
 
-    /* section labels */
     const sectionLabels = document.querySelectorAll('.section-label');
     sectionLabels.forEach(el => {
       const txt = el.textContent.trim().toLowerCase();
@@ -2481,7 +2492,6 @@ window.I18N = (function () {
       else if (txt === 'cel projektu' || txt === 'project goal' || txt === 'мета проєкту') setText(el, 'proj.goal.label',    lang);
     });
 
-    /* section h2s */
     document.querySelectorAll('.section-h2').forEach(el => {
       const txt = el.textContent.trim().toLowerCase();
       if (txt.includes('stack') || txt.includes('technologiczny') || txt.includes('стек'))                    setHTML(el, 'proj.tech.title',    lang);
@@ -2490,11 +2500,9 @@ window.I18N = (function () {
       else if (txt === 'projekt indywidualny' || txt === 'individual project' || txt === 'індивідуальний проєкт')       setText(el, 'proj.individual',   lang);
     });
 
-    /* tech section title */
     const techH2 = document.querySelector('.tech-section .section-h2');
     if (techH2) setHTML(techH2, 'proj.tech.title', lang);
 
-    /* GitHub button */
     document.querySelectorAll('.btn-primary').forEach(btn => {
       if (btn.querySelector('svg[viewBox="0 0 24 24"] path[d^="M12 0C5.37"]')) {
         const svg = btn.querySelector('svg');
@@ -2503,7 +2511,6 @@ window.I18N = (function () {
       }
     });
 
-    /* Screenshots btn */
     document.querySelectorAll('.btn-glass').forEach(btn => {
       if (btn.getAttribute('href') === '#gallery') {
         const svg = btn.querySelector('svg');
@@ -2512,7 +2519,6 @@ window.I18N = (function () {
       }
     });
 
-    /* req title */
     setText(document.querySelector('.req-title'), 'proj.req.title', lang);
   }
 
@@ -2536,7 +2542,6 @@ window.I18N = (function () {
     }
   }
 
-  /* ── RACING ──────────────────────────────────── */
   function applyRacing(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'racing.category', lang);
@@ -2565,7 +2570,6 @@ window.I18N = (function () {
     applyArchInfo('racing', lang, 6);
   }
 
-  /* ── WYSPA ───────────────────────────────────── */
   function applyWyspa(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'wyspa.category', lang);
@@ -2593,7 +2597,6 @@ window.I18N = (function () {
     applyTechStack('wyspa', lang, 8);
     applyArchInfo('wyspa', lang, 6);
 
-    /* prev/next nav */
     document.querySelectorAll('.proj-nav-btn').forEach(btn => {
       const href = btn.getAttribute('href') || '';
       if (href.includes('racing')) {
@@ -2608,7 +2611,6 @@ window.I18N = (function () {
     });
   }
 
-  /* ── BLOG ────────────────────────────────────── */
   function applyBlog(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'blog.category', lang);
@@ -2627,7 +2629,6 @@ window.I18N = (function () {
       setText(feats[i].querySelector('.feat-desc'),  `blog.feat.${i+1}.desc`,  lang);
     }
 
-    /* routes badges */
     document.querySelectorAll('.route-badge').forEach(el => {
       if (el.classList.contains('public')) setText(el, 'blog.routes.public', lang);
       else if (el.classList.contains('auth'))  setText(el, 'blog.routes.auth',  lang);
@@ -2642,12 +2643,10 @@ window.I18N = (function () {
     applyTechStack('blog', lang, 8);
     applyArchInfo('blog', lang, 6);
 
-    /* team role */
     const teamRole = document.querySelector('.team-role');
     if (teamRole) setText(teamRole, 'blog.team.role', lang);
   }
 
-  /* ── EVENTHUB API ───────────────────────────── */
   function applyEventhub(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'eventhub.category', lang);
@@ -2760,7 +2759,6 @@ window.I18N = (function () {
     }
   }
 
-  /* ── OSK ─────────────────────────────────────── */
   function applyOsk(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'osk.category', lang);
@@ -2772,7 +2770,6 @@ window.I18N = (function () {
     const galH2 = document.querySelector('.gallery-section .section-h2');
     setText(galH2, 'osk.gallery', lang);
 
-    /* live btn */
     const liveBtn = [...document.querySelectorAll('.btn-primary')].find(b => b.href && b.href.includes('osk-expert.com'));
     if (liveBtn) { const svg = liveBtn.querySelector('svg'); liveBtn.textContent = t('osk.live.btn', lang); if (svg) liveBtn.prepend(svg); }
 
@@ -2783,7 +2780,6 @@ window.I18N = (function () {
       setText(feats[i].querySelector('.feat-desc'),  `osk.feat.${i+1}.desc`,  lang);
     }
 
-    /* deliverables */
     const scopeLabel = [...document.querySelectorAll('.section-label')].find(el => el.textContent.includes('Zakres') || el.textContent.includes('Scope') || el.textContent.includes('Обсяг'));
     if (scopeLabel) setText(scopeLabel, 'osk.scope.label', lang);
     const scopeH2 = [...document.querySelectorAll('.section-h2')].find(el => el.textContent.includes('dostarczone') || el.textContent.includes('delivered') || el.textContent.includes('реалізовано'));
@@ -2796,7 +2792,6 @@ window.I18N = (function () {
       setText(delivCards[i].querySelector('.deliv-desc'),  k+'.desc',  lang);
     });
 
-    /* team roles */
     const teamRoles = document.querySelectorAll('.team-role');
     if (teamRoles[0]) setText(teamRoles[0], 'osk.team.role',   lang);
     if (teamRoles[1]) setText(teamRoles[1], 'osk.client.role', lang);
@@ -2804,7 +2799,6 @@ window.I18N = (function () {
     applyArchInfo('osk', lang, 6);
   }
 
-  /* ── UALINGO ─────────────────────────────────── */
   function applyUalingo(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'ualingo.category', lang);
@@ -2831,7 +2825,6 @@ window.I18N = (function () {
     applyArchInfo('ualingo', lang, 6);
   }
 
-  /* ── QUIZ ────────────────────────────────────── */
   function applyQuiz(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'quiz.category', lang);
@@ -2864,7 +2857,6 @@ window.I18N = (function () {
     applyArchInfo('quiz', lang, 6);
   }
 
-  /* ── IOT ────────────────────────────────────── */
   function applyIot(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'iot.category', lang);
@@ -2885,7 +2877,6 @@ window.I18N = (function () {
     applyTechStack('iot', lang, 6);
     applyArchInfo('iot', lang, 6);
 
-    /* ── LANGUAGES block (lang bars + right-side descriptions) ── */
     const langBars = document.querySelector('.lang-bars');
     if (langBars) {
       const section = langBars.closest('.section-wrap') || document;
@@ -2905,23 +2896,19 @@ window.I18N = (function () {
     }
   }
 
-  /* ── ML ──────────────────────────────────────── */
   function applyMl(lang) {
     applySharedDetail(lang);
     
-    // Hero section
     setText(document.querySelector('.proj-category'), 'ml.category', lang);
     setText(document.querySelector('.badge-uni'), 'ml.badge.uni', lang);
     setText(document.querySelector('.proj-tagline'), 'ml.tagline', lang);
 
-    // Hero stats labels
     const statLabels = document.querySelectorAll('.proj-stats .ps-l');
     if (statLabels[0]) setText(statLabels[0], 'ml.stats.1.label', lang);
     if (statLabels[1]) setText(statLabels[1], 'ml.stats.2.label', lang);
     if (statLabels[2]) setText(statLabels[2], 'ml.stats.3.label', lang);
     if (statLabels[3]) setText(statLabels[3], 'ml.stats.4.label', lang);
 
-    // Gallery section
     setText(document.querySelector('.gallery-section .section-label'), 'ml.gallery', lang);
     
     const galleryH2 = [...document.querySelectorAll('.section-h2')].find(el =>
@@ -2938,7 +2925,6 @@ window.I18N = (function () {
       if (galleryLabels[i]) setText(span, galleryLabels[i], lang);
     });
 
-    // Emotion class names
     const emoChips = document.querySelectorAll('.emo-chip');
     const emotionLabels = ['ml.emotion.1', 'ml.emotion.2', 'ml.emotion.3', 'ml.emotion.4', 'ml.emotion.5', 'ml.emotion.6', 'ml.emotion.7'];
     emoChips.forEach((chip, i) => {
@@ -2951,7 +2937,6 @@ window.I18N = (function () {
       }
     });
 
-    // Goal section
     const goalLabel = document.querySelector('.two-col .section-label');
     if (goalLabel) setText(goalLabel, 'ml.goal.label', lang);
     setHTML(document.querySelector('.two-col .section-h2'), 'ml.goal.h2', lang);
@@ -2959,7 +2944,6 @@ window.I18N = (function () {
     if (goalPs[0]) setText(goalPs[0], 'ml.goal.p1', lang);
     if (goalPs[1]) setText(goalPs[1], 'ml.goal.p2', lang);
 
-    // Features
     const feats = document.querySelectorAll('.two-col .feat-item');
     for (let i = 0; i < 6; i++) {
       if (!feats[i]) continue;
@@ -2967,7 +2951,6 @@ window.I18N = (function () {
       setText(feats[i].querySelector('.feat-desc'),  `ml.feat.${i+1}.desc`,  lang);
     }
 
-    // Dataset section
     const dsLabel = [...document.querySelectorAll('.section-label')].find(el => 
       el.textContent.includes('Zbiór danych') || el.textContent.includes('Dataset') || el.textContent.includes('Набір даних')
     );
@@ -2984,7 +2967,6 @@ window.I18N = (function () {
     if (dsStats[2]) setText(dsStats[2], 'ml.dataset.stat.3.l', lang);
     if (dsStats[3]) setText(dsStats[3], 'ml.dataset.stat.4.l', lang);
 
-    // Pipeline section
     const pipelineLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Architektura') || el.textContent.includes('Architecture') || el.textContent.includes('Архітектура')
     );
@@ -2995,14 +2977,12 @@ window.I18N = (function () {
     );
     if (pipelineH2) setText(pipelineH2, 'ml.pipeline.title', lang);
 
-    // Pipeline steps
     const pipelineSteps = document.querySelectorAll('.pf-step .pf-label');
     const pipelineStepLabels = ['ml.pipeline.step.1', 'ml.pipeline.step.2', 'ml.pipeline.step.3', 'ml.pipeline.step.4', 'ml.pipeline.step.5'];
     pipelineSteps.forEach((step, i) => {
       if (pipelineStepLabels[i]) setText(step, pipelineStepLabels[i], lang);
     });
 
-    // Results section
     const resultsLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Wyniki') || el.textContent.includes('Results') || el.textContent.includes('Результати')
     );
@@ -3013,13 +2993,11 @@ window.I18N = (function () {
     );
     if (resultsH2) setText(resultsH2, 'ml.results.title', lang);
 
-    // Results table headers
     const tableHeaders = document.querySelectorAll('.results-table thead th');
     if (tableHeaders[0]) setText(tableHeaders[0], 'ml.results.table.model', lang);
     if (tableHeaders[1]) setText(tableHeaders[1], 'ml.results.table.accuracy', lang);
     if (tableHeaders[2]) setText(tableHeaders[2], 'ml.results.table.loss', lang);
 
-    // Results table rows
     const tableBodyRows = document.querySelectorAll('.results-table tbody tr');
     if (tableBodyRows[0] && tableBodyRows[0].querySelectorAll('td')[0]) {
       setText(tableBodyRows[0].querySelectorAll('td')[0], 'ml.results.table.baseline', lang);
@@ -3031,11 +3009,9 @@ window.I18N = (function () {
       setText(tableBodyRows[2].querySelectorAll('td')[0], 'ml.results.table.improvement', lang);
     }
 
-    // Results note
     const resultsNote = document.querySelector('.results-note');
     if (resultsNote) setText(resultsNote, 'ml.results.note', lang);
 
-    // Tech section
     const techLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Technologie') || el.textContent.includes('Technologies') || el.textContent.includes('Технології')
     );
@@ -3044,7 +3020,6 @@ window.I18N = (function () {
     applyTechStack('ml', lang, 6);
     applyArchInfo('ml', lang, 6);
 
-    // Deliverables section
     const delivLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Repozytorium') || el.textContent.includes('Repository') || el.textContent.includes('Репозиторій')
     );
@@ -3055,7 +3030,6 @@ window.I18N = (function () {
     );
     if (delivH2) setText(delivH2, 'ml.deliverables.title', lang);
 
-    // Deliverables cards
     const delivCards = document.querySelectorAll('.deliv-card');
     const delivKeys = ['ml.deliverables.1', 'ml.deliverables.2', 'ml.deliverables.3', 'ml.deliverables.4', 'ml.deliverables.5', 'ml.deliverables.6'];
     delivCards.forEach((card, i) => {
@@ -3065,7 +3039,6 @@ window.I18N = (function () {
       }
     });
 
-    // Team section
     const teamLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Zespół') || el.textContent.includes('Team') || el.textContent.includes('Команда')
     );
@@ -3076,7 +3049,6 @@ window.I18N = (function () {
     );
     if (teamH2) setText(teamH2, 'ml.team.title', lang);
 
-    // Team members
     const teamCards = document.querySelectorAll('.team-card');
     const teamMembers = ['ml.team.1', 'ml.team.2'];
     teamCards.forEach((card, i) => {
@@ -3087,23 +3059,19 @@ window.I18N = (function () {
     });
   }
 
-  /* ── AIPLANNER ─────────────────────────────── */
   function applyAiplanner(lang) {
     applySharedDetail(lang);
     
-    // Hero section
     setText(document.querySelector('.proj-category'), 'aiplanner.category', lang);
     setText(document.querySelector('.badge-uni'), 'aiplanner.badge.uni', lang);
     setText(document.querySelector('.proj-tagline'), 'aiplanner.tagline', lang);
 
-    // Hero stats labels
     const statLabels = document.querySelectorAll('.proj-stats .ps-l');
     if (statLabels[0]) setText(statLabels[0], 'aiplanner.stats.1.label', lang);
     if (statLabels[1]) setText(statLabels[1], 'aiplanner.stats.2.label', lang);
     if (statLabels[2]) setText(statLabels[2], 'aiplanner.stats.3.label', lang);
     if (statLabels[3]) setText(statLabels[3], 'aiplanner.stats.4.label', lang);
 
-    // Tabs
     const tabs = document.querySelectorAll('.ap-tab');
     const tabLabels = ['aiplanner.tabs.1', 'aiplanner.tabs.2', 'aiplanner.tabs.3', 'aiplanner.tabs.4', 'aiplanner.tabs.5'];
     tabs.forEach((tab, i) => {
@@ -3116,7 +3084,6 @@ window.I18N = (function () {
       }
     });
 
-    // Gallery section
     setText(document.querySelector('.gallery-section .section-label'), 'aiplanner.gallery.label', lang);
     
     const galleryH2 = [...document.querySelectorAll('.section-h2')].find(el =>
@@ -3130,7 +3097,6 @@ window.I18N = (function () {
       if (galleryLabels[i]) setText(span, galleryLabels[i], lang);
     });
 
-    // Goal section
     const goalLabel = document.querySelector('.two-col .section-label');
     if (goalLabel) setText(goalLabel, 'aiplanner.goal.label', lang);
     setHTML(document.querySelector('.two-col .section-h2'), 'aiplanner.goal.h2', lang);
@@ -3138,7 +3104,6 @@ window.I18N = (function () {
     if (goalPs[0]) setText(goalPs[0], 'aiplanner.goal.p1', lang);
     if (goalPs[1]) setText(goalPs[1], 'aiplanner.goal.p2', lang);
 
-    // Features
     const feats = document.querySelectorAll('.two-col .feat-item');
     for (let i = 0; i < 6; i++) {
       if (!feats[i]) continue;
@@ -3146,7 +3111,6 @@ window.I18N = (function () {
       setText(feats[i].querySelector('.feat-desc'),  `aiplanner.feat.${i+1}.desc`,  lang);
     }
 
-    // Screens section
     const screensLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Ekrany') || el.textContent.includes('Screens') || el.textContent.includes('Екрани')
     );
@@ -3157,7 +3121,6 @@ window.I18N = (function () {
     );
     if (screensH2) setText(screensH2, 'aiplanner.screens.title', lang);
 
-    // Architecture cards (screens/features)
     const archCards = document.querySelectorAll('.arch-grid .arch-card');
     for (let i = 0; i < Math.min(6, archCards.length); i++) {
       const card = archCards[i];
@@ -3165,7 +3128,6 @@ window.I18N = (function () {
       setText(card.querySelector('.arch-desc'), `aiplanner.arch.${i+1}.desc`, lang);
     }
 
-    // Firestore section
     const fsLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Architektura') || el.textContent.includes('Architecture') || el.textContent.includes('Архітектура')
     );
@@ -3176,7 +3138,6 @@ window.I18N = (function () {
     );
     if (fsH2) setText(fsH2, 'aiplanner.firestore.title', lang);
 
-    // Tech section
     const techLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Technologie') || el.textContent.includes('Technologies') || el.textContent.includes('Технології')
     );
@@ -3184,7 +3145,6 @@ window.I18N = (function () {
 
     applyTechStack('aiplanner', lang, 6);
 
-    // Deliverables section
     const delivLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Projekt') || el.textContent.includes('Project') || el.textContent.includes('Проєкт')
     );
@@ -3195,7 +3155,6 @@ window.I18N = (function () {
     );
     if (delivH2) setText(delivH2, 'aiplanner.deliverables.title', lang);
 
-    // Deliverables cards
     const delivCards = document.querySelectorAll('.deliv-card');
     for (let i = 0; i < Math.min(6, delivCards.length); i++) {
       const card = delivCards[i];
@@ -3203,7 +3162,6 @@ window.I18N = (function () {
       setText(card.querySelector('.deliv-desc'), `aiplanner.deliverables.${i+1}.desc`, lang);
     }
 
-    // Team section
     const teamLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.includes('Autor') || el.textContent.includes('Author') || el.textContent.includes('Автор')
     );
@@ -3214,7 +3172,6 @@ window.I18N = (function () {
     );
     if (teamH2) setText(teamH2, 'aiplanner.team.title', lang);
 
-    // Team member (solo project - only one)
     const teamCard = document.querySelector('.team-card');
     if (teamCard) {
       setText(teamCard.querySelector('.team-name'), 'aiplanner.team.name', lang);
@@ -3222,7 +3179,6 @@ window.I18N = (function () {
     }
   }
 
-  /* ── VAULTIFY ────────────────────────────────── */
   function applyVaultify(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'vaultify.category', lang);
@@ -3257,7 +3213,6 @@ window.I18N = (function () {
     applyTechStack('vaultify', lang, 9);
     applyArchInfo('vaultify', lang, 6);
 
-    /* Bezpieczeństwo */
     const secLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.trim() === 'Bezpieczeństwo' || el.textContent.trim() === 'Security' || el.textContent.trim() === 'Безпека');
     if (secLabel) setText(secLabel, 'vaultify.security.label', lang);
@@ -3270,7 +3225,6 @@ window.I18N = (function () {
       if (ctrls[i]) setText(ctrls[i], `vaultify.ctrl.${i+1}`, lang);
     }
 
-    /* Wymagania + kroki instalacji */
     const pills = document.querySelectorAll('.req-pill');
     for (let i = 0; i < 4; i++) {
       if (pills[i]) setText(pills[i], `vaultify.req.pill.${i+1}`, lang);
@@ -3281,13 +3235,11 @@ window.I18N = (function () {
     }
   }
 
-  /* ── VAELOQ ──────────────────────────────────── */
   function applyVaeloq(lang) {
     applySharedDetail(lang);
     setText(document.querySelector('.proj-category'), 'vaeloq.category', lang);
     setText(document.querySelector('.proj-tagline'), 'vaeloq.tagline', lang);
 
-    /* status badge (zamiast badge-year, ma osobną strukturę) */
     const statusBadge = document.querySelector('.badge-status');
     if (statusBadge) {
       const dot = statusBadge.querySelector('.status-dot');
@@ -3323,7 +3275,6 @@ window.I18N = (function () {
     applyTechStack('vaeloq', lang, 8);
     applyArchInfo('vaeloq', lang, 6);
 
-    /* Uwagi techniczne */
     const notesLabel = [...document.querySelectorAll('.section-label')].find(el =>
       el.textContent.trim() === 'Uwagi techniczne' || el.textContent.trim() === 'Technical notes' || el.textContent.trim() === 'Технічні примітки');
     if (notesLabel) setText(notesLabel, 'vaeloq.notes.label', lang);
@@ -3336,7 +3287,6 @@ window.I18N = (function () {
       if (notes[i]) setText(notes[i], `vaeloq.note.${i+1}`, lang);
     }
 
-    /* Wymagania + kroki instalacji */
     const pills = document.querySelectorAll('.req-pill');
     for (let i = 0; i < 4; i++) {
       if (pills[i]) setText(pills[i], `vaeloq.req.pill.${i+1}`, lang);
@@ -3347,7 +3297,6 @@ window.I18N = (function () {
     }
   }
 
-  /* ── PUBLIC API ──────────────────────────────── */
   return {
     apply,
     t,

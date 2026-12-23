@@ -1,4 +1,3 @@
-/* Specialised layouts for the source material in individual case studies. */
 .case-page :is(.ap-tabs-strip, .ml2-classes-strip) { margin-block-start: 1.5rem; }
 .case-page :is(.ap-tabs, .emo-strip, .req-pills) { display: flex; flex-wrap: wrap; gap: .4rem; }
 .case-page :is(.ap-tab, .emo-chip, .req-pill) {

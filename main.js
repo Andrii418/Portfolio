@@ -1,5 +1,3 @@
-/* Shared interactions. i18n.js is loaded before this file on each public page. */
-
 (function initNavigation() {
   const navbar = document.getElementById('navbar');
   const nav = navbar?.querySelector('.nav-inner');

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tenderlytics — Andrii Torianyk</title>
+  <meta name="description" content="Tenderlytics — prognoza konkurencji w przetargach publicznych. Python, scikit-learn, FastAPI, PostgreSQL i React." />
+  <meta property="og:title" content="Tenderlytics — Portfolio Project" />
+  <meta property="og:description" content="Model nauczony na ponad 100 tysiącach zakończonych przetargów wskazuje otwarte, w których wystartuje mało firm." />
+  <meta name="theme-color" content="#f8f6f1" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../case.css" />
+</head>
+<body class="case-page">
+
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Przejdź do treści</a>
+  <nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../../index.html">
+      <span class="nav-mark" aria-hidden="true">AT</span><span>Andrii Torianyk</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../../index.html" class="nav-link">Home</a></li>
+      <li><a href="../index.html" class="nav-link active">Projekty</a></li>
+      <li><a href="../../contact/index.html" class="nav-link">Kontakt</a></li>
+    </ul>
+    <a href="../../assets/CV.pdf" class="nav-cta" download>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Pobierz CV
+    </a>
+    <button type="button" class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="drawer" inert>
+    <a href="../../index.html" class="mob-link">Home</a>
+    <a href="../index.html" class="mob-link">Projekty</a>
+    <a href="../../contact/index.html" class="mob-link">Kontakt</a>
+    <a href="../../assets/CV.pdf" class="mob-link" download>Pobierz CV</a>
+  </div>
+</nav>
+
+  <main id="main-content" tabindex="-1">
+
+    <div class="back-wrap">
+      <a href="../index.html" class="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wróć do projektów
+      </a>
+    </div>
+
+    <section class="proj-hero" aria-labelledby="case-title">
+      <div class="proj-hero-inner">
+        <div class="proj-meta">
+          <span class="proj-category" data-i18n="tenderlytics.category">Machine learning · Python</span>
+          <div class="proj-badges">
+            <span class="badge-year">2026</span>
+            <span class="badge-uni osk-badge-live"><span class="live-dot"></span>Live</span>
+          </div>
+        </div>
+
+        <div class="case-title-frame">
+          <h1 class="proj-title" id="case-title">Tender<span>lytics</span></h1>
+        </div>
+
+        <p class="proj-tagline" data-i18n="tenderlytics.tagline">Prognozuje, ile firm wystartuje w przetargu publicznym. Model nauczony na ponad 100 tysiącach zakończonych przetargów wskazuje te otwarte, w których konkurencja będzie mała, i pokazuje, za ile wygrywano wcześniej.</p>
+
+        <div class="proj-actions">
+          <a href="https://tenderlytics.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span data-i18n="proj.live">Zobacz na żywo</span>
+          </a>
+          <a href="https://github.com/Andrii418/tenderlytics" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#gallery" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Screenshots
+          </a>
+        </div>
+
+        <div class="proj-stats">
+          <div class="ps">
+            <div class="ps-n">Python</div>
+            <div class="ps-l" data-i18n="tenderlytics.stats.1.label">Backend i model</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">scikit-learn</div>
+            <div class="ps-l" data-i18n="tenderlytics.stats.2.label">Uczenie maszynowe</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">PostgreSQL</div>
+            <div class="ps-l" data-i18n="tenderlytics.stats.3.label">Baza danych</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">React</div>
+            <div class="ps-l" data-i18n="tenderlytics.stats.4.label">Frontend</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-wrap">
+        <div class="section-label reveal">Screenshoty</div>
+        <h2 class="section-h2 reveal delay-1" data-i18n="tenderlytics.gallery">Aplikacja w akcji</h2>
+      </div>
+
+      <div class="gallery-grid reveal delay-2">
+        <button type="button" class="gallery-item gallery-main" data-gallery-index="0" data-caption-key="tenderlytics.overlay.1" aria-labelledby="case-caption-1" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tenderlytics/screen1.png" alt="Tenderlytics — lista otwartych przetargów z prognozą" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-1" data-i18n="tenderlytics.overlay.1">Otwarte przetargi z prognozą</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="1" data-caption-key="tenderlytics.overlay.2" aria-labelledby="case-caption-2" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tenderlytics/screen2.png" alt="Tenderlytics — wykres liczby ofert w podobnych przetargach" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-2" data-i18n="tenderlytics.overlay.2">Skąd bierze się wynik</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="2" data-caption-key="tenderlytics.overlay.3" aria-labelledby="case-caption-3" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tenderlytics/screen3.png" alt="Tenderlytics — przetargi z Małopolski z szansą od 80%" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-3" data-i18n="tenderlytics.overlay.3">Małopolska, szansa od 80%</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="3" data-caption-key="tenderlytics.overlay.4" aria-labelledby="case-caption-4" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tenderlytics/screen4.png" alt="Tenderlytics — skuteczność modelu na tle średniej branży" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-4" data-i18n="tenderlytics.overlay.4">Jawna skuteczność modelu</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="4" data-caption-key="tenderlytics.overlay.5" aria-labelledby="case-caption-5" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/tenderlytics/screen5.png" alt="Tenderlytics — wersja na telefon" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-5" data-i18n="tenderlytics.overlay.5">Wersja na telefon</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Podgląd screenshotu" data-gallery-label="proj.viewer">
+      <button type="button" class="lb-close" aria-label="Zamknij podgląd" data-gallery-label="proj.viewer.close" autofocus>×</button>
+      <button type="button" class="lb-prev" aria-label="Poprzedni screenshot" data-gallery-label="proj.viewer.prev">‹</button>
+      <button type="button" class="lb-next" aria-label="Następny screenshot" data-gallery-label="proj.viewer.next">›</button>
+      <img id="lbImg" alt="" />
+      <div class="lb-caption" id="lbCaption" aria-live="polite"></div>
+    </dialog>
+
+    <section class="section-wrap content-section">
+      <div class="two-col">
+        <div class="reveal">
+          <div class="section-label">Cel projektu</div>
+          <h2 class="section-h2" data-i18n="tenderlytics.goal.h2" data-i18n-html>Przetargi, w których<br><span class="grad">masz mniej rywali</span></h2>
+          <p class="body-text" data-i18n="tenderlytics.goal.p1">Przygotowanie oferty w przetargu to kilka dni pracy, a o liczbie rywali firma dowiaduje się dopiero po terminie. Tenderlytics uczy się na wynikach z Biuletynu Zamówień Publicznych i dla każdego otwartego przetargu podaje szansę, że wpłyną najwyżej dwie oferty.</p>
+          <p class="body-text" data-i18n="tenderlytics.goal.p2">Model sprawdziłem na 14 tysiącach późniejszych przetargów, których wcześniej nie widział. Gdy daje co najmniej 80% szans na małą konkurencję, ma rację w 87% przypadków i znajduje takich przetargów ponad dwa razy więcej niż średnia branży.</p>
+        </div>
+        <div class="feature-list reveal delay-1">
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🎯</div>
+            <div>
+              <div class="feat-title" data-i18n="tenderlytics.feat.1.title">Prognoza konkurencji</div>
+              <div class="feat-desc" data-i18n="tenderlytics.feat.1.desc">Jedna czytelna liczba dla każdego z około 3000 otwartych przetargów</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">📊</div>
+            <div>
+              <div class="feat-title" data-i18n="tenderlytics.feat.2.title">Uzasadnienie wyniku</div>
+              <div class="feat-desc" data-i18n="tenderlytics.feat.2.desc">Wykres liczby ofert w podobnych przetargach i historia zamawiającego</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">💰</div>
+            <div>
+              <div class="feat-title" data-i18n="tenderlytics.feat.3.title">Ceny z przeszłości</div>
+              <div class="feat-desc" data-i18n="tenderlytics.feat.3.desc">Za ile wygrywano i jak bardzo różniły się oferty</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🔎</div>
+            <div>
+              <div class="feat-title" data-i18n="tenderlytics.feat.4.title">Wyszukiwanie i filtry</div>
+              <div class="feat-desc" data-i18n="tenderlytics.feat.4.desc">Branża, województwo, rodzaj i szansa. Szukanie rozumie odmianę słów</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🧩</div>
+            <div>
+              <div class="feat-title" data-i18n="tenderlytics.feat.5.title">Prognoza dla części</div>
+              <div class="feat-desc" data-i18n="tenderlytics.feat.5.desc">Duże zamówienia są dzielone, a każda część ma własną szansę</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🔁</div>
+            <div>
+              <div class="feat-title" data-i18n="tenderlytics.feat.6.title">Codziennie nowe dane</div>
+              <div class="feat-desc" data-i18n="tenderlytics.feat.6.desc">Ogłoszenia i prognozy odświeżają się automatycznie dwa razy dziennie</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-section">
+      <div class="section-wrap">
+        <div class="section-label reveal">Technologie</div>
+        <h2 class="section-h2 reveal delay-1">Stack technologiczny</h2>
+
+        <div class="tech-grid">
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🐍</div>
+            <div class="tech-card-name">Python 3.13</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.1.desc">Pobieranie ogłoszeń, przygotowanie danych, model i serwer.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🧠</div>
+            <div class="tech-card-name">scikit-learn</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.2.desc">Regresja logistyczna czyta tekst, a gradient boosting łączy go z historią i warunkami przetargu.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🐼</div>
+            <div class="tech-card-name">pandas</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.3.desc">Cechy liczone wyłącznie z wyników opublikowanych przed danym przetargiem.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🐘</div>
+            <div class="tech-card-name">PostgreSQL</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.4.desc">Ponad 136 tys. ogłoszeń, wyniki i gotowe prognozy.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">⚡</div>
+            <div class="tech-card-name">FastAPI</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.5.desc">Lekkie API z filtrami i stronicowaniem. Zajmuje około 60 MB pamięci.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">⚛️</div>
+            <div class="tech-card-name">React + TypeScript</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.6.desc">Interfejs z filtrami w adresie strony, więc każdy widok można wysłać jako link.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🐳</div>
+            <div class="tech-card-name">Docker</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.7.desc">Osobne obrazy dla serwera i dla zadania, które pobiera dane.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">✅</div>
+            <div class="tech-card-name">GitHub Actions + pytest</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.8.desc">Testy po każdej zmianie i odświeżanie danych dwa razy dziennie.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🚀</div>
+            <div class="tech-card-name">Render + Neon</div>
+            <div class="tech-card-desc" data-i18n="tenderlytics.tech.9.desc">Publiczna wersja aplikacji i baza danych w chmurze.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Architektura</div>
+      <h2 class="section-h2 reveal delay-1">Jak to działa</h2>
+
+      <div class="arch-grid">
+
+        <div class="arch-card reveal">
+          <div class="arch-num">01</div>
+          <div class="arch-title" data-i18n="tenderlytics.arch.1.title">Pobranie ogłoszeń</div>
+          <p class="arch-desc" data-i18n="tenderlytics.arch.1.desc">Program pobiera ogłoszenia i wyniki dzień po dniu. Serwer ogranicza tempo, więc robi przerwy i wznawia pracę od ostatniego skończonego dnia.</p>
+          <div class="code-block">
+<pre tabindex="0">for notice in board.day(
+        notice_type, day):
+    notices += 1</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">02</div>
+          <div class="arch-title" data-i18n="tenderlytics.arch.2.title">Tylko przeszłość</div>
+          <p class="arch-desc" data-i18n="tenderlytics.arch.2.desc">Historia branży, regionu i zamawiającego liczy się wyłącznie z wyników znanych przed danym przetargiem. Dzięki temu model nie podgląda przyszłości.</p>
+          <div class="code-block">
+<pre tabindex="0">pd.merge_asof(
+    asked, known, on="published",
+    by=keys,
+    allow_exact_matches=False)</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">03</div>
+          <div class="arch-title" data-i18n="tenderlytics.arch.3.title">Tekst i liczby razem</div>
+          <p class="arch-desc" data-i18n="tenderlytics.arch.3.desc">Pierwszy model ocenia tytuł i opis. Drugi łączy tę opinię z historią i warunkami, takimi jak wadium czy termin.</p>
+          <div class="code-block">
+<pre tabindex="0">opinions[hidden] = \
+    model.predict_proba(
+        words[hidden])</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal">
+          <div class="arch-num">04</div>
+          <div class="arch-title" data-i18n="tenderlytics.arch.4.title">Uczciwy sprawdzian</div>
+          <p class="arch-desc" data-i18n="tenderlytics.arch.4.desc">Model jest oceniany na przetargach późniejszych niż wszystkie dane do nauki i porównywany ze zwykłą średnią branży.</p>
+          <div class="code-block">
+<pre tabindex="0">python -m tenderlytics.train
+  --test-from 2026-09-01
+  --test-to 2026-10-16</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">05</div>
+          <div class="arch-title" data-i18n="tenderlytics.arch.5.title">Prognozy liczone z góry</div>
+          <p class="arch-desc" data-i18n="tenderlytics.arch.5.desc">Osobne zadanie zapisuje prognozy w bazie, więc serwer nie potrzebuje bibliotek do uczenia maszynowego.</p>
+          <div class="code-block">
+<pre tabindex="0">COPY forecasts (tender_id,
+  part, small, medium, large)
+FROM STDIN</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">06</div>
+          <div class="arch-title" data-i18n="tenderlytics.arch.6.title">API i strona</div>
+          <p class="arch-desc" data-i18n="tenderlytics.arch.6.desc">React pobiera gotowe wyniki z API i pokazuje listę, wykres oraz szczegóły każdej części.</p>
+          <div class="code-block">
+<pre tabindex="0">GET /api/tenders
+GET /api/tenders/{id}
+GET /api/report</pre>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal" data-i18n="tenderlytics.notes.label">Uwagi techniczne</div>
+      <h2 class="section-h2 reveal delay-1" data-i18n="tenderlytics.notes.title">Co warto wiedzieć</h2>
+      <div class="controls-grid reveal delay-2">
+        <div class="ctrl"><kbd>live</kbd><span data-i18n="tenderlytics.note.1">Darmowy serwer zasypia bez ruchu, więc pierwsze wejście może potrwać około minuty</span></div>
+        <div class="ctrl"><kbd>58%</kbd><span data-i18n="tenderlytics.note.2">Model trafia w jeden z trzech poziomów konkurencji w 58% przypadków, a średnia branży w 53%</span></div>
+        <div class="ctrl"><kbd>6+</kbd><span data-i18n="tenderlytics.note.3">Słabo rozpoznaje przetargi, w których będzie bardzo dużo ofert</span></div>
+        <div class="ctrl"><kbd>CI</kbd><span data-i18n="tenderlytics.note.4">Każda zmiana w kodzie uruchamia testy i sprawdza, czy kontenery Dockera działają</span></div>
+        <div class="ctrl"><kbd>BZP</kbd><span data-i18n="tenderlytics.note.5">Dane: Biuletyn Zamówień Publicznych. Projekt jest niezależny od Urzędu Zamówień Publicznych</span></div>
+        <div class="ctrl"><kbd>link</kbd><span data-i18n="tenderlytics.note.6">Zmiany terminów nie są śledzone, więc każdy przetarg ma link do oryginalnego ogłoszenia</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Instalacja</div>
+      <h2 class="section-h2 reveal delay-1">Jak uruchomić</h2>
+      <div class="build-steps reveal delay-2">
+        <div class="build-req">
+          <div class="req-title">Wymagania</div>
+          <div class="req-pills">
+            <span class="req-pill" data-i18n="tenderlytics.req.1">Docker</span>
+            <span class="req-pill" data-i18n="tenderlytics.req.2">Bez kluczy API i kont</span>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tenderlytics.step.1.title">Sklonuj repozytorium</div>
+              <div class="code-block">
+<pre tabindex="0">git clone https://github.com/Andrii418/tenderlytics
+cd tenderlytics</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tenderlytics.step.2.title">Uruchom w Dockerze</div>
+              <div class="code-block">
+<pre tabindex="0">docker compose up --build</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tenderlytics.step.3.title">Sprawdź postęp pobierania (około 5 minut)</div>
+              <div class="code-block">
+<pre tabindex="0">docker compose logs -f update</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="tenderlytics.step.4.title">Otwórz stronę w przeglądarce</div>
+              <div class="code-block">
+<pre tabindex="0">http://localhost:8010</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TEAM ── -->
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Autor</div>
+      <h2 class="section-h2 reveal delay-1">Projekt indywidualny</h2>
+      <div class="team-grid reveal delay-2">
+        <div class="team-card me">
+          <div class="team-avatar">AT</div>
+          <div class="team-name">Andrii Torianyk</div>
+          <div class="team-role" data-i18n="tenderlytics.team.role">Dane · Model · Backend · Frontend · Wdrożenie</div>
+          <a href="https://github.com/Andrii418" class="team-gh">github.com/Andrii418</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-wrap proj-nav-row">
+      <a href="../index.html" class="proj-nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wszystkie projekty
+      </a>
+      <a href="../vaultify/index.html" class="case-next">
+        <span class="case-next-label" data-i18n="proj.next">Następny projekt</span>
+        <span class="case-next-name">Vaultify</span>
+        <span class="case-next-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo" aria-hidden="true">AT</span>
+      <span class="footer-copy">© 2026 Andrii Torianyk</span>
+      <div class="footer-socials">
+        <a href="https://github.com/Andrii418" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+        <a href="https://linkedin.com/in/andrii-torianyk-858233412" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../i18n.js"></script>
+  <script src="../../main.js"></script>
+  <script src="../case-gallery.js"></script>
+</body>
+</html>
