@@ -104,6 +104,7 @@ window.I18N = (function () {
     'projects.ualingo.link':{ pl: 'Zobacz projekt', en: 'View project', ua: 'Переглянути проєкт' },
     'projects.tramcast.desc': { pl: 'Mapa krakowskich tramwajów i autobusów na żywo z rzeczywistymi opóźnieniami. Backend w Pythonie łączy otwarte dane miasta z rozkładem jazdy, a zebrana historia posłuży do przewidywania opóźnień.', en: 'A live map of Kraków\'s trams and buses with real delays. A Python backend combines the city\'s open data with the timetable, and the recorded history will be used to predict delays.', ua: 'Мапа краківських трамваїв та автобусів наживо з реальними запізненнями. Backend на Python поєднує відкриті дані міста з розкладом руху, а зібрана історія слугуватиме для прогнозування запізнень.' },
     'projects.tenderlytics.desc': { pl: 'Prognoza konkurencji w przetargach publicznych. Model nauczony na ponad 100 tysiącach zakończonych przetargów wskazuje otwarte, w których wystartuje mało firm, i pokazuje ceny z przeszłości. Projekt live.', en: 'Competition forecasts for public tenders. A model trained on more than 100,000 finished tenders points to open ones that few companies will enter and shows past prices. Live project.', ua: 'Прогноз конкуренції в публічних тендерах. Модель, навчена на понад 100 тисячах завершених тендерів, вказує на відкриті, у яких візьме участь мало компаній, і показує ціни з минулого. Проєкт онлайн.' },
+    'projects.quilldex.desc': { pl: 'Wyszukiwarka prawdziwych cytatów w polskich książkach, która szuka po sensie, nie po słowach. Mały model językowy działa w przeglądarce i przegląda 493 tysiące fragmentów. Porównuje też cytaty z oryginałem. Projekt live.', en: 'A search engine for real quotes in Polish books that looks for meaning, not words. A small language model runs in the browser and goes through 493,000 passages. It also compares quotes with the original. Live project.', ua: 'Пошук справжніх цитат у польських книгах за змістом, а не за словами. Невелика мовна модель працює в браузері та переглядає 493 тисячі фрагментів. Також порівнює цитати з оригіналом. Проєкт онлайн.' },
     'projects.vaultify.desc': { pl: 'Zero-knowledge aplikacja do jednorazowego udostępniania sekretów — hasła i klucze API szyfrowane lokalnie w przeglądarce (AES-256-GCM), zanim cokolwiek trafi na serwer. Read-once, podział klucza Shamira i tryb wabika.',
                             en: 'Zero-knowledge app for one-time secret sharing — passwords and API keys encrypted locally in the browser (AES-256-GCM) before anything reaches the server. Read-once, Shamir key splitting and a decoy mode.',
                             ua: 'Zero-knowledge застосунок для одноразового обміну секретами — паролі та API-ключі шифруються локально в браузері (AES-256-GCM), перш ніж щось потрапить на сервер. Read-once, розділення ключа за Шаміром і режим приманки.' },
@@ -1736,6 +1737,72 @@ window.I18N = (function () {
     'tenderlytics.step.4.title': { pl: 'Otwórz stronę w przeglądarce', en: 'Open the page in a browser', ua: 'Відкрий сторінку в браузері' },
     'tenderlytics.team.role': { pl: 'Dane · Model · Backend · Frontend · Wdrożenie', en: 'Data · Model · Backend · Frontend · Deployment', ua: 'Дані · Модель · Backend · Frontend · Розгортання' },
 
+    'quilldex.category': { pl: 'Machine learning · NLP', en: 'Machine learning · NLP', ua: 'Machine learning · NLP' },
+    'quilldex.tagline': { pl: 'Znajduje prawdziwe cytaty w polskich książkach po sensie, nie po słowach. Opisujesz myśl po swojemu, a mały model językowy, który dotrenowałem, porównuje ją z 493 tysiącami fragmentów. Wszystko działa w przeglądarce, bez serwera.', en: 'Finds real quotes in Polish books by meaning, not by words. You describe a thought in your own way, and a small language model that I fine-tuned compares it with 493,000 passages. Everything runs in the browser, without a server.', ua: 'Знаходить справжні цитати в польських книгах за змістом, а не за словами. Ти описуєш думку по-своєму, а невелика мовна модель, яку я донавчив, порівнює її з 493 тисячами фрагментів. Усе працює в браузері, без сервера.' },
+    'quilldex.stats.1.label': { pl: 'Dane i trening', en: 'Data and training', ua: 'Дані та навчання' },
+    'quilldex.stats.2.label': { pl: 'Model językowy', en: 'Language model', ua: 'Мовна модель' },
+    'quilldex.stats.3.label': { pl: 'Model w przeglądarce', en: 'Model in the browser', ua: 'Модель у браузері' },
+    'quilldex.stats.4.label': { pl: 'Frontend', en: 'Frontend', ua: 'Frontend' },
+    'quilldex.gallery': { pl: 'Aplikacja w akcji', en: 'App in action', ua: 'Застосунок у дії' },
+    'quilldex.overlay.1': { pl: 'Wyszukiwanie po sensie', en: 'Search by meaning', ua: 'Пошук за змістом' },
+    'quilldex.overlay.2': { pl: 'Wyniki dla „samotność wśród tłumu ludzi”', en: 'Results for “loneliness in a crowd”', ua: 'Результати для «самотність серед натовпу»' },
+    'quilldex.overlay.3': { pl: 'Cytat porównany z oryginałem', en: 'A quote compared with the original', ua: 'Цитата, порівняна з оригіналом' },
+    'quilldex.overlay.4': { pl: 'Cytaty dobrane do akapitu', en: 'Quotes picked for a paragraph', ua: 'Цитати, дібрані до абзацу' },
+    'quilldex.overlay.5': { pl: 'Cytat jako obrazek', en: 'A quote as a picture', ua: 'Цитата як зображення' },
+    'quilldex.overlay.6': { pl: 'Półka z książkami', en: 'Bookshelf', ua: 'Полиця з книгами' },
+    'quilldex.overlay.7': { pl: 'Wersja na telefon', en: 'Mobile version', ua: 'Мобільна версія' },
+    'quilldex.goal.h2': { pl: 'Cytaty, które<br><span class="grad">naprawdę są w książkach</span>', en: 'Quotes that are<br><span class="grad">really in the books</span>', ua: 'Цитати, які<br><span class="grad">справді є в книгах</span>' },
+    'quilldex.goal.p1': { pl: 'Zwykła wyszukiwarka znajdzie cytat dopiero wtedy, gdy pamiętasz jego słowa, a czatbot potrafi go wymyślić. Quilldex szuka po znaczeniu i pokazuje wyłącznie fragmenty skopiowane z książek, zawsze z autorem, tytułem i linkiem do całego tekstu.', en: 'An ordinary search engine finds a quote only when you remember its words, and a chatbot can make one up. Quilldex searches by meaning and shows only passages copied from books, always with the author, the title and a link to the full text.', ua: 'Звичайний пошук знайде цитату лише тоді, коли ти пам\'ятаєш її слова, а чатбот може її вигадати. Quilldex шукає за значенням і показує тільки фрагменти, скопійовані з книг, завжди з автором, назвою та посиланням на повний текст.' },
+    'quilldex.goal.p2': { pl: 'Biblioteka to 5965 utworów 293 autorów z serwisu Wolne Lektury. Model uczył się na notatkach jego redaktorów: motywach, przypisach i streszczeniach. Potem skompresowałem go tak, że razem z indeksem całej biblioteki zajmuje 69 MB i mieści się w przeglądarce.', en: 'The library holds 5,965 works by 293 authors from Wolne Lektury, a free Polish online library. The model learned from the notes of its editors: motifs, footnotes and summaries. Then I compressed it, so together with the index of the whole library it takes 69 MB and fits in a browser.', ua: 'Бібліотека містить 5965 творів 293 авторів із польського сервісу Wolne Lektury. Модель навчалася на нотатках його редакторів: мотивах, примітках і стислих переказах. Потім я стиснув її так, що разом з індексом усієї бібліотеки вона займає 69 МБ і вміщується в браузері.' },
+    'quilldex.feat.1.title': { pl: 'Wyszukiwanie po sensie', en: 'Search by meaning', ua: 'Пошук за змістом' },
+    'quilldex.feat.1.desc': { pl: 'Opis i cytat nie muszą mieć ani jednego wspólnego słowa', en: 'The description and the quote do not have to share a single word', ua: 'Опис і цитата можуть не мати жодного спільного слова' },
+    'quilldex.feat.2.title': { pl: 'Sprawdzanie cytatu', en: 'Quote check', ua: 'Перевірка цитати' },
+    'quilldex.feat.2.desc': { pl: 'Porównuje cytat z tekstem książki i zaznacza każde zmienione słowo', en: 'Compares a quote with the text of the book and marks every changed word', ua: 'Порівнює цитату з текстом книги та позначає кожне змінене слово' },
+    'quilldex.feat.3.title': { pl: 'Cytaty do pracy', en: 'Quotes for an essay', ua: 'Цитати до есе' },
+    'quilldex.feat.3.desc': { pl: 'Rozpoznaje motywy w akapicie i dobiera cytaty, każdy z innego utworu', en: 'Names the motifs of a paragraph and picks quotes, each from a different work', ua: 'Розпізнає мотиви в абзаці та добирає цитати, кожну з іншого твору' },
+    'quilldex.feat.4.title': { pl: 'Obrazki z cytatami', en: 'Pictures of quotes', ua: 'Картинки з цитатами' },
+    'quilldex.feat.4.desc': { pl: 'Gotowa grafika z portretem autora, w trzech kształtach i trzech kolorach', en: 'A ready image with the author\'s portrait, in three shapes and three colours', ua: 'Готове зображення з портретом автора, у трьох форматах і трьох кольорах' },
+    'quilldex.feat.5.title': { pl: 'Motywy, okładki i filtry', en: 'Motifs, covers and filters', ua: 'Мотиви, обкладинки та фільтри' },
+    'quilldex.feat.5.desc': { pl: 'Lektury szkolne, autor, utwór, epoka i jeden z 650 motywów', en: 'School readings, author, work, literary period and one of 650 motifs', ua: 'Шкільна програма, автор, твір, епоха та один із 650 мотивів' },
+    'quilldex.feat.6.title': { pl: 'Prywatność', en: 'Privacy', ua: 'Приватність' },
+    'quilldex.feat.6.desc': { pl: 'Model działa na urządzeniu, więc wpisany tekst nigdzie nie jest wysyłany', en: 'The model runs on the device, so the typed text is never sent anywhere', ua: 'Модель працює на пристрої, тому введений текст нікуди не надсилається' },
+    'quilldex.tech.1.desc': { pl: 'Czytanie książek w XML, dzielenie ich na fragmenty, nauka modelu i budowa indeksu.', en: 'Reading books in XML, cutting them into passages, training the model and building the index.', ua: 'Читання книг у XML, поділ на фрагменти, навчання моделі та побудова індексу.' },
+    'quilldex.tech.2.desc': { pl: 'Dotrenowanie modelu na karcie graficznej laptopa z 4 GB pamięci.', en: 'Fine-tuning the model on a laptop graphics card with 4 GB of memory.', ua: 'Донавчання моделі на відеокарті ноутбука з 4 ГБ пам\'яті.' },
+    'quilldex.tech.3.desc': { pl: 'Model startowy to polski koder tekstu mmlw-retrieval-e5-small ze słownikiem skróconym z 250 do 36 tysięcy tokenów.', en: 'The starting model is the Polish text encoder mmlw-retrieval-e5-small, with its vocabulary cut from 250,000 to 36,000 tokens.', ua: 'Початкова модель — польський кодувальник тексту mmlw-retrieval-e5-small, словник якого скорочено з 250 до 36 тисяч токенів.' },
+    'quilldex.tech.4.desc': { pl: 'Model zapisany w 8-bitowych liczbach ma 37 MB i działa w osobnym wątku przeglądarki.', en: 'The model, stored in 8-bit numbers, takes 37 MB and runs in a separate browser thread.', ua: 'Модель, записана у 8-бітних числах, займає 37 МБ і працює в окремому потоці браузера.' },
+    'quilldex.tech.5.desc': { pl: 'Własna kompresja wektorów w PyTorch i TypeScript. Indeks ma 27 MB zamiast 379 MB.', en: 'My own vector compression in PyTorch and TypeScript. The index takes 27 MB instead of 379 MB.', ua: 'Власне стиснення векторів на PyTorch і TypeScript. Індекс займає 27 МБ замість 379 МБ.' },
+    'quilldex.tech.6.desc': { pl: 'Interfejs po polsku i angielsku, jasny i ciemny. Pytanie jest w adresie strony, więc można je wysłać jako link.', en: 'An interface in Polish and English, light and dark. The question is in the address, so it can be shared as a link.', ua: 'Інтерфейс польською та англійською, світлий і темний. Запит є в адресі сторінки, тому його можна надіслати як посилання.' },
+    'quilldex.tech.7.desc': { pl: 'Obrazki z cytatami powstają w przeglądarce, a okładki, motywy i półka są narysowane w kodzie.', en: 'Quote pictures are made in the browser, and the covers, motifs and bookshelf are drawn in code.', ua: 'Картинки з цитатами створюються в браузері, а обкладинки, мотиви й полиця намальовані в коді.' },
+    'quilldex.tech.8.desc': { pl: 'GitHub Actions uruchamia testy obu części po każdej zmianie w kodzie.', en: 'GitHub Actions runs the tests of both parts after every code change.', ua: 'GitHub Actions запускає тести обох частин після кожної зміни в коді.' },
+    'quilldex.tech.9.desc': { pl: 'Publikuje stronę po każdej zmianie. To same pliki statyczne, bez serwera i bazy danych.', en: 'Publishes the website after every change. It is only static files, with no server or database.', ua: 'Публікує сайт після кожної зміни. Це лише статичні файли, без сервера та бази даних.' },
+    'quilldex.arch.1.title': { pl: 'Z książek na fragmenty', en: 'From books to passages', ua: 'Від книг до фрагментів' },
+    'quilldex.arch.1.desc': { pl: 'Program czyta pliki XML i dzieli każdą książkę na fragmenty do około 420 znaków. Pilnuje granic zdań, wersów, wypowiedzi i rozdziałów.', en: 'The program reads XML files and cuts every book into passages of up to about 420 characters. It respects sentences, verses, speakers and chapters.', ua: 'Програма читає файли XML і ділить кожну книгу на фрагменти приблизно до 420 символів. Вона зважає на межі речень, віршованих рядків, реплік і розділів.' },
+    'quilldex.arch.2.title': { pl: 'Nauka na notatkach redaktorów', en: 'Learning from editors\' notes', ua: 'Навчання на нотатках редакторів' },
+    'quilldex.arch.2.desc': { pl: 'Model dostaje motyw, streszczenie, przypis, zdanie albo tytuł rozdziału i ma wskazać właściwy fragment. Każda porcja do nauki to 256 takich pytań.', en: 'The model gets a motif, a summary, a footnote, a sentence or a chapter title and has to point to the right passage. Every training batch holds 256 such questions.', ua: 'Модель отримує мотив, переказ, примітку, речення або назву розділу й має вказати правильний фрагмент. Кожна навчальна порція — це 256 таких запитань.' },
+    'quilldex.arch.3.title': { pl: 'Duże porcje, mała karta', en: 'Big batches, small card', ua: 'Великі порції, мала відеокарта' },
+    'quilldex.arch.3.desc': { pl: 'Gradienty są zapamiętywane i liczone ponownie małymi częściami. Dzięki temu nauka mieści się w 4 GB pamięci karty w laptopie.', en: 'Gradients are cached and recomputed in small portions. Thanks to this, training fits in the 4 GB of memory of a laptop card.', ua: 'Градієнти зберігаються й обчислюються повторно малими частинами. Завдяки цьому навчання вміщується в 4 ГБ пам\'яті відеокарти ноутбука.' },
+    'quilldex.arch.4.title': { pl: 'Indeks 14 razy mniejszy', en: 'An index 14 times smaller', ua: 'Індекс у 14 разів менший' },
+    'quilldex.arch.4.desc': { pl: 'Wektor fragmentu to średnia jego książki i różnica od niej. Różnica jest obracana i zapisywana w 48 bajtach, więc indeks całej biblioteki ma 27 MB.', en: 'The vector of a passage is the average of its book and the difference from it. The difference is rotated and written in 48 bytes, so the index of the whole library takes 27 MB.', ua: 'Вектор фрагмента — це середній вектор його книги та відхилення від нього. Відхилення обертається й записується у 48 байтах, тому індекс усієї бібліотеки займає 27 МБ.' },
+    'quilldex.arch.5.title': { pl: 'Szukanie w przeglądarce', en: 'Search in the browser', ua: 'Пошук у браузері' },
+    'quilldex.arch.5.desc': { pl: 'Model zamienia opis na 384 liczby, a strona porównuje je ze wszystkimi fragmentami. Potem dociąga tylko teksty, które pokaże, i dokładniejsze wektory najlepszych kandydatów.', en: 'The model turns the description into 384 numbers, and the website compares them with all passages. Then it downloads only the texts it will show and more exact vectors of the best candidates.', ua: 'Модель перетворює опис на 384 числа, а сайт порівнює їх з усіма фрагментами. Потім він завантажує лише тексти, які покаже, і точніші вектори найкращих кандидатів.' },
+    'quilldex.arch.6.title': { pl: 'Cytat słowo po słowie', en: 'A quote word by word', ua: 'Цитата слово за словом' },
+    'quilldex.arch.6.desc': { pl: 'Cytat jest dopasowywany do tekstu książki i widać, co zmieniono, dodano lub pominięto. Gdy te same słowa są w kilku książkach, źródłem zostaje najstarsza.', en: 'The quote is aligned with the text of the book, which shows what was changed, added or left out. When several books contain the same words, the oldest one is named as the source.', ua: 'Цитата зіставляється з текстом книги, і видно, що змінено, додано чи пропущено. Якщо ті самі слова є в кількох книгах, джерелом стає найстарша.' },
+    'quilldex.notes.label': { pl: 'Uwagi techniczne', en: 'Technical notes', ua: 'Технічні примітки' },
+    'quilldex.notes.title': { pl: 'Co warto wiedzieć', en: 'Good to know', ua: 'Що варто знати' },
+    'quilldex.note.1': { pl: 'Tyle pobiera pierwsze wyszukiwanie. Potem model i indeks zostają w przeglądarce', en: 'This is what the first search downloads. After that the model and the index stay in the browser', ua: 'Стільки завантажує перший пошук. Потім модель та індекс залишаються в браузері' },
+    'quilldex.note.2': { pl: 'Na laptopie kolejne wyszukiwania trwają poniżej sekundy', en: 'On a laptop the next searches take less than a second', ua: 'На ноутбуці наступні пошуки тривають менше секунди' },
+    'quilldex.note.3': { pl: 'Myśl można opisać także po angielsku, a cytaty zostają po polsku', en: 'A thought can also be described in English, and the quotes stay in Polish', ua: 'Думку можна описати також англійською, а цитати залишаються польською' },
+    'quilldex.note.4': { pl: 'Strona to same pliki statyczne, więc nie zasypia i nie potrzebuje płatnego serwera', en: 'The website is only static files, so it never sleeps and needs no paid server', ua: 'Сайт складається лише зі статичних файлів, тому не засинає і не потребує платного сервера' },
+    'quilldex.note.5': { pl: 'Całą stronę można obsłużyć samą klawiaturą', en: 'The whole website works with a keyboard alone', ua: 'Усім сайтом можна користуватися лише з клавіатури' },
+    'quilldex.note.6': { pl: 'Teksty: Wolne Lektury, domena publiczna i wolne licencje. Projekt niezależny', en: 'Texts: Wolne Lektury, public domain and free licences. An independent project', ua: 'Тексти: Wolne Lektury, суспільне надбання й вільні ліцензії. Незалежний проєкт' },
+    'quilldex.req.1': { pl: 'Node.js 22.12+', en: 'Node.js 22.12+', ua: 'Node.js 22.12+' },
+    'quilldex.req.2': { pl: 'Bez kluczy API i kont', en: 'No API keys or accounts', ua: 'Без ключів API та облікових записів' },
+    'quilldex.step.1.title': { pl: 'Sklonuj repozytorium, model i indeks są w środku', en: 'Clone the repository, the model and index are included', ua: 'Клонуй репозиторій, модель та індекс уже всередині' },
+    'quilldex.step.2.title': { pl: 'Zainstaluj biblioteki', en: 'Install the packages', ua: 'Встанови бібліотеки' },
+    'quilldex.step.3.title': { pl: 'Uruchom stronę', en: 'Start the website', ua: 'Запусти сайт' },
+    'quilldex.step.4.title': { pl: 'Otwórz ją w przeglądarce', en: 'Open it in a browser', ua: 'Відкрий його в браузері' },
+    'quilldex.team.role': { pl: 'Dane · Model · Frontend · Grafika · Wdrożenie', en: 'Data · Model · Frontend · Graphics · Deployment', ua: 'Дані · Модель · Frontend · Графіка · Розгортання' },
+
     'vaeloq.category': { pl: 'Web Development · RAG / AI', en: 'Web Development · RAG / AI', ua: 'Веброзробка · RAG / AI' },
     'vaeloq.status':   { pl: 'W realizacji', en: 'In progress', ua: 'У розробці' },
     'vaeloq.tagline':  { pl: 'Aplikacja Next.js realizująca pełny pipeline RAG — wgrywasz PDF, system tnie go na fragmenty, indeksuje jako wektory w pgvector i odpowiada na pytania, osadzając odpowiedź w konkretnych cytatach ze źródła.',
@@ -1934,6 +2001,7 @@ window.I18N = (function () {
     if (/\/projects\/aiplanner/.test(p))   return 'aiplanner';
     if (/\/projects\/tramcast/.test(p))    return 'tramcast';
     if (/\/projects\/tenderlytics/.test(p)) return 'tenderlytics';
+    if (/\/projects\/quilldex/.test(p))    return 'quilldex';
     if (/\/projects\/vaultify/.test(p))    return 'vaultify';
     if (/\/projects\/vaeloq/.test(p))      return 'vaeloq';
     if (/\/projects\/omniscale/.test(p))   return 'omniscale';
@@ -2032,6 +2100,7 @@ window.I18N = (function () {
     if (page === 'omniscale') applySharedDetail(lang);
     if (page === 'tramcast') applySharedDetail(lang);
     if (page === 'tenderlytics') applySharedDetail(lang);
+    if (page === 'quilldex') applySharedDetail(lang);
 
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
@@ -2127,6 +2196,7 @@ window.I18N = (function () {
     'osk-expert/index.html': 'projects.osk.desc',
     'tramcast/index.html': 'projects.tramcast.desc',
     'tenderlytics/index.html': 'projects.tenderlytics.desc',
+    'quilldex/index.html': 'projects.quilldex.desc',
     'vaultify/index.html': 'projects.vaultify.desc',
     'vaeloq/index.html': 'projects.vaeloq.desc',
     'omniscale/index.html': 'projects.omniscale.desc',

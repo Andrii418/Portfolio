@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quilldex — Andrii Torianyk</title>
+  <meta name="description" content="Quilldex — wyszukiwarka prawdziwych cytatów, która szuka po sensie. Python, PyTorch, ONNX Runtime, React i TypeScript." />
+  <meta property="og:title" content="Quilldex — Portfolio Project" />
+  <meta property="og:description" content="Mały model językowy w przeglądarce znajduje prawdziwe cytaty w 493 tysiącach fragmentów polskich książek." />
+  <meta name="theme-color" content="#f8f6f1" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../case.css" />
+</head>
+<body class="case-page">
+
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Przejdź do treści</a>
+  <nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../../index.html">
+      <span class="nav-mark" aria-hidden="true">AT</span><span>Andrii Torianyk</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../../index.html" class="nav-link">Home</a></li>
+      <li><a href="../index.html" class="nav-link active">Projekty</a></li>
+      <li><a href="../../contact/index.html" class="nav-link">Kontakt</a></li>
+    </ul>
+    <a href="../../assets/CV.pdf" class="nav-cta" download>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Pobierz CV
+    </a>
+    <button type="button" class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="drawer" inert>
+    <a href="../../index.html" class="mob-link">Home</a>
+    <a href="../index.html" class="mob-link">Projekty</a>
+    <a href="../../contact/index.html" class="mob-link">Kontakt</a>
+    <a href="../../assets/CV.pdf" class="mob-link" download>Pobierz CV</a>
+  </div>
+</nav>
+
+  <main id="main-content" tabindex="-1">
+
+    <div class="back-wrap">
+      <a href="../index.html" class="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wróć do projektów
+      </a>
+    </div>
+
+    <section class="proj-hero" aria-labelledby="case-title">
+      <div class="proj-hero-inner">
+        <div class="proj-meta">
+          <span class="proj-category" data-i18n="quilldex.category">Machine learning · NLP</span>
+          <div class="proj-badges">
+            <span class="badge-year">2026</span>
+            <span class="badge-uni osk-badge-live"><span class="live-dot"></span>Live</span>
+          </div>
+        </div>
+
+        <div class="case-title-frame">
+          <h1 class="proj-title" id="case-title">Quill<span>dex</span></h1>
+        </div>
+
+        <p class="proj-tagline" data-i18n="quilldex.tagline">Znajduje prawdziwe cytaty w polskich książkach po sensie, nie po słowach. Opisujesz myśl po swojemu, a mały model językowy, który dotrenowałem, porównuje ją z 493 tysiącami fragmentów. Wszystko działa w przeglądarce, bez serwera.</p>
+
+        <div class="proj-actions">
+          <a href="https://quilldex.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span data-i18n="proj.live">Zobacz na żywo</span>
+          </a>
+          <a href="https://github.com/Andrii418/literary-semantic-search" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#gallery" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Screenshots
+          </a>
+        </div>
+
+        <div class="proj-stats">
+          <div class="ps">
+            <div class="ps-n">Python</div>
+            <div class="ps-l" data-i18n="quilldex.stats.1.label">Dane i trening</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">PyTorch</div>
+            <div class="ps-l" data-i18n="quilldex.stats.2.label">Model językowy</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">ONNX Runtime</div>
+            <div class="ps-l" data-i18n="quilldex.stats.3.label">Model w przeglądarce</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">React</div>
+            <div class="ps-l" data-i18n="quilldex.stats.4.label">Frontend</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-wrap">
+        <div class="section-label reveal">Screenshoty</div>
+        <h2 class="section-h2 reveal delay-1" data-i18n="quilldex.gallery">Aplikacja w akcji</h2>
+      </div>
+
+      <div class="gallery-grid reveal delay-2">
+        <button type="button" class="gallery-item gallery-main" data-gallery-index="0" data-caption-key="quilldex.overlay.1" aria-labelledby="case-caption-1" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/quilldex/screen1.png" alt="Quilldex — strona główna z półką książek i polem wyszukiwania" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-1" data-i18n="quilldex.overlay.1">Wyszukiwanie po sensie</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="1" data-caption-key="quilldex.overlay.2" aria-labelledby="case-caption-2" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/quilldex/screen2.png" alt="Quilldex — wyniki z zaznaczonym zdaniem, autorem i źródłem" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-2" data-i18n="quilldex.overlay.2">Wyniki dla „samotność wśród tłumu ludzi”</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="2" data-caption-key="quilldex.overlay.3" aria-labelledby="case-caption-3" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/quilldex/screen3.png" alt="Quilldex — popularna wersja cytatu porównana z tekstem książki" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-3" data-i18n="quilldex.overlay.3">Cytat porównany z oryginałem</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="3" data-caption-key="quilldex.overlay.4" aria-labelledby="case-caption-4" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/quilldex/screen4.png" alt="Quilldex — motywy i cytaty dobrane do akapitu pracy, ciemny wygląd" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-4" data-i18n="quilldex.overlay.4">Cytaty dobrane do akapitu</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="4" data-caption-key="quilldex.overlay.5" aria-labelledby="case-caption-5" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/quilldex/screen5.png" alt="Quilldex — okno, w którym cytat zmienia się w obrazek" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-5" data-i18n="quilldex.overlay.5">Cytat jako obrazek</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="5" data-caption-key="quilldex.overlay.6" aria-labelledby="case-caption-6" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/quilldex/screen6.png" alt="Quilldex — półka z okładkami czternastu książek" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-6" data-i18n="quilldex.overlay.6">Półka z książkami</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="6" data-caption-key="quilldex.overlay.7" aria-labelledby="case-caption-7" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/quilldex/screen7.png" alt="Quilldex — wersja na telefon" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-7" data-i18n="quilldex.overlay.7">Wersja na telefon</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Podgląd screenshotu" data-gallery-label="proj.viewer">
+      <button type="button" class="lb-close" aria-label="Zamknij podgląd" data-gallery-label="proj.viewer.close" autofocus>×</button>
+      <button type="button" class="lb-prev" aria-label="Poprzedni screenshot" data-gallery-label="proj.viewer.prev">‹</button>
+      <button type="button" class="lb-next" aria-label="Następny screenshot" data-gallery-label="proj.viewer.next">›</button>
+      <img id="lbImg" alt="" />
+      <div class="lb-caption" id="lbCaption" aria-live="polite"></div>
+    </dialog>
+
+    <section class="section-wrap content-section">
+      <div class="two-col">
+        <div class="reveal">
+          <div class="section-label">Cel projektu</div>
+          <h2 class="section-h2" data-i18n="quilldex.goal.h2" data-i18n-html>Cytaty, które<br><span class="grad">naprawdę są w książkach</span></h2>
+          <p class="body-text" data-i18n="quilldex.goal.p1">Zwykła wyszukiwarka znajdzie cytat dopiero wtedy, gdy pamiętasz jego słowa, a czatbot potrafi go wymyślić. Quilldex szuka po znaczeniu i pokazuje wyłącznie fragmenty skopiowane z książek, zawsze z autorem, tytułem i linkiem do całego tekstu.</p>
+          <p class="body-text" data-i18n="quilldex.goal.p2">Biblioteka to 5965 utworów 293 autorów z serwisu Wolne Lektury. Model uczył się na notatkach jego redaktorów: motywach, przypisach i streszczeniach. Potem skompresowałem go tak, że razem z indeksem całej biblioteki zajmuje 69 MB i mieści się w przeglądarce.</p>
+        </div>
+        <div class="feature-list reveal delay-1">
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🔎</div>
+            <div>
+              <div class="feat-title" data-i18n="quilldex.feat.1.title">Wyszukiwanie po sensie</div>
+              <div class="feat-desc" data-i18n="quilldex.feat.1.desc">Opis i cytat nie muszą mieć ani jednego wspólnego słowa</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">✅</div>
+            <div>
+              <div class="feat-title" data-i18n="quilldex.feat.2.title">Sprawdzanie cytatu</div>
+              <div class="feat-desc" data-i18n="quilldex.feat.2.desc">Porównuje cytat z tekstem książki i zaznacza każde zmienione słowo</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">📝</div>
+            <div>
+              <div class="feat-title" data-i18n="quilldex.feat.3.title">Cytaty do pracy</div>
+              <div class="feat-desc" data-i18n="quilldex.feat.3.desc">Rozpoznaje motywy w akapicie i dobiera cytaty, każdy z innego utworu</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🖼️</div>
+            <div>
+              <div class="feat-title" data-i18n="quilldex.feat.4.title">Obrazki z cytatami</div>
+              <div class="feat-desc" data-i18n="quilldex.feat.4.desc">Gotowa grafika z portretem autora, w trzech kształtach i trzech kolorach</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">📚</div>
+            <div>
+              <div class="feat-title" data-i18n="quilldex.feat.5.title">Motywy, okładki i filtry</div>
+              <div class="feat-desc" data-i18n="quilldex.feat.5.desc">Lektury szkolne, autor, utwór, epoka i jeden z 650 motywów</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🔒</div>
+            <div>
+              <div class="feat-title" data-i18n="quilldex.feat.6.title">Prywatność</div>
+              <div class="feat-desc" data-i18n="quilldex.feat.6.desc">Model działa na urządzeniu, więc wpisany tekst nigdzie nie jest wysyłany</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-section">
+      <div class="section-wrap">
+        <div class="section-label reveal">Technologie</div>
+        <h2 class="section-h2 reveal delay-1">Stack technologiczny</h2>
+
+        <div class="tech-grid">
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🐍</div>
+            <div class="tech-card-name">Python 3.13</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.1.desc">Czytanie książek w XML, dzielenie ich na fragmenty, nauka modelu i budowa indeksu.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🔥</div>
+            <div class="tech-card-name">PyTorch</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.2.desc">Dotrenowanie modelu na karcie graficznej laptopa z 4 GB pamięci.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🤗</div>
+            <div class="tech-card-name">Transformers</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.3.desc">Model startowy to polski koder tekstu mmlw-retrieval-e5-small ze słownikiem skróconym z 250 do 36 tysięcy tokenów.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">📦</div>
+            <div class="tech-card-name">ONNX Runtime Web</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.4.desc">Model zapisany w 8-bitowych liczbach ma 37 MB i działa w osobnym wątku przeglądarki.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🗜️</div>
+            <div class="tech-card-name">Product quantization</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.5.desc">Własna kompresja wektorów w PyTorch i TypeScript. Indeks ma 27 MB zamiast 379 MB.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">⚛️</div>
+            <div class="tech-card-name">React + TypeScript</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.6.desc">Interfejs po polsku i angielsku, jasny i ciemny. Pytanie jest w adresie strony, więc można je wysłać jako link.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🎨</div>
+            <div class="tech-card-name">Canvas + SVG</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.7.desc">Obrazki z cytatami powstają w przeglądarce, a okładki, motywy i półka są narysowane w kodzie.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🧪</div>
+            <div class="tech-card-name">pytest + Vitest</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.8.desc">GitHub Actions uruchamia testy obu części po każdej zmianie w kodzie.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🚀</div>
+            <div class="tech-card-name">Vercel</div>
+            <div class="tech-card-desc" data-i18n="quilldex.tech.9.desc">Publikuje stronę po każdej zmianie. To same pliki statyczne, bez serwera i bazy danych.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Architektura</div>
+      <h2 class="section-h2 reveal delay-1">Jak to działa</h2>
+
+      <div class="arch-grid">
+
+        <div class="arch-card reveal">
+          <div class="arch-num">01</div>
+          <div class="arch-title" data-i18n="quilldex.arch.1.title">Z książek na fragmenty</div>
+          <p class="arch-desc" data-i18n="quilldex.arch.1.desc">Program czyta pliki XML i dzieli każdą książkę na fragmenty do około 420 znaków. Pilnuje granic zdań, wersów, wypowiedzi i rozdziałów.</p>
+          <div class="code-block">
+<pre tabindex="0">if (b - start &gt; LONGEST
+        or end - start &gt;= ENOUGH):
+    ranges.append((start, end))
+    start = a</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">02</div>
+          <div class="arch-title" data-i18n="quilldex.arch.2.title">Nauka na notatkach redaktorów</div>
+          <p class="arch-desc" data-i18n="quilldex.arch.2.desc">Model dostaje motyw, streszczenie, przypis, zdanie albo tytuł rozdziału i ma wskazać właściwy fragment. Każda porcja do nauki to 256 takich pytań.</p>
+          <div class="code-block">
+<pre tabindex="0">PLAN = {"theme": 92, "sentence": 72,
+        "note": 24, "summary": 52,
+        "heading": 16}</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">03</div>
+          <div class="arch-title" data-i18n="quilldex.arch.3.title">Duże porcje, mała karta</div>
+          <p class="arch-desc" data-i18n="quilldex.arch.3.desc">Gradienty są zapamiętywane i liczone ponownie małymi częściami. Dzięki temu nauka mieści się w 4 GB pamięci karty w laptopie.</p>
+          <div class="code-block">
+<pre tabindex="0">for part in packed(rows, self.budget):
+    ...
+    self.scaler.scale(
+        (output * vectors.grad[part])
+        .sum()).backward()</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal">
+          <div class="arch-num">04</div>
+          <div class="arch-title" data-i18n="quilldex.arch.4.title">Indeks 14 razy mniejszy</div>
+          <p class="arch-desc" data-i18n="quilldex.arch.4.desc">Wektor fragmentu to średnia jego książki i różnica od niej. Różnica jest obracana i zapisywana w 48 bajtach, więc indeks całej biblioteki ma 27 MB.</p>
+          <div class="code-block">
+<pre tabindex="0">rest = (block @ rough.rotation
+        - close[owner])
+codes = rough.assign(
+    rough.split(rest))</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">05</div>
+          <div class="arch-title" data-i18n="quilldex.arch.5.title">Szukanie w przeglądarce</div>
+          <p class="arch-desc" data-i18n="quilldex.arch.5.desc">Model zamienia opis na 384 liczby, a strona porównuje je ze wszystkimi fragmentami. Potem dociąga tylko teksty, które pokaże, i dokładniejsze wektory najlepszych kandydatów.</p>
+          <div class="code-block">
+<pre tabindex="0">const row = part * count;
+for (let number = 0; number &lt; count; number++)
+  total[number] += table[codes[row + number]];</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">06</div>
+          <div class="arch-title" data-i18n="quilldex.arch.6.title">Cytat słowo po słowie</div>
+          <p class="arch-desc" data-i18n="quilldex.arch.6.desc">Cytat jest dopasowywany do tekstu książki i widać, co zmieniono, dodano lub pominięto. Gdy te same słowa są w kilku książkach, źródłem zostaje najstarsza.</p>
+          <div class="code-block">
+<pre tabindex="0">const least = Math.min(swap, lost, extra);
+cost[i * width + j] = least;</pre>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal" data-i18n="quilldex.notes.label">Uwagi techniczne</div>
+      <h2 class="section-h2 reveal delay-1" data-i18n="quilldex.notes.title">Co warto wiedzieć</h2>
+      <div class="controls-grid reveal delay-2">
+        <div class="ctrl"><kbd>69 MB</kbd><span data-i18n="quilldex.note.1">Tyle pobiera pierwsze wyszukiwanie. Potem model i indeks zostają w przeglądarce</span></div>
+        <div class="ctrl"><kbd>&lt; 1 s</kbd><span data-i18n="quilldex.note.2">Na laptopie kolejne wyszukiwania trwają poniżej sekundy</span></div>
+        <div class="ctrl"><kbd>EN</kbd><span data-i18n="quilldex.note.3">Myśl można opisać także po angielsku, a cytaty zostają po polsku</span></div>
+        <div class="ctrl"><kbd>static</kbd><span data-i18n="quilldex.note.4">Strona to same pliki statyczne, więc nie zasypia i nie potrzebuje płatnego serwera</span></div>
+        <div class="ctrl"><kbd>Tab</kbd><span data-i18n="quilldex.note.5">Całą stronę można obsłużyć samą klawiaturą</span></div>
+        <div class="ctrl"><kbd>XML</kbd><span data-i18n="quilldex.note.6">Teksty: Wolne Lektury, domena publiczna i wolne licencje. Projekt niezależny</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Instalacja</div>
+      <h2 class="section-h2 reveal delay-1">Jak uruchomić</h2>
+      <div class="build-steps reveal delay-2">
+        <div class="build-req">
+          <div class="req-title">Wymagania</div>
+          <div class="req-pills">
+            <span class="req-pill" data-i18n="quilldex.req.1">Node.js 22.12+</span>
+            <span class="req-pill" data-i18n="quilldex.req.2">Bez kluczy API i kont</span>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="quilldex.step.1.title">Sklonuj repozytorium, model i indeks są w środku</div>
+              <div class="code-block">
+<pre tabindex="0">git clone https://github.com/Andrii418/literary-semantic-search
+cd literary-semantic-search/web</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="quilldex.step.2.title">Zainstaluj biblioteki</div>
+              <div class="code-block">
+<pre tabindex="0">npm ci</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="quilldex.step.3.title">Uruchom stronę</div>
+              <div class="code-block">
+<pre tabindex="0">npm run dev</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="quilldex.step.4.title">Otwórz ją w przeglądarce</div>
+              <div class="code-block">
+<pre tabindex="0">http://localhost:5173</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Autor</div>
+      <h2 class="section-h2 reveal delay-1">Projekt indywidualny</h2>
+      <div class="team-grid reveal delay-2">
+        <div class="team-card me">
+          <div class="team-avatar">AT</div>
+          <div class="team-name">Andrii Torianyk</div>
+          <div class="team-role" data-i18n="quilldex.team.role">Dane · Model · Frontend · Grafika · Wdrożenie</div>
+          <a href="https://github.com/Andrii418" class="team-gh">github.com/Andrii418</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-wrap proj-nav-row">
+      <a href="../index.html" class="proj-nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wszystkie projekty
+      </a>
+      <a href="../vaultify/index.html" class="case-next">
+        <span class="case-next-label" data-i18n="proj.next">Następny projekt</span>
+        <span class="case-next-name">Vaultify</span>
+        <span class="case-next-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo" aria-hidden="true">AT</span>
+      <span class="footer-copy">© 2026 Andrii Torianyk</span>
+      <div class="footer-socials">
+        <a href="https://github.com/Andrii418" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+        <a href="https://linkedin.com/in/andrii-torianyk-858233412" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../i18n.js"></script>
+  <script src="../../main.js"></script>
+  <script src="../case-gallery.js"></script>
+</body>
+</html>
