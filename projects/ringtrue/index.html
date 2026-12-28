@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ringtrue — Andrii Torianyk</title>
+  <meta name="description" content="Ringtrue — ostrzega przed oszustem jeszcze w trakcie rozmowy telefonicznej. Python, PyTorch, ONNX Runtime, FastAPI, PostgreSQL, React i TypeScript." />
+  <meta property="og:title" content="Ringtrue — Portfolio Project" />
+  <meta property="og:description" content="Rozpoznawanie mowy i polski model językowy w przeglądarce wyłapują sztuczki oszustów telefonicznych." />
+  <meta name="theme-color" content="#f8f6f1" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../case.css" />
+</head>
+<body class="case-page">
+
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Przejdź do treści</a>
+  <nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../../index.html">
+      <span class="nav-mark" aria-hidden="true">AT</span><span>Andrii Torianyk</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../../index.html" class="nav-link">Home</a></li>
+      <li><a href="../index.html" class="nav-link active">Projekty</a></li>
+      <li><a href="../../contact/index.html" class="nav-link">Kontakt</a></li>
+    </ul>
+    <a href="../../assets/CV.pdf" class="nav-cta" download>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Pobierz CV
+    </a>
+    <button type="button" class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="drawer" inert>
+    <a href="../../index.html" class="mob-link">Home</a>
+    <a href="../index.html" class="mob-link">Projekty</a>
+    <a href="../../contact/index.html" class="mob-link">Kontakt</a>
+    <a href="../../assets/CV.pdf" class="mob-link" download>Pobierz CV</a>
+  </div>
+</nav>
+
+  <main id="main-content" tabindex="-1">
+
+    <div class="back-wrap">
+      <a href="../index.html" class="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wróć do projektów
+      </a>
+    </div>
+
+    <section class="proj-hero" aria-labelledby="case-title">
+      <div class="proj-hero-inner">
+        <div class="proj-meta">
+          <span class="proj-category" data-i18n="ringtrue.category">Machine learning · Rozpoznawanie mowy</span>
+          <div class="proj-badges">
+            <span class="badge-year">2026</span>
+            <span class="badge-uni osk-badge-live"><span class="live-dot"></span>Live</span>
+          </div>
+        </div>
+
+        <div class="case-title-frame">
+          <h1 class="proj-title" id="case-title">Ring<span>true</span></h1>
+        </div>
+
+        <p class="proj-tagline" data-i18n="ringtrue.tagline">Słucha rozmowy telefonicznej i jeszcze w jej trakcie ostrzega, że rozmówca może być oszustem. Telefon z włączonym głośnikiem leży obok laptopa, a strona zamienia mowę na tekst, wyłapuje sztuczki i mówi, kiedy się rozłączyć. Dźwięk i tekst nie opuszczają przeglądarki.</p>
+
+        <div class="proj-actions">
+          <a href="https://ringtrue-weld.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span data-i18n="proj.live">Zobacz na żywo</span>
+          </a>
+          <a href="https://github.com/Andrii418/realtime-scam-call-detection" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#gallery" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Screenshots
+          </a>
+        </div>
+
+        <div class="proj-stats">
+          <div class="ps">
+            <div class="ps-n">Python</div>
+            <div class="ps-l" data-i18n="ringtrue.stats.1.label">Dane i trening</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">PyTorch</div>
+            <div class="ps-l" data-i18n="ringtrue.stats.2.label">Model językowy</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">FastAPI</div>
+            <div class="ps-l" data-i18n="ringtrue.stats.3.label">Backend</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">React</div>
+            <div class="ps-l" data-i18n="ringtrue.stats.4.label">Frontend</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-wrap">
+        <div class="section-label reveal">Screenshoty</div>
+        <h2 class="section-h2 reveal delay-1" data-i18n="ringtrue.gallery">Aplikacja w akcji</h2>
+      </div>
+
+      <div class="gallery-grid reveal delay-2">
+        <button type="button" class="gallery-item gallery-main" data-gallery-index="0" data-caption-key="ringtrue.overlay.1" aria-labelledby="case-caption-1" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen1.png" alt="Ringtrue — strona startowa z przykładowymi rozmowami i górskim horyzontem" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-1" data-i18n="ringtrue.overlay.1">Strona startowa z przykładowymi rozmowami</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="1" data-caption-key="ringtrue.overlay.2" aria-labelledby="case-caption-2" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen2.png" alt="Ringtrue — zwykła rozmowa z bankiem, stan Spokojnie na zielonym tle" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-2" data-i18n="ringtrue.overlay.2">Zwykła rozmowa z bankiem: spokojnie</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="2" data-caption-key="ringtrue.overlay.3" aria-labelledby="case-caption-3" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen3.png" alt="Ringtrue — stan Uważaj na żółtym tle z zaznaczonymi zdaniami rozmówcy" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-3" data-i18n="ringtrue.overlay.3">Pierwsze sztuczki: uważaj</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="3" data-caption-key="ringtrue.overlay.4" aria-labelledby="case-caption-4" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen4.png" alt="Ringtrue — alarm Rozłącz się na czerwonym tle, szczyty podpisane nazwami sztuczek" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-4" data-i18n="ringtrue.overlay.4">Alarm w trakcie rozmowy: rozłącz się</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="4" data-caption-key="ringtrue.overlay.5" aria-labelledby="case-caption-5" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen5.png" alt="Ringtrue — podsumowanie Brzmi fałszywie i cztery kroki po rozmowie" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-5" data-i18n="ringtrue.overlay.5">Po rozmowie: co zrobić teraz</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="5" data-caption-key="ringtrue.overlay.6" aria-labelledby="case-caption-6" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen6.png" alt="Ringtrue — lista sztuczek ze zdaniami, w których padły" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-6" data-i18n="ringtrue.overlay.6">Sztuczki z rozmowy i zdania, w których padły</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="6" data-caption-key="ringtrue.overlay.7" aria-labelledby="case-caption-7" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen7.png" alt="Ringtrue — formularz anonimowego zgłoszenia rozmowy" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-7" data-i18n="ringtrue.overlay.7">Anonimowe zgłoszenie rozmowy</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="7" data-caption-key="ringtrue.overlay.8" aria-labelledby="case-caption-8" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/ringtrue/screen8.png" alt="Ringtrue — wersja na telefon: strona startowa, ostrzeżenie i alarm" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-8" data-i18n="ringtrue.overlay.8">Wersja na telefon</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Podgląd screenshotu" data-gallery-label="proj.viewer">
+      <button type="button" class="lb-close" aria-label="Zamknij podgląd" data-gallery-label="proj.viewer.close" autofocus>×</button>
+      <button type="button" class="lb-prev" aria-label="Poprzedni screenshot" data-gallery-label="proj.viewer.prev">‹</button>
+      <button type="button" class="lb-next" aria-label="Następny screenshot" data-gallery-label="proj.viewer.next">›</button>
+      <img id="lbImg" alt="" />
+      <div class="lb-caption" id="lbCaption" aria-live="polite"></div>
+    </dialog>
+
+    <section class="section-wrap content-section">
+      <div class="two-col">
+        <div class="reveal">
+          <div class="section-label">Cel projektu</div>
+          <h2 class="section-h2" data-i18n="ringtrue.goal.h2" data-i18n-html>Druga para uszu<br><span class="grad">przy telefonie</span></span></h2>
+          <p class="body-text" data-i18n="ringtrue.goal.p1">Oszust udaje bank, policję albo wnuczka, straszy i pogania, żeby nie było czasu pomyśleć. Ringtrue słucha razem z tobą i pokazuje jeden z trzech stanów: Spokojnie, Uważaj albo Rozłącz się. Napis jest tak duży, że widać go z drugiego końca pokoju.</p>
+          <p class="body-text" data-i18n="ringtrue.goal.p2">Głos rysuje na ekranie górski horyzont, a kolor nieba to stan rozmowy. Zdania, które zdradziły rozmówcę, są podpisane jak szczyty na panoramie. Po rozmowie zostaje podsumowanie: jakich sztuczek użył rozmówca, w których zdaniach i co zrobić teraz.</p>
+        </div>
+        <div class="feature-list reveal delay-1">
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🎧</div>
+            <div>
+              <div class="feat-title" data-i18n="ringtrue.feat.1.title">Słuchanie na żywo</div>
+              <div class="feat-desc" data-i18n="ringtrue.feat.1.desc">Wystarczy włączyć głośnik i położyć telefon obok laptopa, tabletu albo drugiego telefonu</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🧩</div>
+            <div>
+              <div class="feat-title" data-i18n="ringtrue.feat.2.title">Osiem sztuczek</div>
+              <div class="feat-desc" data-i18n="ringtrue.feat.2.desc">Od podawania się za bank i straszenia po prośby o kod, przelew lub instalację programu</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🚦</div>
+            <div>
+              <div class="feat-title" data-i18n="ringtrue.feat.3.title">Trzy stany</div>
+              <div class="feat-desc" data-i18n="ringtrue.feat.3.desc">Krótki napis i kolor całego ekranu: zielony, żółty albo czerwony</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">📋</div>
+            <div>
+              <div class="feat-title" data-i18n="ringtrue.feat.4.title">Podsumowanie</div>
+              <div class="feat-desc" data-i18n="ringtrue.feat.4.desc">Zdania, w których padły sztuczki, i cztery kroki do zrobienia po rozmowie</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">📣</div>
+            <div>
+              <div class="feat-title" data-i18n="ringtrue.feat.5.title">Anonimowe zgłoszenia</div>
+              <div class="feat-desc" data-i18n="ringtrue.feat.5.desc">Ze zgłoszeń powstaje na stronie startowej panorama tego, za kogo podają się oszuści</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🔒</div>
+            <div>
+              <div class="feat-title" data-i18n="ringtrue.feat.6.title">Prywatność</div>
+              <div class="feat-desc" data-i18n="ringtrue.feat.6.desc">Oba modele działają na urządzeniu, więc rozmowa nie jest nagrywana ani wysyłana</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-section">
+      <div class="section-wrap">
+        <div class="section-label reveal">Technologie</div>
+        <h2 class="section-h2 reveal delay-1">Stack technologiczny</h2>
+
+        <div class="tech-grid">
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🐍</div>
+            <div class="tech-card-name">Python 3.13</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.1.desc">Przygotowanie danych, nauka modelu, eksport i narzędzie, które sprawdza nagranie w terminalu.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🔥</div>
+            <div class="tech-card-name">PyTorch</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.2.desc">Dotrenowanie polskiego modelu mmlw-retrieval-e5-small ze słownikiem skróconym z 250 do 18 tysięcy tokenów.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🎙️</div>
+            <div class="tech-card-name">Vosk + WebAssembly</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.3.desc">Zamienia polską mowę na tekst na bieżąco, w osobnym wątku przeglądarki.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">📦</div>
+            <div class="tech-card-name">ONNX Runtime</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.4.desc">Wytrenowany model ma 30 MB. Ten sam plik działa w przeglądarce i w Pythonie.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">⚡</div>
+            <div class="tech-card-name">FastAPI</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.5.desc">Przyjmuje i liczy zgłoszenia. Odrzuca każdą treść spoza ustalonej listy i zbyt częste wysyłanie.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🐘</div>
+            <div class="tech-card-name">PostgreSQL</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.6.desc">Przechowuje tylko dzień, nazwy sztuczek i to, za kogo podawał się rozmówca.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">⚛️</div>
+            <div class="tech-card-name">React + TypeScript</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.7.desc">Interfejs, w którym horyzont i kolor nieba zmieniają się razem z rozmową.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🧪</div>
+            <div class="tech-card-name">pytest + Vitest</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.8.desc">GitHub Actions uruchamia testy obu części po każdej zmianie w kodzie, także z prawdziwą bazą danych.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🚀</div>
+            <div class="tech-card-name">Vercel + Render</div>
+            <div class="tech-card-desc" data-i18n="ringtrue.tech.9.desc">Strona działa na Vercel, a serwer zgłoszeń na Render z bazą w Neon.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Architektura</div>
+      <h2 class="section-h2 reveal delay-1">Jak to działa</h2>
+
+      <div class="arch-grid">
+
+        <div class="arch-card reveal">
+          <div class="arch-num">01</div>
+          <div class="arch-title" data-i18n="ringtrue.arch.1.title">Rozmowy napisane do nauki</div>
+          <p class="arch-desc" data-i18n="ringtrue.arch.1.desc">Model uczy się z dwóch tysięcy zdań i 209 całych rozmów, oszustw i zwykłych. Każda linia ma wypisane sztuczki, które w niej padają, albo kreskę, gdy nie ma żadnej.</p>
+          <div class="code-block">
+<pre tabindex="0">impersonation | Oma, babciu, to ja, słabo
+    mnie słychać, dzwonię z Hamburga.
+- | Kubuś? A co ty robisz w Hamburgu?
+...
+isolation | Tylko do mamy nie dzwoń,
+    ona ma słabe serce, sam jej powiem.</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">02</div>
+          <div class="arch-title" data-i18n="ringtrue.arch.2.title">Głos przez telefon</div>
+          <p class="arch-desc" data-i18n="ringtrue.arch.2.desc">Syntetyczne głosy czytają teksty, efekt linii telefonicznej zniekształca dźwięk, a Vosk zapisuje go z powrotem jako tekst. Dzięki temu model zna pomyłki, które rozpoznawanie mowy popełnia naprawdę.</p>
+          <div class="code-block">
+<pre tabindex="0">heard = sosfilt(
+    butter(4, (300, 3400), "bandpass",
+           fs=RATE, output="sos"), sound)
+...
+heard = heard + echo * room</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">03</div>
+          <div class="arch-title" data-i18n="ringtrue.arch.3.title">Pięć sieci w jednej</div>
+          <p class="arch-desc" data-i18n="ringtrue.arch.3.desc">Model uczy się pięć razy. Za każdym razem inna część rozmów służy tylko do sprawdzenia, a na końcu wagi wszystkich sieci są uśredniane w jedną.</p>
+          <div class="code-block">
+<pre tabindex="0">for run, left_out in enumerate(
+        turns_of(lessons, chosen.runs)):
+    ...
+torch.stack([state[name]
+             for state in states]).mean(0)</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal">
+          <div class="arch-num">04</div>
+          <div class="arch-title" data-i18n="ringtrue.arch.4.title">Z mikrofonu do zdań</div>
+          <p class="arch-desc" data-i18n="ringtrue.arch.4.desc">AudioWorklet oddaje dźwięk małymi porcjami, a Vosk składa z niego zdania. Model językowy czyta każde zdanie osobno i jeszcze raz razem z końcem poprzedniego.</p>
+          <div class="code-block">
+<pre tabindex="0">if (this.filled === this.buffer.length) {
+  this.port.postMessage(this.buffer);
+  this.buffer = new Float32Array(4096);
+  this.filled = 0;
+}</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">05</div>
+          <div class="arch-title" data-i18n="ringtrue.arch.5.title">Ocena całej rozmowy</div>
+          <p class="arch-desc" data-i18n="ringtrue.arch.5.desc">Jedna sztuczka niewiele znaczy, bo prawdziwy bank też się przedstawia. Liczą się wszystkie z ostatnich dwunastu zdań, a alarm wymaga co najmniej dwóch naraz i zostaje do końca rozmowy.</p>
+          <div class="code-block">
+<pre tabindex="0">score = sum(
+    WEIGHTS[trick] * chance**2
+    for trick, chance in chances.items())
+if score &gt;= HANG_UP_FROM:
+    return HANG_UP</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">06</div>
+          <div class="arch-title" data-i18n="ringtrue.arch.6.title">Zgłoszenie bez danych osobowych</div>
+          <p class="arch-desc" data-i18n="ringtrue.arch.6.desc">Zgłoszenie zawiera tylko nazwy sztuczek i to, za kogo podawał się rozmówca. Każde dodatkowe pole serwer odrzuca, a polityka bezpieczeństwa pozwala stronie łączyć się tylko z własnym adresem.</p>
+          <div class="code-block">
+<pre tabindex="0">class Report(BaseModel):
+    model_config = ConfigDict(
+        extra="forbid", frozen=True)
+
+    caller: Caller
+    tricks: Annotated[frozenset[Trick],
+                      Field(min_length=1)]</pre>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal" data-i18n="ringtrue.notes.label">Uwagi techniczne</div>
+      <h2 class="section-h2 reveal delay-1" data-i18n="ringtrue.notes.title">Co warto wiedzieć</h2>
+      <div class="controls-grid reveal delay-2">
+        <div class="ctrl"><kbd>81 MB</kbd><span data-i18n="ringtrue.note.1">Tyle pobiera pierwsza rozmowa. Potem modele zostają w przeglądarce</span></div>
+        <div class="ctrl"><kbd>4</kbd><span data-i18n="ringtrue.note.2">Cztery przykładowe rozmowy pokazują działanie strony, gdy nikt nie dzwoni</span></div>
+        <div class="ctrl"><kbd>PL</kbd><span data-i18n="ringtrue.note.3">Ringtrue słucha rozmów po polsku</span></div>
+        <div class="ctrl"><kbd>mp3</kbd><span data-i18n="ringtrue.note.4">Nagranie albo zapis rozmowy można też sprawdzić w terminalu, jedną komendą</span></div>
+        <div class="ctrl"><kbd>Mic</kbd><span data-i18n="ringtrue.note.5">Mikrofon włącza się dopiero po kliknięciu i wyłącza razem z końcem rozmowy</span></div>
+        <div class="ctrl"><kbd>rules</kbd><span data-i18n="ringtrue.note.6">Zasady oceny są krótkie, jawne i takie same na stronie i w terminalu</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Instalacja</div>
+      <h2 class="section-h2 reveal delay-1">Jak uruchomić</h2>
+      <div class="build-steps reveal delay-2">
+        <div class="build-req">
+          <div class="req-title">Wymagania</div>
+          <div class="req-pills">
+            <span class="req-pill" data-i18n="ringtrue.req.1">Node.js 22.12+</span>
+            <span class="req-pill" data-i18n="ringtrue.req.2">Bez kluczy API i kont</span>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="ringtrue.step.1.title">Sklonuj repozytorium, modele są w środku</div>
+              <div class="code-block">
+<pre tabindex="0">git clone https://github.com/Andrii418/realtime-scam-call-detection
+cd realtime-scam-call-detection/web</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="ringtrue.step.2.title">Zainstaluj biblioteki</div>
+              <div class="code-block">
+<pre tabindex="0">npm ci</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="ringtrue.step.3.title">Uruchom stronę</div>
+              <div class="code-block">
+<pre tabindex="0">npm run dev</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="ringtrue.step.4.title">Otwórz ją w przeglądarce</div>
+              <div class="code-block">
+<pre tabindex="0">http://localhost:5180</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Autor</div>
+      <h2 class="section-h2 reveal delay-1">Projekt indywidualny</h2>
+      <div class="team-grid reveal delay-2">
+        <div class="team-card me">
+          <div class="team-avatar">AT</div>
+          <div class="team-name">Andrii Torianyk</div>
+          <div class="team-role" data-i18n="ringtrue.team.role">Dane · Model · Backend · Frontend · Wdrożenie</div>
+          <a href="https://github.com/Andrii418" class="team-gh">github.com/Andrii418</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-wrap proj-nav-row">
+      <a href="../index.html" class="proj-nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wszystkie projekty
+      </a>
+      <a href="../vaultify/index.html" class="case-next">
+        <span class="case-next-label" data-i18n="proj.next">Następny projekt</span>
+        <span class="case-next-name">Vaultify</span>
+        <span class="case-next-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo" aria-hidden="true">AT</span>
+      <span class="footer-copy">© 2026 Andrii Torianyk</span>
+      <div class="footer-socials">
+        <a href="https://github.com/Andrii418" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+        <a href="https://linkedin.com/in/andrii-torianyk-858233412" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../i18n.js"></script>
+  <script src="../../main.js"></script>
+  <script src="../case-gallery.js"></script>
+</body>
+</html>
