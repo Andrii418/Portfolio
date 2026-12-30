@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Requisight — Andrii Torianyk</title>
+  <meta name="description" content="Requisight — pokazuje linie kodu, które spełniają wymagania z oferty pracy. Python, PyTorch, ONNX Runtime, FastAPI, PostgreSQL z pgvector i agent na modelu językowym." />
+  <meta property="og:title" content="Requisight — Portfolio Project" />
+  <meta property="og:description" content="Oferta pracy po jednej stronie, a po drugiej linie kodu, które spełniają jej wymagania." />
+  <meta name="theme-color" content="#f8f6f1" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../case.css" />
+</head>
+<body class="case-page">
+
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Przejdź do treści</a>
+  <nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../../index.html">
+      <span class="nav-mark" aria-hidden="true">AT</span><span>Andrii Torianyk</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../../index.html" class="nav-link">Home</a></li>
+      <li><a href="../index.html" class="nav-link active">Projekty</a></li>
+      <li><a href="../../contact/index.html" class="nav-link">Kontakt</a></li>
+    </ul>
+    <a href="../../assets/CV.pdf" class="nav-cta" download>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Pobierz CV
+    </a>
+    <button type="button" class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="drawer" inert>
+    <a href="../../index.html" class="mob-link">Home</a>
+    <a href="../index.html" class="mob-link">Projekty</a>
+    <a href="../../contact/index.html" class="mob-link">Kontakt</a>
+    <a href="../../assets/CV.pdf" class="mob-link" download>Pobierz CV</a>
+  </div>
+</nav>
+
+  <main id="main-content" tabindex="-1">
+
+    <div class="back-wrap">
+      <a href="../index.html" class="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wróć do projektów
+      </a>
+    </div>
+
+    <section class="proj-hero" aria-labelledby="case-title">
+      <div class="proj-hero-inner">
+        <div class="proj-meta">
+          <span class="proj-category" data-i18n="requisight.category">Machine learning · Agent AI</span>
+          <div class="proj-badges">
+            <span class="badge-year">2026</span>
+            <span class="badge-uni osk-badge-live"><span class="live-dot"></span>Live</span>
+          </div>
+        </div>
+
+        <div class="case-title-frame">
+          <h1 class="proj-title" id="case-title">Requi<span>sight</span></h1>
+        </div>
+
+        <p class="proj-tagline" data-i18n="requisight.tagline">Czyta ofertę pracy po polsku albo po angielsku i pokazuje w publicznych repozytoriach linie kodu, które spełniają kolejne wymagania. Wystarczy wkleić ogłoszenie i podać login z GitHuba. Gdy czegoś nie ma, strona mówi to wprost i podpowiada, co dobudować.</p>
+
+        <div class="proj-actions">
+          <a href="https://requisight.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span data-i18n="proj.live">Zobacz na żywo</span>
+          </a>
+          <a href="https://github.com/Andrii418/agentic-rag-job-matching" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#gallery" class="btn btn-glass">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Screenshots
+          </a>
+        </div>
+
+        <div class="proj-stats">
+          <div class="ps">
+            <div class="ps-n">Python</div>
+            <div class="ps-l" data-i18n="requisight.stats.1.label">Agent i wyszukiwanie</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">PyTorch</div>
+            <div class="ps-l" data-i18n="requisight.stats.2.label">Własny model</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">FastAPI</div>
+            <div class="ps-l" data-i18n="requisight.stats.3.label">Backend</div>
+          </div>
+          <div class="ps-sep"></div>
+          <div class="ps">
+            <div class="ps-n">pgvector</div>
+            <div class="ps-l" data-i18n="requisight.stats.4.label">Baza wektorów</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-wrap">
+        <div class="section-label reveal">Screenshoty</div>
+        <h2 class="section-h2 reveal delay-1" data-i18n="requisight.gallery">Aplikacja w akcji</h2>
+      </div>
+
+      <div class="gallery-grid reveal delay-2">
+        <button type="button" class="gallery-item gallery-main" data-gallery-index="0" data-caption-key="requisight.overlay.1" aria-labelledby="case-caption-1" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen1.png" alt="Requisight — oferta pracy po lewej i linia kodu po prawej" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-1" data-i18n="requisight.overlay.1">Oferta po lewej, kod po prawej</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="1" data-caption-key="requisight.overlay.2" aria-labelledby="case-caption-2" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen2.png" alt="Requisight — wymaganie o SQL połączone nitką z linią w pliku database.py" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-2" data-i18n="requisight.overlay.2">Wymaganie i linia, która je spełnia</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="2" data-caption-key="requisight.overlay.3" aria-labelledby="case-caption-3" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen3.png" alt="Requisight — zielone, żółte, szare i czerwone zaznaczenia w ofercie, Docker jest w kodzie, a Kubernetesa nie ma" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-3" data-i18n="requisight.overlay.3">Co jest, co częściowo, a czego brakuje</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="3" data-caption-key="requisight.overlay.4" aria-labelledby="case-caption-4" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen4.png" alt="Requisight — propozycje, co dobudować i w którym repozytorium" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-4" data-i18n="requisight.overlay.4">Co dobudować i w którym repozytorium</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="4" data-caption-key="requisight.overlay.5" aria-labelledby="case-caption-5" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen5.png" alt="Requisight — tekst do aplikacji ze zdaniami, które prowadzą do kodu" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-5" data-i18n="requisight.overlay.5">Tekst do aplikacji ze zdaniami, które prowadzą do kodu</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="5" data-caption-key="requisight.overlay.6" aria-labelledby="case-caption-6" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen6.png" alt="Requisight — pytania o kod, które mogą paść na rozmowie" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-6" data-i18n="requisight.overlay.6">Pytania, które mogą paść na rozmowie</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="6" data-caption-key="requisight.overlay.7" aria-labelledby="case-caption-7" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen7.png" alt="Requisight — formularz z treścią oferty i loginem z GitHuba" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-7" data-i18n="requisight.overlay.7">Własna oferta i login z GitHuba</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+        <button type="button" class="gallery-item" data-gallery-index="7" data-caption-key="requisight.overlay.8" aria-labelledby="case-caption-8" aria-haspopup="dialog">
+          <span class="gallery-media"><img src="../../assets/requisight/screen8.png" alt="Requisight — wersja na telefon: strona startowa, linia kodu i tekst do aplikacji" width="1600" height="900" decoding="async" loading="lazy" /></span>
+          <span class="gallery-overlay">
+            <span id="case-caption-8" data-i18n="requisight.overlay.8">Wersja na telefon</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Podgląd screenshotu" data-gallery-label="proj.viewer">
+      <button type="button" class="lb-close" aria-label="Zamknij podgląd" data-gallery-label="proj.viewer.close" autofocus>×</button>
+      <button type="button" class="lb-prev" aria-label="Poprzedni screenshot" data-gallery-label="proj.viewer.prev">‹</button>
+      <button type="button" class="lb-next" aria-label="Następny screenshot" data-gallery-label="proj.viewer.next">›</button>
+      <img id="lbImg" alt="" />
+      <div class="lb-caption" id="lbCaption" aria-live="polite"></div>
+    </dialog>
+
+    <section class="section-wrap content-section">
+      <div class="two-col">
+        <div class="reveal">
+          <div class="section-label">Cel projektu</div>
+          <h2 class="section-h2" data-i18n="requisight.goal.h2" data-i18n-html>Oferta pyta,<br><span class="grad">kod odpowiada</span></h2>
+          <p class="body-text" data-i18n="requisight.goal.p1">W ofercie stoi „praktyka w pisaniu zapytań SQL”, a na koncie na GitHubie leżą setki plików. Requisight czyta jedno i drugie, a potem przy każdym wymaganiu pokazuje plik i numer linii. Link otwiera na GitHubie dokładnie to miejsce.</p>
+          <p class="body-text" data-i18n="requisight.goal.p2">Oferta leży na ekranie jak wydrukowana kartka, obok stoi czarny ekran z kodem, a zdanie i linię łączy nitka. To, co jest w kodzie, ma kolor zielony, to, co jest częściowo, żółty, a braki czerwony. Ze znalezionych linii powstaje też tekst do aplikacji i pytania, które mogą paść na rozmowie.</p>
+        </div>
+        <div class="feature-list reveal delay-1">
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🧵</div>
+            <div>
+              <div class="feat-title" data-i18n="requisight.feat.1.title">Dowód w kodzie</div>
+              <div class="feat-desc" data-i18n="requisight.feat.1.desc">Plik, numer linii i link przy każdym wymaganiu, które kod spełnia</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">✅</div>
+            <div>
+              <div class="feat-title" data-i18n="requisight.feat.2.title">Cztery odpowiedzi</div>
+              <div class="feat-desc" data-i18n="requisight.feat.2.desc">Jest, częściowo, brak albo poza kodem, na przykład język angielski</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🧱</div>
+            <div>
+              <div class="feat-title" data-i18n="requisight.feat.3.title">Co dobudować</div>
+              <div class="feat-desc" data-i18n="requisight.feat.3.desc">Mała zmiana, która pokaże brakującą rzecz, i repozytorium, do którego pasuje</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">✍️</div>
+            <div>
+              <div class="feat-title" data-i18n="requisight.feat.4.title">Tekst do aplikacji</div>
+              <div class="feat-desc" data-i18n="requisight.feat.4.desc">Zaznaczone zdania prowadzą do linii kodu, które je potwierdzają</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">💬</div>
+            <div>
+              <div class="feat-title" data-i18n="requisight.feat.5.title">Pytania na rozmowie</div>
+              <div class="feat-desc" data-i18n="requisight.feat.5.desc">O to może zapytać ktoś, kto zajrzy do tego samego kodu</div>
+            </div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon" aria-hidden="true">🔒</div>
+            <div>
+              <div class="feat-title" data-i18n="requisight.feat.6.title">Bez logowania</div>
+              <div class="feat-desc" data-i18n="requisight.feat.6.desc">Wystarczy login z GitHuba, a pobrany kod znika z bazy najpóźniej po dobie</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-section">
+      <div class="section-wrap">
+        <div class="section-label reveal">Technologie</div>
+        <h2 class="section-h2 reveal delay-1">Stack technologiczny</h2>
+
+        <div class="tech-grid">
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🐍</div>
+            <div class="tech-card-name">Python 3.13</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.1.desc">Czyta oferty i repozytoria, szuka w kodzie, prowadzi agenta i uczy model.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🔥</div>
+            <div class="tech-card-name">PyTorch</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.2.desc">Dotrenowanie modelu granite-embedding-small-english-r2, który ma 47 milionów parametrów.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">📦</div>
+            <div class="tech-card-name">ONNX Runtime + NumPy</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.3.desc">Model zajmuje 48 MB, a tabela wektorów do czytania kodu 9 MB. Oba pliki działają na zwykłym procesorze.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🤖</div>
+            <div class="tech-card-name">Cloudflare Workers AI</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.4.desc">Model Gemma 4 czyta ofertę, a potem jako agent sam szuka w kodzie i otwiera pliki.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">⚡</div>
+            <div class="tech-card-name">FastAPI</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.5.desc">Wysyła wyniki na żywo, jedno wymaganie po drugim, i pilnuje dziennych limitów.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🐘</div>
+            <div class="tech-card-name">PostgreSQL + pgvector</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.6.desc">Przechowuje fragmenty kodu z wektorami, więc kolejne sprawdzenie tego samego konta trwa krócej.</div>
+          </div>
+          <div class="tech-card reveal">
+            <div class="tech-card-icon" aria-hidden="true">🎨</div>
+            <div class="tech-card-name">HTML + CSS + JavaScript</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.7.desc">Interfejs bez frameworka. Nitka między ofertą i kodem jest rysowana w SVG.</div>
+          </div>
+          <div class="tech-card reveal delay-1">
+            <div class="tech-card-icon" aria-hidden="true">🧪</div>
+            <div class="tech-card-name">pytest + GitHub Actions</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.8.desc">Testy uruchamiają się po każdej zmianie w kodzie, także z prawdziwą bazą danych.</div>
+          </div>
+          <div class="tech-card reveal delay-2">
+            <div class="tech-card-icon" aria-hidden="true">🚀</div>
+            <div class="tech-card-name">Vercel + Neon</div>
+            <div class="tech-card-desc" data-i18n="requisight.tech.9.desc">Strona i backend działają razem na Vercel, a baza danych w Neon.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Architektura</div>
+      <h2 class="section-h2 reveal delay-1">Jak to działa</h2>
+
+      <div class="arch-grid">
+
+        <div class="arch-card reveal">
+          <div class="arch-num">01</div>
+          <div class="arch-title" data-i18n="requisight.arch.1.title">Model uczony na otwartym kodzie</div>
+          <p class="arch-desc" data-i18n="requisight.arch.1.desc">Sieć dostaje ponad 100 tysięcy fragmentów kodu i wymagania zapisane tak jak w ofertach pracy. Linia, która zdradza technologię, na przykład import, jest czasem usuwana, żeby model nauczył się rozumieć resztę.</p>
+          <div class="code-block">
+<pre tabindex="0">if (key and len(lines) &gt;= 8
+        and self.dice.random() &lt; 0.3):
+    del lines[min(row["skills"][key][1],
+                  len(lines) - 1)]</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">02</div>
+          <div class="arch-title" data-i18n="requisight.arch.2.title">Duża sieć uczy małą tabelę</div>
+          <p class="arch-desc" data-i18n="requisight.arch.2.desc">Dotrenowana sieć uczy tabelę wektorów, po jednym na token. Tabela przegląda setki plików w kilka sekund na zwykłym procesorze, a sama sieć czyta tylko wymaganie, czyli jedno zdanie.</p>
+          <div class="code-block">
+<pre tabindex="0">given, right = (
+    F.log_softmax(made / TEMPERATURE, 1),
+    F.log_softmax(wanted / TEMPERATURE, 1),
+)
+return F.kl_div(given, right,
+                log_target=True,
+                reduction="batchmean")</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">03</div>
+          <div class="arch-title" data-i18n="requisight.arch.3.title">Szukanie po śladach i po znaczeniu</div>
+          <p class="arch-desc" data-i18n="requisight.arch.3.desc">Słownik opisuje 135 technologii i praktyk: jak nazywają je oferty i jaki ślad zostawiają w kodzie. Kafka to wysyłanie albo odbieranie wiadomości, sam komentarz nie wystarczy. Resztę znajduje model, po znaczeniu.</p>
+          <div class="code-block">
+<pre tabindex="0">[queues]
+english = "Message queues"
+packages = ["kafka-python",
+            "confluent-kafka", ...]
+code = ['\bbootstrap[._]servers\b',
+        '\bproducer\.(?:send|produce)\(',
+        ...]</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal">
+          <div class="arch-num">04</div>
+          <div class="arch-title" data-i18n="requisight.arch.4.title">Agent, który szuka dalej</div>
+          <p class="arch-desc" data-i18n="requisight.arch.4.desc">Wymaganie, którego nie rozstrzyga słownik, trafia do agenta. Może on szukać innymi słowami, sprawdzić nazwę we wszystkich plikach albo otworzyć plik. Na końcu odpowiada: jest, częściowo albo brak, i podaje linie, które to potwierdzają.</p>
+          <div class="code-block">
+<pre tabindex="0">match asked:
+    case Search(query=query):
+        ...
+    case Find(text=text):
+        ...
+    case Open(file=file, line=line):
+        ...
+        return self.open(file, line)</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-num">05</div>
+          <div class="arch-title" data-i18n="requisight.arch.5.title">Program sprawdza agenta</div>
+          <p class="arch-desc" data-i18n="requisight.arch.5.desc">Program nie wierzy agentowi na słowo. Podany plik musi istnieć, a zacytowany kod naprawdę w nim być. Komentarz nie jest dowodem, a odpowiedź bez potwierdzonej linii wraca do agenta.</p>
+          <div class="code-block">
+<pre tabindex="0">if COMMENT.match(source.lines[line]):
+    raise Unconfirmed(
+        f"Line {line + 1} of {claim.file} "
+        "is a comment, and comments "
+        "prove nothing.")</pre>
+          </div>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-num">06</div>
+          <div class="arch-title" data-i18n="requisight.arch.6.title">Wyniki na żywo</div>
+          <p class="arch-desc" data-i18n="requisight.arch.6.desc">Serwer wysyła każde zdarzenie jako osobną linię JSON: czego agent szuka, który plik otwiera i co znalazł. Zaznaczenia w ofercie pojawiają się jedno po drugim.</p>
+          <div class="code-block">
+<pre tabindex="0">async for event in events_for(
+        order, visitor):
+    yield json.dumps(
+        event, ensure_ascii=False) + "\n"</pre>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal" data-i18n="requisight.notes.label">Uwagi techniczne</div>
+      <h2 class="section-h2 reveal delay-1" data-i18n="requisight.notes.title">Co warto wiedzieć</h2>
+      <div class="controls-grid reveal delay-2">
+        <div class="ctrl"><kbd>3</kbd><span data-i18n="requisight.note.1">Tyle ofert dziennie jedna osoba sprawdza z agentem, kolejne bez niego</span></div>
+        <div class="ctrl"><kbd>24 h</kbd><span data-i18n="requisight.note.2">Najpóźniej po takim czasie pobrany kod i wyniki znikają z bazy</span></div>
+        <div class="ctrl"><kbd>#L204</kbd><span data-i18n="requisight.note.3">Linki prowadzą do konkretnego commita, więc zmiany w kodzie ich nie przesuwają</span></div>
+        <div class="ctrl"><kbd>fork</kbd><span data-i18n="requisight.note.4">Forki, biblioteki i wygenerowane pliki są pomijane, liczy się własny kod</span></div>
+        <div class="ctrl"><kbd>0</kbd><span data-i18n="requisight.note.5">Tyle ocen dostaje właściciel konta, bo strona opisuje kod, nie ludzi</span></div>
+        <div class="ctrl"><kbd>OK</kbd><span data-i18n="requisight.note.6">Sprawdza się własne konto albo konto osoby, która się na to zgodziła</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Instalacja</div>
+      <h2 class="section-h2 reveal delay-1">Jak uruchomić</h2>
+      <div class="build-steps reveal delay-2">
+        <div class="build-req">
+          <div class="req-title">Wymagania</div>
+          <div class="req-pills">
+            <span class="req-pill" data-i18n="requisight.req.1">Python 3.12+</span>
+            <span class="req-pill" data-i18n="requisight.req.2">Bez kluczy API działa samo wyszukiwanie</span>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="requisight.step.1.title">Sklonuj repozytorium, model jest w środku</div>
+              <div class="code-block">
+<pre tabindex="0">git clone https://github.com/Andrii418/agentic-rag-job-matching
+cd agentic-rag-job-matching</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="requisight.step.2.title">Zainstaluj program</div>
+              <div class="code-block">
+<pre tabindex="0">pip install -e .</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="requisight.step.3.title">Uruchom stronę</div>
+              <div class="code-block">
+<pre tabindex="0">python -m requisight</pre>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-content">
+              <div class="step-title" data-i18n="requisight.step.4.title">Otwórz ją w przeglądarce</div>
+              <div class="code-block">
+<pre tabindex="0">http://127.0.0.1:8400</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-label reveal">Autor</div>
+      <h2 class="section-h2 reveal delay-1">Projekt indywidualny</h2>
+      <div class="team-grid reveal delay-2">
+        <div class="team-card me">
+          <div class="team-avatar">AT</div>
+          <div class="team-name">Andrii Torianyk</div>
+          <div class="team-role" data-i18n="requisight.team.role">Dane · Model · Agent · Backend · Frontend · Wdrożenie</div>
+          <a href="https://github.com/Andrii418" class="team-gh">github.com/Andrii418</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-wrap proj-nav-row">
+      <a href="../index.html" class="proj-nav-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Wszystkie projekty
+      </a>
+      <a href="../vaultify/index.html" class="case-next">
+        <span class="case-next-label" data-i18n="proj.next">Następny projekt</span>
+        <span class="case-next-name">Vaultify</span>
+        <span class="case-next-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo" aria-hidden="true">AT</span>
+      <span class="footer-copy">© 2026 Andrii Torianyk</span>
+      <div class="footer-socials">
+        <a href="https://github.com/Andrii418" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+        <a href="https://linkedin.com/in/andrii-torianyk-858233412" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../i18n.js"></script>
+  <script src="../../main.js"></script>
+  <script src="../case-gallery.js"></script>
+</body>
+</html>

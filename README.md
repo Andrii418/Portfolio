@@ -5,7 +5,7 @@
 ## Co znajdziesz na stronie
 
 - Mój profil, technologie, z którymi pracuję, i odnośniki do projektów.
-- Moje 21 projektów oraz osobne strony z opisami i galeriami.
+- Moje 22 projekty oraz osobne strony z opisami i galeriami.
 - Wersje językowe PL, EN i UA, które można wybrać w nawigacji.
 - Jasny i ciemny motyw.
 - Formularz kontaktowy.
